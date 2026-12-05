@@ -3,15 +3,24 @@ translationKey: "guide-02"
 lang: "it"
 slug: "perche-riutilizzare-mobili"
 title: "Una seconda vita ai mobili: perché il riutilizzo conta"
-description: "Il riutilizzo mantiene un prodotto nella sua funzione originale invece di trattarlo subito come rifiuto."
+description: "Indicazioni pratiche: Verificare se il riutilizzo è praticabile. Una seconda vita richiede che qualcuno possa usare davvero l’oggetto."
 excerpt: "Il riutilizzo mantiene un prodotto nella sua funzione originale invece di trattarlo subito come rifiuto."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-03", "guide-05"]
 sources: [{"label": "UFAM: Economia circolare", "url": "https://www.bafu.admin.ch/it/economia-circolare"}, {"label": "UFAM: Preparazione per il riutilizzo (fonte in inglese)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Il riutilizzo mantiene un prodotto nella sua funzione originale invece di trattarlo subito come rifiuto. Un tavolo utilizzabile resta un tavolo. La domanda pratica è se un’altra persona possa usarlo davvero, non soltanto se possa uscire dall’appartamento.
+
+## Verificare se il riutilizzo è praticabile
+
+Una seconda vita richiede che qualcuno possa usare davvero l’oggetto. Controlla stabilità, completezza e igiene. Ferramenta e misure precise possono permettere di rimontare un armadio: pannelli privi di viti sono più difficili da cedere.
+
+- Fotografare giunti e danni.
+- Allegare viti e istruzioni.
+- Confermare l’accettazione prima del trasporto.
 
 ## Pianificare i dettagli
 

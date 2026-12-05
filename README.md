@@ -34,10 +34,14 @@ Normal builds target `https://rehomeo.ch` for future custom-domain use. `node sc
 - `scripts/`: translation/content validation, exhaustive output audit and Pages packaging.
 - `.github/workflows`: CI and automatic Pages deployment.
 
-The build contains 105 HTML pages and 97 indexable sitemap URLs. Eight privacy/business drafts are excluded. Every page has translated metadata, canonical/hreflang, strong internal links and truthful structured data where appropriate. No invented prices, charity partnerships, testimonials, savings statistics or nationwide pickup-network claims are included.
+The build contains 109 HTML pages and 101 indexable sitemap URLs. Eight privacy/business drafts are excluded. Every page has translated metadata, canonical/hreflang, strong internal links and truthful structured data where appropriate. No invented prices, charity partnerships, testimonials, savings statistics or nationwide pickup-network claims are included.
 
 ## Domain and search setup later
 
 The default Pages URL needs no DNS changes. Using `rehomeo.ch` later requires verified domain ownership, DNS/HTTPS and appropriate apex/www redirects. Verify Search Console with the actual provided TXT token and submit the sitemap for the active domain. Structured data and clear answers do not guarantee search rankings or AI citations.
 
 [Launch/editorial checklist](docs/LAUNCH.md) covers verified operator/privacy information, actual coverage and item-handling policies. No paid service, domain purchase or credentials have been committed.
+
+## Move-out search coverage
+
+The move-out hub is available at `/en/move-out/`, `/de/auszug/`, `/fr/demenagement/` and `/it/trasloco/`. Home, service and guide pages link to it. All 60 guides include topic-specific practical checklists and updated descriptions; the guide index groups articles by move-out planning, furniture collection and reuse. Article preparation and modification dates are distinct; preparation is never presented as publication in structured data. The sitemap includes actual article modification dates.

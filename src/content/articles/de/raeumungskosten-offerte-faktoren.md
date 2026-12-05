@@ -3,15 +3,24 @@ translationKey: "guide-15"
 lang: "de"
 slug: "raeumungskosten-offerte-faktoren"
 title: "Räumungskosten planen: Faktoren einer individuellen Offerte"
-description: "Eine individuelle Offerte richtet sich nach der Arbeit, nicht nur nach der Zimmerzahl."
+description: "Praktische Hinweise: Offerten anhand derselben Liste vergleichen. Senden Sie allen Anbietern dieselbe Liste und Zugangsbeschreibung."
 excerpt: "Eine individuelle Offerte richtet sich nach der Arbeit, nicht nur nach der Zimmerzahl."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-01", "guide-03"]
 sources: [{"label": "BAFU: Kreislaufwirtschaft", "url": "https://www.bafu.admin.ch/de/kreislaufwirtschaft"}, {"label": "BAFU: Vorbereitung zur Wiederverwendung (englische Quelle)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Eine individuelle Offerte richtet sich nach der Arbeit, nicht nur nach der Zimmerzahl. Menge, Gewicht, Stockwerk, Lift, Tragdistanz, Demontage, Anfahrt und vereinbarte Behandlung verändern den Umfang. Eine kleine Wohnung mit schwierigem Zugang kann andere Arbeit erfordern als eine grosse gut erreichbare.
+
+## Offerten anhand derselben Liste vergleichen
+
+Senden Sie allen Anbietern dieselbe Liste und Zugangsbeschreibung. Fragen Sie nach Arbeit, Fahrzeug, Anfahrt, Demontage und vereinbarter Behandlung sowie der Berechnung von Ergänzungen. Ein niedriger Gesamtbetrag kann weniger Leistungen abdecken. Halten Sie Ausschlüsse fest und lassen Sie Änderungen neu offerieren.
+
+- Räume und Mengen vergleichen.
+- Zugangsbedingte Kosten erfragen.
+- Mehrarbeit vor Beginn freigeben.
 
 ## Die Details planen
 

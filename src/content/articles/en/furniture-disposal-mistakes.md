@@ -3,15 +3,24 @@ translationKey: "guide-10"
 lang: "en"
 slug: "furniture-disposal-mistakes"
 title: "Common furniture-disposal mistakes and how to avoid them"
-description: "The most avoidable mistake is arranging removal before deciding what outcome you need."
+description: "Practical steps: Avoid a last-day disposal problem. Leaving furniture next to communal bins does not establish an approved disposal route."
 excerpt: "The most avoidable mistake is arranging removal before deciding what outcome you need."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-11", "guide-13"]
 sources: [{"label": "FOEN: Circular economy", "url": "https://www.bafu.admin.ch/en/circular-economy"}, {"label": "FOEN: Preparation for reuse", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 The most avoidable mistake is arranging removal before deciding what outcome you need. A collection, a donation and a disposal appointment have different purposes. Another is leaving furniture outdoors without permission or instructions: weather can damage an item that might otherwise remain useful.
+
+## Avoid a last-day disposal problem
+
+Leaving furniture next to communal bins does not establish an approved disposal route. Check the current instructions of your municipality or building management before putting anything outside. If collection is arranged, keep the access route clear and confirm the precise items. A cancellation needs a new plan, not an unattended pile.
+
+- Check local instructions directly.
+- Do not block doors or shared corridors.
+- Agree the handling of unusable furniture.
 
 ## Plan the details
 

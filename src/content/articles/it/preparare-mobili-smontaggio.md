@@ -3,15 +3,24 @@ translationKey: "guide-09"
 lang: "it"
 slug: "preparare-mobili-smontaggio"
 title: "Preparare mobili per ritiro e smontaggio"
-description: "La preparazione deve preservare l’utilità e facilitare il ritiro."
+description: "Indicazioni pratiche: Identificare i pezzi dopo lo smontaggio. Chiedi se i mobili devono restare montati per l’ispezione o essere smontati per il trasporto."
 excerpt: "La preparazione deve preservare l’utilità e facilitare il ritiro."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-10", "guide-12"]
 sources: [{"label": "UFAM: Economia circolare", "url": "https://www.bafu.admin.ch/it/economia-circolare"}, {"label": "UFAM: Preparazione per il riutilizzo (fonte in inglese)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 La preparazione deve preservare l’utilità e facilitare il ritiro. Svuota armadi, rimuovi beni personali e raccogli ripiani e fissaggi. Chiedi se lo smontaggio è incluso e chi lo esegue prima di iniziare.
+
+## Identificare i pezzi dopo lo smontaggio
+
+Chiedi se i mobili devono restare montati per l’ispezione o essere smontati per il trasporto. Etichetta i pannelli e conserva la ferramenta in un sacchetto identificato insieme al mobile. Collegamenti elettrici e unità pesanti fissate richiedono assistenza adatta. Parti mancanti possono impedire il rimontaggio.
+
+- Fotografare il mobile montato.
+- Segnalare danni scoperti durante lo smontaggio.
+- Concordare attrezzi e trasporto dei pezzi.
 
 ## Pianificare i dettagli
 

@@ -3,15 +3,24 @@ translationKey: "guide-03"
 lang: "fr"
 slug: "collecte-don-elimination"
 title: "Collecte, don ou élimination : choisir la bonne solution"
-description: "La collecte décrit l’enlèvement."
+description: "Conseils pratiques : Choisir un parcours pour chaque objet. Un même logement peut nécessiter plusieurs parcours."
 excerpt: "La collecte décrit l’enlèvement."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-04", "guide-06"]
 sources: [{"label": "OFEV : Économie circulaire", "url": "https://www.bafu.admin.ch/fr/economie-circulaire"}, {"label": "OFEV : Préparation au réemploi (source en anglais)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 La collecte décrit l’enlèvement. Le don décrit un transfert sans vente. L’élimination concerne une fin d’usage. Ces notions ne sont pas interchangeables : payer le transport ne détermine pas le destinataire, et proposer un meuble gratuitement ne garantit pas une nouvelle maison.
+
+## Choisir un parcours pour chaque objet
+
+Un même logement peut nécessiter plusieurs parcours. Une table solide peut convenir à un destinataire, tandis qu’une chaise abîmée demande un traitement convenu séparément. Ne mélangez pas de déchets inconnus aux dons. Notez les décisions pour que chacun sache ce qu’il accepte.
+
+- Demander les besoins actuels.
+- Lister séparément les objets à évaluer.
+- Convenir du sort des objets refusés.
 
 ## Planifier les détails
 

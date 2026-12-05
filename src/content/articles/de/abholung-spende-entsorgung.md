@@ -3,15 +3,24 @@ translationKey: "guide-03"
 lang: "de"
 slug: "abholung-spende-entsorgung"
 title: "Abholung, Spende oder Entsorgung: den passenden Weg wählen"
-description: "Abholung beschreibt den Transport aus der Wohnung."
+description: "Praktische Hinweise: Für jeden Gegenstand einen Weg festlegen. In einer Wohnung können mehrere Wege sinnvoll sein."
 excerpt: "Abholung beschreibt den Transport aus der Wohnung."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-04", "guide-06"]
 sources: [{"label": "BAFU: Kreislaufwirtschaft", "url": "https://www.bafu.admin.ch/de/kreislaufwirtschaft"}, {"label": "BAFU: Vorbereitung zur Wiederverwendung (englische Quelle)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Abholung beschreibt den Transport aus der Wohnung. Spende bezeichnet eine Weitergabe ohne Verkauf. Entsorgung betrifft den Umgang am Nutzungsende. Diese Begriffe sind nicht austauschbar: Ein bezahlter Transport bestimmt nicht den Empfänger, und ein kostenlos angebotenes Möbel findet nicht automatisch ein neues Zuhause.
+
+## Für jeden Gegenstand einen Weg festlegen
+
+In einer Wohnung können mehrere Wege sinnvoll sein. Ein stabiler Tisch passt vielleicht zu einem Empfänger, ein beschädigter Stuhl braucht eine andere vereinbarte Behandlung. Mischen Sie unbekannte Abfälle nicht unter Spenden. Halten Sie die Entscheidungen für Abholteam und Empfänger fest.
+
+- Aktuellen Bedarf der Empfänger erfragen.
+- Unklare Gegenstände separat auflisten.
+- Zuständigkeit für abgelehnte Sachen klären.
 
 ## Die Details planen
 

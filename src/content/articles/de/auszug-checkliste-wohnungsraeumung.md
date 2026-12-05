@@ -3,15 +3,42 @@ translationKey: "guide-01"
 lang: "de"
 slug: "auszug-checkliste-wohnungsraeumung"
 title: "Ausziehen in der Schweiz: Checkliste für die Wohnungsräumung"
-description: "Planen Sie vom Übergabetermin rückwärts, nicht vom gewünschten Abholtag vorwärts."
+description: "Praktische Hinweise: Ein brauchbarer Zeitplan für den Auszug. Tragen Sie Aussortieren, Abholung, Endreinigung und Übergabe einzeln ein."
 excerpt: "Planen Sie vom Übergabetermin rückwärts, nicht vom gewünschten Abholtag vorwärts."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-02", "guide-04"]
 sources: [{"label": "BAFU: Kreislaufwirtschaft", "url": "https://www.bafu.admin.ch/de/kreislaufwirtschaft"}, {"label": "BAFU: Vorbereitung zur Wiederverwendung (englische Quelle)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Planen Sie vom Übergabetermin rückwärts, nicht vom gewünschten Abholtag vorwärts. So bleibt Zeit, Gegenstände zu sortieren, eine Offerte einzuholen und den Zugang zu prüfen. Eine Räumung entfernt Sachen; Endreinigung und Reparaturen sind dadurch nicht automatisch erledigt.
+
+## Ein brauchbarer Zeitplan für den Auszug
+
+Tragen Sie Aussortieren, Abholung, Endreinigung und Übergabe einzeln ein. Planen Sie vom festen Übergabetermin rückwärts und lassen Sie zwischen den Arbeiten einen Puffer. Bei wenigen verbleibenden Tagen sollten bestätigte Gegenstände Vorrang vor unsicheren Verkaufszusagen haben.
+
+- Kellerabteile und Balkonschränke prüfen.
+- Eine Person für Änderungen bestimmen.
+- Die Vereinbarung am Abholtag bereithalten.
+
+## Vier bis sechs Wochen vor dem Auszug
+
+Gehen Sie durch Wohnung, Keller und Balkon. Teilen Sie Gegenstände in Behalten, Verkaufen, Verschenken und Abholen ein. Messen Sie grosse Möbel sowie Türen, Treppen und Lift. Fragen Sie mögliche Empfänger frühzeitig an und legen Sie einen letzten Abholtermin fest, damit ein nicht abgeholtes Sofa die weitere Planung nicht blockiert.
+
+## Fragen zum Auszug
+
+### Ist die Endreinigung enthalten?
+
+Reinigung ist nur bei ausdrücklicher Vereinbarung enthalten. Klären Sie die Zuständigkeit und planen Sie diese nach der Möbelabholung.
+
+### Kann ich beim Auszug Möbel spenden?
+
+Geeignete Möbel können auf Wiederverwendung geprüft werden. Zustand, Bedarf und Logistik bestimmen die Annahme. Eine Abholung ist dadurch nicht automatisch kostenlos.
+
+### Was kostet eine Räumung beim Auszug?
+
+Menge, Zugang, Demontage, Anfahrt und Behandlung beeinflussen die Offerte. Senden Sie eine genaue Liste und Ihren Termin zur individuellen Prüfung.
 
 ## Die Details planen
 
@@ -47,3 +74,5 @@ Kundinnen und Kunden bezahlen Räumung und Abholung, sofern nichts anderes ausdr
 - [Möbel & Haushaltsgegenstände abholen](/de/moebelabholung/)
 
 [Offerte anfragen](/de/offerte-anfragen/) — Erzählen Sie uns von Ihrer Wohnung.
+
+[Auszug in der Schweiz: Wohnung räumen & Möbel abholen](/de/auszug/)

@@ -3,15 +3,28 @@ translationKey: "guide-08"
 lang: "it"
 slug: "ritiro-scale-ascensore"
 title: "Ritiro mobili con scale o ascensore limitato"
-description: "L’accesso influenza lavoro e preventivo."
+description: "Indicazioni pratiche: Misurare l’intero percorso dei mobili. Misura la porta più stretta, le curve delle scale e l’apertura dell’ascensore."
 excerpt: "L’accesso influenza lavoro e preventivo."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-09", "guide-11"]
 sources: [{"label": "UFAM: Economia circolare", "url": "https://www.bafu.admin.ch/it/economia-circolare"}, {"label": "UFAM: Preparazione per il riutilizzo (fonte in inglese)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 L’accesso influenza lavoro e preventivo. «C’è un ascensore» non basta se il mobile non entra dalla porta. Descrivi piano, apertura, cabina, curve delle scale e percorso fino al punto di carico.
+
+## Misurare l’intero percorso dei mobili
+
+Misura la porta più stretta, le curve delle scale e l’apertura dell’ascensore. Un ascensore per persone può non contenere un divano. Descrivi gradini e distanza dal veicolo. Fai valutare passaggi difficili invece di tentare sollevamenti pericolosi o modifiche all’edificio.
+
+- Indicare piano e dimensioni dell’ascensore.
+- Descrivere curve strette e soffitti bassi.
+- Concordare smontaggio e trasporto a mano.
+
+## Da quattro a sei settimane prima
+
+Controlla casa, cantina e balcone. Dividi gli oggetti tra conservare, vendere, donare e ritirare. Misura mobili grandi, porte, scale e ascensore. Contatta per tempo i possibili destinatari e stabilisci una scadenza per il ritiro, affinché un divano non ritirato non blocchi il resto.
 
 ## Pianificare i dettagli
 
@@ -47,3 +60,5 @@ I clienti pagano ritiro e sgombero salvo diverso accordo esplicito. Una possibil
 - [Ritiro di mobili e oggetti domestici](/it/ritiro-mobili/)
 
 [Richiedi un preventivo](/it/richiedi-preventivo/) — Parlaci del tuo appartamento.
+
+[Lasciare casa in Svizzera: sgombero e ritiro mobili](/it/trasloco/)

@@ -3,15 +3,28 @@ translationKey: "guide-08"
 lang: "de"
 slug: "moebelabholung-treppen-lift"
 title: "Möbelabholung bei Treppen und begrenztem Liftzugang"
-description: "Der Zugang beeinflusst Aufwand und Offerte."
+description: "Praktische Hinweise: Den ganzen Transportweg ausmessen. Messen Sie die engste Tür, Treppenwendung und Liftöffnung, nicht nur das Möbel."
 excerpt: "Der Zugang beeinflusst Aufwand und Offerte."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-09", "guide-11"]
 sources: [{"label": "BAFU: Kreislaufwirtschaft", "url": "https://www.bafu.admin.ch/de/kreislaufwirtschaft"}, {"label": "BAFU: Vorbereitung zur Wiederverwendung (englische Quelle)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Der Zugang beeinflusst Aufwand und Offerte. «Es gibt einen Lift» reicht nicht, wenn das Möbel nicht durch dessen Tür passt. Beschreiben Sie Stockwerk, Liftöffnung, Kabinenmasse, Treppenwendungen und den Weg von der Wohnung zum Ladepunkt.
+
+## Den ganzen Transportweg ausmessen
+
+Messen Sie die engste Tür, Treppenwendung und Liftöffnung, nicht nur das Möbel. Ein Personenlift ist nicht automatisch für ein Sofa geeignet. Beschreiben Sie Eingangsstufen und die Strecke zum Fahrzeug. Lassen Sie schwierige Zugänge prüfen, statt unsichere Hebearbeiten oder Änderungen am Gebäude selbst vorzunehmen.
+
+- Stockwerk und Liftmasse angeben.
+- Enge Wendungen und niedrige Decken nennen.
+- Demontage und Tragearbeiten vereinbaren.
+
+## Vier bis sechs Wochen vor dem Auszug
+
+Gehen Sie durch Wohnung, Keller und Balkon. Teilen Sie Gegenstände in Behalten, Verkaufen, Verschenken und Abholen ein. Messen Sie grosse Möbel sowie Türen, Treppen und Lift. Fragen Sie mögliche Empfänger frühzeitig an und legen Sie einen letzten Abholtermin fest, damit ein nicht abgeholtes Sofa die weitere Planung nicht blockiert.
 
 ## Die Details planen
 
@@ -47,3 +60,5 @@ Kundinnen und Kunden bezahlen Räumung und Abholung, sofern nichts anderes ausdr
 - [Möbel & Haushaltsgegenstände abholen](/de/moebelabholung/)
 
 [Offerte anfragen](/de/offerte-anfragen/) — Erzählen Sie uns von Ihrer Wohnung.
+
+[Auszug in der Schweiz: Wohnung räumen & Möbel abholen](/de/auszug/)

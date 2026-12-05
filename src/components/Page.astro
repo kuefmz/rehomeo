@@ -1,6 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import { site, path, type Locale, type PageKey } from "../data/routes";
+import moveout from "../data/moveout.json";
 import CTA from "./CTA.astro";
 import QuoteForm from "./QuoteForm.astro";
 const { lang, pageKey } = Astro.props as { lang: Locale; pageKey: PageKey };
@@ -10,6 +11,7 @@ const articles = (await getCollection("articles"))
   .sort((a, b) => a.data.translationKey.localeCompare(b.data.translationKey));
 const text = (
   {
+    moveout: c.moveout,
     how: c.how,
     clearance: c.clearance,
     pickup: c.pickup,
@@ -78,8 +80,51 @@ const legalDetails = {
       ))}
     </div>
   )}
+  {pageKey === "moveout" && (
+    <div class="prose">
+      <h2>{moveout[lang].heading}</h2>
+      {moveout[lang].sections.map((section) => (
+        <section>
+          <h2>{section.heading}</h2>
+          <p>{section.text}</p>
+        </section>
+      ))}
+      <h2>{moveout[lang].faqHeading}</h2>
+      {moveout[lang].faq.map(([q, a]) => (
+        <details>
+          <summary>{q}</summary>
+          <p>{a}</p>
+        </details>
+      ))}
+      <p>
+        <a href={path(lang, "clearance")}>{c.names.clearance}</a> ·{" "}
+        <a href={path(lang, "pickup")}>{c.names.pickup}</a>
+      </p>
+      <h2>{c.related}</h2>
+      <ul>
+        {articles
+          .filter((a) =>
+            ["guide-01", "guide-04", "guide-07", "guide-08"].includes(
+              a.data.translationKey,
+            ),
+          )
+          .map((a) => (
+            <li>
+              <a href={`${path(lang, "blog")}${a.data.slug}/`}>
+                {a.data.title}
+              </a>
+            </li>
+          ))}
+      </ul>
+    </div>
+  )}
   {["clearance", "pickup"].includes(pageKey) && (
     <div class="prose">
+      <h2>{c.names.moveout}</h2>
+      <p>{c.moveout}</p>
+      <p>
+        <a href={path(lang, "moveout")}>{moveout[lang].heading}</a>
+      </p>
       <h2>{c.names.how}</h2>
       <p>{c.how}</p>
       <h2>{c.names.reuse}</h2>
@@ -236,14 +281,44 @@ const legalDetails = {
   )}
   {pageKey === "contact" && <QuoteForm lang={lang} />}
   {pageKey === "blog" && (
-    <div class="cards blog-cards">
-      {articles.map((a) => (
-        <a class="card" href={`${path(lang, "blog")}${a.data.slug}/`}>
-          <p class="eyebrow">{c.names.blog}</p>
-          <h2>{a.data.title}</h2>
-          <p>{a.data.excerpt}</p>
-          <span class="text-link">{c.read} ↗</span>
-        </a>
+    <p>
+      <a href={path(lang, "moveout")}>{c.names.moveout}</a>
+    </p>
+  )}
+  {pageKey === "blog" && (
+    <div>
+      {[
+        {
+          key: "moveout",
+          ids: ["guide-01", "guide-04", "guide-07", "guide-11", "guide-15"],
+        },
+        {
+          key: "pickup",
+          ids: [
+            "guide-03",
+            "guide-05",
+            "guide-06",
+            "guide-08",
+            "guide-09",
+            "guide-10",
+          ],
+        },
+        { key: "reuse", ids: ["guide-02", "guide-12", "guide-13", "guide-14"] },
+      ].map((group) => (
+        <section>
+          <h2>{c.names[group.key as PageKey]}</h2>
+          <div class="cards blog-cards">
+            {articles
+              .filter((a) => group.ids.includes(a.data.translationKey))
+              .map((a) => (
+                <a class="card" href={`${path(lang, "blog")}${a.data.slug}/`}>
+                  <h3>{a.data.title}</h3>
+                  <p>{a.data.excerpt}</p>
+                  <span class="text-link">{c.read}</span>
+                </a>
+              ))}
+          </div>
+        </section>
       ))}
     </div>
   )}

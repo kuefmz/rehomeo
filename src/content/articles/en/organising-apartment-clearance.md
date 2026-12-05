@@ -3,15 +3,28 @@ translationKey: "guide-04"
 lang: "en"
 slug: "organising-apartment-clearance"
 title: "Organising a complete apartment clearance"
-description: "A complete clearance works best when the scope is specific."
+description: "Practical steps: Document the clearance scope room by room. Use one row per item, with columns for room, quantity, condition, keep or remove, and dismantling."
 excerpt: "A complete clearance works best when the scope is specific."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-05", "guide-07"]
 sources: [{"label": "FOEN: Circular economy", "url": "https://www.bafu.admin.ch/en/circular-economy"}, {"label": "FOEN: Preparation for reuse", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 A complete clearance works best when the scope is specific. “Empty the apartment” can mean very different things to the owner, tenant and collection team. Write down the rooms, storage spaces and objects involved before asking for a price.
+
+## Document the clearance scope room by room
+
+Use one row per item, with columns for room, quantity, condition, keep or remove, and dismantling. Number similar pieces so the quotation cannot confuse a desk that stays with a desk that leaves. Review the inventory again after packing; hidden contents often become visible only then.
+
+- Name storage areas explicitly.
+- Identify landlord-owned fittings.
+- Send changes before the collection team arrives.
+
+## Before confirming furniture removal
+
+Send the postcode, floor, lift details, item quantities and condition. Explain whether wardrobes or beds need dismantling and whether parking or building access needs coordination. Ask for a written scope covering labour, transport, dismantling and the agreed route for items that cannot be reused. Compare what each quote includes, rather than the total alone.
 
 ## Plan the details
 
@@ -47,3 +60,5 @@ Customers pay for collection and clearance unless another arrangement is explici
 - [Furniture & household-item pickup](/en/furniture-pickup/)
 
 [Request a quote](/en/request-a-quote/) — Tell us about your space.
+
+[Moving out in Switzerland: clearance & furniture removal](/en/move-out/)

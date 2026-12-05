@@ -3,15 +3,24 @@ translationKey: "guide-13"
 lang: "de"
 slug: "moebelspenden-neues-zuhause"
 title: "Wie Möbelspenden beim Einrichten helfen können"
-description: "Ein passender Tisch, ein Bettgestell oder Küchenutensilien können Menschen beim Einrichten helfen, wenn sie diese Dinge brauchen."
+description: "Praktische Hinweise: Ein prüfbares Möbelangebot vorbereiten. Nennen Sie konkrete Stücke, Masse, Zustand und ein realistisches Abholfenster."
 excerpt: "Ein passender Tisch, ein Bettgestell oder Küchenutensilien können Menschen beim Einrichten helfen, wenn sie diese Dinge brauchen."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-14", "guide-01"]
 sources: [{"label": "BAFU: Kreislaufwirtschaft", "url": "https://www.bafu.admin.ch/de/kreislaufwirtschaft"}, {"label": "BAFU: Vorbereitung zur Wiederverwendung (englische Quelle)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Ein passender Tisch, ein Bettgestell oder Küchenutensilien können Menschen beim Einrichten helfen, wenn sie diese Dinge brauchen. Der Nutzen hängt von den Umständen ab: Masse, Vollständigkeit und Lieferung zählen. Eine Spende sollte einem echten Bedarf entsprechen und nicht nur unerwünschte Sachen anderswo abstellen.
+
+## Ein prüfbares Möbelangebot vorbereiten
+
+Nennen Sie konkrete Stücke, Masse, Zustand und ein realistisches Abholfenster. Fragen Sie vor der Transportplanung, ob ein Empfänger Bedarf hat. Auch gute Möbel können wegen Platzmangel oder ungeeignetem Zustand abgelehnt werden. Planen Sie bei fester Frist eine kostenpflichtige Alternative ein.
+
+- Empfänger und Termin bestätigen.
+- Alle Mängel vorher offenlegen.
+- Transportkosten ausdrücklich klären.
 
 ## Die Details planen
 

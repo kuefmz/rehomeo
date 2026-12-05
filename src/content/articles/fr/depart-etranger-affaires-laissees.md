@@ -3,15 +3,24 @@ translationKey: "guide-11"
 lang: "fr"
 slug: "depart-etranger-affaires-laissees"
 title: "Partir à l’étranger : gérer les affaires laissées en Suisse"
-description: "Un déménagement international nécessite deux inventaires : ce qui voyage et ce qui reste."
+description: "Conseils pratiques : Coordonner le débarras avant le départ de Suisse. Planifiez depuis les dates de voyage et de remise des clés."
 excerpt: "Un déménagement international nécessite deux inventaires : ce qui voyage et ce qui reste."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-12", "guide-14"]
 sources: [{"label": "OFEV : Économie circulaire", "url": "https://www.bafu.admin.ch/fr/economie-circulaire"}, {"label": "OFEV : Préparation au réemploi (source en anglais)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Un déménagement international nécessite deux inventaires : ce qui voyage et ce qui reste. La demande de débarras Rehomeo concerne le second. Douane, fret et livraison dans votre prochain logement sont des sujets distincts du ramassage des objets laissés.
+
+## Coordonner le débarras avant le départ de Suisse
+
+Planifiez depuis les dates de voyage et de remise des clés. Si vous partez avant la collecte, désignez une personne pouvant ouvrir et autoriser les changements. Gardez inventaire et photos accessibles à distance. L’expédition internationale est distincte de l’enlèvement des affaires laissées sur place.
+
+- Désigner un contact local et un remplaçant.
+- Séparer tôt bagages et documents de voyage.
+- Convenir de l’approbation des derniers changements.
 
 ## Planifier les détails
 

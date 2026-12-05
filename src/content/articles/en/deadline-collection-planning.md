@@ -3,15 +3,28 @@ translationKey: "guide-07"
 lang: "en"
 slug: "deadline-collection-planning"
 title: "Moving out on a deadline: planning collection"
-description: "An enquiry is not a reserved collection slot."
+description: "Practical steps: Make a fallback plan before the deadline. A preferred date is not a confirmed appointment."
 excerpt: "An enquiry is not a reserved collection slot."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-08", "guide-10"]
 sources: [{"label": "FOEN: Circular economy", "url": "https://www.bafu.admin.ch/en/circular-economy"}, {"label": "FOEN: Preparation for reuse", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 An enquiry is not a reserved collection slot. If your handover is approaching, state the final deadline and the dates when access is possible, then seek explicit confirmation. Leave a buffer between collection and handover wherever your circumstances allow.
+
+## Make a fallback plan before the deadline
+
+A preferred date is not a confirmed appointment. Ask when availability can be confirmed and what happens if access changes. If a buyer cancels, tell the clearance provider about the added furniture rather than assuming it fits the original quote. Keep a contact person reachable until the work is finished.
+
+- Confirm access and time window in writing.
+- Keep cleaning and key handover on separate bookings.
+- Allow time to resolve uncollected items.
+
+## Collection, cleaning and apartment handover
+
+Keep passports, keys, medicines and belongings for the new home away from removal items. Confirm who will provide access on collection day. Schedule clearance before final cleaning and leave a buffer for changes. Afterwards, check cupboards, cellar spaces and the agreed item list. Consult your own rental agreement and the property manager for the handover requirements.
 
 ## Plan the details
 
@@ -47,3 +60,5 @@ Customers pay for collection and clearance unless another arrangement is explici
 - [Furniture & household-item pickup](/en/furniture-pickup/)
 
 [Request a quote](/en/request-a-quote/) — Tell us about your space.
+
+[Moving out in Switzerland: clearance & furniture removal](/en/move-out/)

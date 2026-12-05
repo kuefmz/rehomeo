@@ -3,15 +3,28 @@ translationKey: "guide-07"
 lang: "it"
 slug: "scadenza-pianificare-ritiro"
 title: "Lasciare casa entro una scadenza: pianificare il ritiro"
-description: "Una richiesta non prenota una fascia di ritiro."
+description: "Indicazioni pratiche: Prevedere un’alternativa prima della scadenza. Una data desiderata non conferma un appuntamento."
 excerpt: "Una richiesta non prenota una fascia di ritiro."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-08", "guide-10"]
 sources: [{"label": "UFAM: Economia circolare", "url": "https://www.bafu.admin.ch/it/economia-circolare"}, {"label": "UFAM: Preparazione per il riutilizzo (fonte in inglese)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Una richiesta non prenota una fascia di ritiro. Se la riconsegna è vicina, indica scadenza finale e periodi di accesso, poi ottieni una conferma esplicita. Lascia se possibile un margine tra ritiro e riconsegna.
+
+## Prevedere un’alternativa prima della scadenza
+
+Una data desiderata non conferma un appuntamento. Chiedi quando sarà confermata la disponibilità e come gestire variazioni di accesso. Se un acquirente rinuncia, segnala i mobili aggiuntivi senza considerarli automaticamente inclusi nel preventivo. Mantieni un referente raggiungibile fino alla conclusione.
+
+- Confermare accesso e fascia oraria per iscritto.
+- Separare pulizia e riconsegna chiavi.
+- Lasciare tempo per gli oggetti non ritirati.
+
+## Sgombero, pulizia e riconsegna
+
+Conserva documenti, chiavi, medicinali e oggetti da portare con te lontano da quelli da ritirare. Conferma chi garantirà l’accesso. Pianifica lo sgombero prima della pulizia finale, lasciando margine per modifiche. Controlla poi armadi, cantina e inventario concordato. Consulta il contratto di locazione e l’amministrazione per i requisiti della riconsegna.
 
 ## Pianificare i dettagli
 
@@ -47,3 +60,5 @@ I clienti pagano ritiro e sgombero salvo diverso accordo esplicito. Una possibil
 - [Ritiro di mobili e oggetti domestici](/it/ritiro-mobili/)
 
 [Richiedi un preventivo](/it/richiedi-preventivo/) — Parlaci del tuo appartamento.
+
+[Lasciare casa in Svizzera: sgombero e ritiro mobili](/it/trasloco/)

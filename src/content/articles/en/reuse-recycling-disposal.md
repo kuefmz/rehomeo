@@ -3,15 +3,24 @@ translationKey: "guide-14"
 lang: "en"
 slug: "reuse-recycling-disposal"
 title: "Reuse, recycling and disposal: understanding the differences"
-description: "Reuse preserves the item for further use."
+description: "Practical steps: Separate reuse from material recovery. A whole usable object and its recyclable materials follow different routes."
 excerpt: "Reuse preserves the item for further use."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-15", "guide-02"]
 sources: [{"label": "FOEN: Circular economy", "url": "https://www.bafu.admin.ch/en/circular-economy"}, {"label": "FOEN: Preparation for reuse", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Reuse preserves the item for further use. Recycling processes materials to make them useful again. Disposal is a route for waste that does not result in the same item continuing in use. Calling all three “recycling” hides decisions customers need to understand.
+
+## Separate reuse from material recovery
+
+A whole usable object and its recyclable materials follow different routes. Keep clean reusable furniture identifiable rather than mixing it with waste. Ask how items that fail assessment will be handled and whether that changes the agreed price. Specialist materials and electrical equipment may require a separate assessment.
+
+- List mixed materials and electrical items.
+- Ask for the proposed route before collection.
+- Keep assumptions about recycling out of the quote.
 
 ## Plan the details
 

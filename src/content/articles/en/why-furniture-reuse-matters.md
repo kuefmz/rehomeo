@@ -3,15 +3,24 @@ translationKey: "guide-02"
 lang: "en"
 slug: "why-furniture-reuse-matters"
 title: "Giving furniture a second life: why reuse matters"
-description: "Reuse keeps a product performing its original function instead of immediately processing it as waste."
+description: "Practical steps: Check whether reuse is practical. An item only has a useful second life if someone can actually use it."
 excerpt: "Reuse keeps a product performing its original function instead of immediately processing it as waste."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-03", "guide-05"]
 sources: [{"label": "FOEN: Circular economy", "url": "https://www.bafu.admin.ch/en/circular-economy"}, {"label": "FOEN: Preparation for reuse", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Reuse keeps a product performing its original function instead of immediately processing it as waste. A usable table can continue being a table. The practical question is whether another person can actually use it, not simply whether it can be removed from your apartment.
+
+## Check whether reuse is practical
+
+An item only has a useful second life if someone can actually use it. Check stability, completeness and hygiene before advertising it. A matching set of fixings and clear measurements can make the difference between a usable wardrobe and a collection of panels.
+
+- Photograph joints and any damage.
+- Keep screws and instructions with the furniture.
+- Confirm acceptance before arranging transport.
 
 ## Plan the details
 

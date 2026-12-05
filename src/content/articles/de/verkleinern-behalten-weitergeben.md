@@ -3,15 +3,24 @@ translationKey: "guide-12"
 lang: "de"
 slug: "verkleinern-behalten-weitergeben"
 title: "Wohnfläche verkleinern: behalten und weitergeben"
-description: "Wählen Sie zuerst, was in die nächste Wohnung passt, und dann den Räumungsweg."
+description: "Praktische Hinweise: Nach verfügbarem Platz verkleinern. Messen Sie die neue Wohnung vor der Auswahl."
 excerpt: "Wählen Sie zuerst, was in die nächste Wohnung passt, und dann den Räumungsweg."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-13", "guide-15"]
 sources: [{"label": "BAFU: Kreislaufwirtschaft", "url": "https://www.bafu.admin.ch/de/kreislaufwirtschaft"}, {"label": "BAFU: Vorbereitung zur Wiederverwendung (englische Quelle)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Wählen Sie zuerst, was in die nächste Wohnung passt, und dann den Räumungsweg. Messen Sie Räume, Türen und Möbel und priorisieren Sie Stücke, die Sie nutzen und gut unterbringen können. Alles «für alle Fälle» aufzubewahren verschiebt Entscheidungen und kann Lagerung zum Problem machen.
+
+## Nach verfügbarem Platz verkleinern
+
+Messen Sie die neue Wohnung vor der Auswahl. Ein brauchbares Möbel kann für den neuen Raum oder Zugang zu gross sein. Beginnen Sie mit täglichem Bedarf und persönlichen Prioritäten. Prüfen Sie den Inhalt eines Lagers bewusst, statt nur aus Zeitdruck alles kostenpflichtig einzulagern.
+
+- Räume am Ziel ausmessen.
+- Mit anderen Eigentümern abstimmen.
+- Eine Entscheidungsfrist setzen.
 
 ## Die Details planen
 

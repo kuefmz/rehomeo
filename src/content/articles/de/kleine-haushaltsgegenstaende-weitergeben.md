@@ -3,15 +3,24 @@ translationKey: "guide-06"
 lang: "de"
 slug: "kleine-haushaltsgegenstaende-weitergeben"
 title: "Kleine Haushaltsgegenstände für ein neues Zuhause"
-description: "Kleine Dinge können nützlich bleiben, wenn sie vollständig, sauber und erkennbar sind."
+description: "Praktische Hinweise: Kleine Haushaltsgegenstände übersichtlich packen. Sortieren Sie Küchenware, Bücher und Haushaltsgegenstände in beschriftete Gruppen."
 excerpt: "Kleine Dinge können nützlich bleiben, wenn sie vollständig, sauber und erkennbar sind."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-07", "guide-09"]
 sources: [{"label": "BAFU: Kreislaufwirtschaft", "url": "https://www.bafu.admin.ch/de/kreislaufwirtschaft"}, {"label": "BAFU: Vorbereitung zur Wiederverwendung (englische Quelle)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Kleine Dinge können nützlich bleiben, wenn sie vollständig, sauber und erkennbar sind. Küchenutensilien, Bücher, Geschirr und Aufbewahrungsgegenstände lassen sich einzeln beurteilen. Ein gemischter Sack mit der Bezeichnung «Haushalt» erschwert die Einschätzung und die Planung.
+
+## Kleine Haushaltsgegenstände übersichtlich packen
+
+Sortieren Sie Küchenware, Bücher und Haushaltsgegenstände in beschriftete Gruppen. Vermeiden Sie verschlossene Mischkartons mit ungeprüftem Inhalt. Schützen Sie scharfe Kanten und zerbrechliche Teile. Persönliche Unterlagen aus Büchern und Schubladen gehören nicht zur Weitergabe. Fragen Sie vor dem Packen nach geeigneten Behältern.
+
+- Defekte Teile von brauchbaren Sets trennen.
+- Ungefähre Mengen pro Kategorie nennen.
+- Dokumente und Datenträger zurückbehalten.
 
 ## Die Details planen
 

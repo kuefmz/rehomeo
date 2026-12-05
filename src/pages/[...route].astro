@@ -1,6 +1,9 @@
 ---
 import { getCollection, render } from "astro:content";
 import { locales, site, path, type Locale, type PageKey } from "../data/routes";
+import seo from "../data/seo.json";
+import moveout from "../data/moveout.json";
+import CTA from "../components/CTA.astro";
 import Layout from "../layouts/Layout.astro";
 import Home from "../components/Home.astro";
 import Page from "../components/Page.astro";
@@ -40,13 +43,17 @@ const { lang, pageKey, article, alternatives } = Astro.props as {
 };
 const c = site[lang];
 const title =
-  article?.data.title || (pageKey === "home" ? c.hero : c.names[pageKey]);
+  article?.data.title ||
+  (pageKey === "home" || pageKey === "blog"
+    ? seo[lang][pageKey][0]
+    : c.names[pageKey]);
 const description =
   article?.data.description ||
   (pageKey === "home"
-    ? c.intro
+    ? seo[lang].home[1]
     : (
         {
+          moveout: moveout[lang].description,
           how: c.how,
           clearance: c.clearance,
           pickup: c.pickup,
@@ -54,11 +61,17 @@ const description =
           coverage: c.coverage,
           faq: c.faqPairs[0][1],
           contact: c.formIntro,
-          blog: c.footer,
+          blog: seo[lang].blog[1],
           privacy: c.names.privacy + ": " + c.legal,
           business: c.names.business + ": " + c.legal,
         } as Record<string, string>
       )[pageKey]);
+const allArticles = article ? await getCollection("articles") : [];
+const relatedArticles = allArticles.filter(
+  (a) =>
+    a.data.lang === lang &&
+    article?.data.related.includes(a.data.translationKey),
+);
 const rendered = article ? await render(article) : null;
 const Content = rendered?.Content;
 ---
@@ -75,27 +88,71 @@ const Content = rendered?.Content;
   {pageKey === "home" ? (
     <Home lang={lang} />
   ) : article && Content ? (
-    <article class="article shell">
-      <p class="eyebrow">{c.names.blog}</p>
-      <h1>{title}</h1>
-      <p class="lead">{article.data.excerpt}</p>
-      <p class="fine">
-        {c.author} · {c.draft}
-      </p>
-      <div class="prose">
-        <Content />
-      </div>
-      <aside class="sources">
-        <h2>{c.sources}</h2>
-        <ul>
-          {article.data.sources.map((s: any) => (
-            <li>
-              <a href={s.url}>{s.label}</a>
-            </li>
-          ))}
-        </ul>
-      </aside>
-    </article>
+    <>
+      <article class="article shell">
+        <p class="eyebrow">{c.names.blog}</p>
+        <h1>{title}</h1>
+        <p class="lead">{article.data.excerpt}</p>
+        <p class="fine">
+          {c.author} · {c.draft}{" "}
+          <time datetime={article.data.preparedAt}>
+            {new Intl.DateTimeFormat(lang + "-CH", {
+              dateStyle: "long",
+              timeZone: "UTC",
+            }).format(new Date(article.data.preparedAt))}
+          </time>
+          {article.data.updatedAt && (
+            <>
+              {" "}
+              ·{" "}
+              {
+                {
+                  en: "Updated",
+                  de: "Aktualisiert",
+                  fr: "Mis à jour",
+                  it: "Aggiornato",
+                }[lang]
+              }{" "}
+              <time datetime={article.data.updatedAt}>
+                {new Intl.DateTimeFormat(lang + "-CH", {
+                  dateStyle: "long",
+                  timeZone: "UTC",
+                }).format(new Date(article.data.updatedAt))}
+              </time>
+            </>
+          )}
+        </p>
+        <div class="prose">
+          <Content />
+        </div>
+        <nav class="sources" aria-label={c.related}>
+          <h2>{c.related}</h2>
+          <ul>
+            {relatedArticles.map((a) => (
+              <li>
+                <a href={`${path(lang, "blog")}${a.data.slug}/`}>
+                  {a.data.title}
+                </a>
+              </li>
+            ))}
+          </ul>
+          <p>
+            <a href={path(lang, "moveout")}>{c.names.moveout}</a>
+          </p>
+        </nav>
+        <aside class="sources">
+          <h2>{c.sources}</h2>
+          <ul>
+            {article.data.sources.map((s: any) => (
+              <li>
+                <a href={s.url}>{s.label}</a>
+              </li>
+            ))}
+          </ul>
+        </aside>
+      </article>
+      <CTA lang={lang} />
+    </>
   ) : (
     <Page lang={lang} pageKey={pageKey} />
   )}

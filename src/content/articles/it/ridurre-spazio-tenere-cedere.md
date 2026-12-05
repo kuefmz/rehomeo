@@ -3,15 +3,24 @@ translationKey: "guide-12"
 lang: "it"
 slug: "ridurre-spazio-tenere-cedere"
 title: "Ridurre lo spazio: cosa tenere e cosa cedere"
-description: "Scegli prima cosa entra nella prossima casa."
+description: "Indicazioni pratiche: Scegliere in base allo spazio disponibile. Misura la prossima abitazione prima di decidere."
 excerpt: "Scegli prima cosa entra nella prossima casa."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-13", "guide-15"]
 sources: [{"label": "UFAM: Economia circolare", "url": "https://www.bafu.admin.ch/it/economia-circolare"}, {"label": "UFAM: Preparazione per il riutilizzo (fonte in inglese)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Scegli prima cosa entra nella prossima casa. Misura stanze, porte e mobili e privilegia ciò che usi e puoi collocare bene. Tenere tutto «per sicurezza» rinvia le decisioni e può trasformare il deposito in un problema.
+
+## Scegliere in base allo spazio disponibile
+
+Misura la prossima abitazione prima di decidere. Un oggetto utile può essere troppo grande per la nuova stanza o per l’accesso. Parti dalle esigenze quotidiane e dalle priorità personali. Valuta il contenuto del deposito invece di pagare per scatole mai esaminate.
+
+- Misurare le stanze a destinazione.
+- Concordare con gli altri proprietari.
+- Fissare una scadenza per le decisioni.
 
 ## Pianificare i dettagli
 

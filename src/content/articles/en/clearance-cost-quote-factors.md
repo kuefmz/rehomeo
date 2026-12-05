@@ -3,15 +3,24 @@ translationKey: "guide-15"
 lang: "en"
 slug: "clearance-cost-quote-factors"
 title: "Planning clearance costs: a personalised quote"
-description: "A personalised quote depends on the work, not just the number of rooms."
+description: "Practical steps: Compare quotations on the same inventory. Send each provider the same list and access details."
 excerpt: "A personalised quote depends on the work, not just the number of rooms."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-01", "guide-03"]
 sources: [{"label": "FOEN: Circular economy", "url": "https://www.bafu.admin.ch/en/circular-economy"}, {"label": "FOEN: Preparation for reuse", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 A personalised quote depends on the work, not just the number of rooms. Item volume, weight, floor, lift access, carry distance, dismantling, travel and agreed handling can change the scope. A small apartment with awkward access can require different work from a larger, easily accessible one.
+
+## Compare quotations on the same inventory
+
+Send each provider the same list and access details. Ask whether labour, vehicle, travel, dismantling and agreed handling are included and how additions are priced. A low headline figure can cover a different scope. Keep written exclusions beside the total and ask for an updated quote when the inventory changes.
+
+- Check included rooms and quantities.
+- Ask about access-related costs.
+- Approve changes before extra work starts.
 
 ## Plan the details
 

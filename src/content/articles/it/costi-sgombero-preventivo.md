@@ -3,15 +3,24 @@ translationKey: "guide-15"
 lang: "it"
 slug: "costi-sgombero-preventivo"
 title: "Pianificare i costi: fattori di un preventivo personalizzato"
-description: "Un preventivo personalizzato dipende dal lavoro, non soltanto dal numero di stanze."
+description: "Indicazioni pratiche: Confrontare preventivi sullo stesso inventario. Invia a ogni fornitore la stessa lista e gli stessi accessi."
 excerpt: "Un preventivo personalizzato dipende dal lavoro, non soltanto dal numero di stanze."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-01", "guide-03"]
 sources: [{"label": "UFAM: Economia circolare", "url": "https://www.bafu.admin.ch/it/economia-circolare"}, {"label": "UFAM: Preparazione per il riutilizzo (fonte in inglese)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Un preventivo personalizzato dipende dal lavoro, non soltanto dal numero di stanze. Volume, peso, piano, ascensore, distanza a mano, smontaggio, viaggio e gestione concordata influenzano l’ambito. Un piccolo appartamento difficile da raggiungere può richiedere lavoro diverso da uno grande accessibile.
+
+## Confrontare preventivi sullo stesso inventario
+
+Invia a ogni fornitore la stessa lista e gli stessi accessi. Chiedi se lavoro, veicolo, viaggio, smontaggio e gestione sono compresi e come si calcolano le aggiunte. Un prezzo basso può coprire un ambito diverso. Annota le esclusioni e aggiorna il preventivo quando cambia la lista.
+
+- Verificare stanze e quantità incluse.
+- Chiedere costi legati all’accesso.
+- Approvare aggiunte prima del lavoro extra.
 
 ## Pianificare i dettagli
 

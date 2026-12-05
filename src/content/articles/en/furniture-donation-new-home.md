@@ -3,15 +3,24 @@ translationKey: "guide-13"
 lang: "en"
 slug: "furniture-donation-new-home"
 title: "How furniture donation can support a new home"
-description: "A suitable table, bed frame or set of kitchenware can help someone equip a home when they need those things."
+description: "Practical steps: Prepare a donation offer that can be assessed. Offer specific pieces with dimensions, condition and a realistic collection window."
 excerpt: "A suitable table, bed frame or set of kitchenware can help someone equip a home when they need those things."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-14", "guide-01"]
 sources: [{"label": "FOEN: Circular economy", "url": "https://www.bafu.admin.ch/en/circular-economy"}, {"label": "FOEN: Preparation for reuse", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 A suitable table, bed frame or set of kitchenware can help someone equip a home when they need those things. Usefulness depends on the recipient’s circumstances: dimensions, completeness and delivery arrangements are important. Donation should respond to a real need, not merely move unwanted goods somewhere else.
+
+## Prepare a donation offer that can be assessed
+
+Offer specific pieces with dimensions, condition and a realistic collection window. Ask whether a recipient wants the item before reserving transport. Donations can be declined because of limited space or unsuitable condition even when the furniture looks good. Keep a paid removal alternative in your plan if handover cannot be arranged.
+
+- Confirm the recipient and collection date.
+- Disclose all defects beforehand.
+- Ask whether transport costs remain yours.
 
 ## Plan the details
 

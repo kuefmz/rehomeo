@@ -3,15 +3,24 @@ translationKey: "guide-06"
 lang: "it"
 slug: "piccoli-oggetti-domestici"
 title: "Piccoli oggetti domestici per una nuova casa"
-description: "I piccoli oggetti possono restare utili se completi, puliti e identificabili."
+description: "Indicazioni pratiche: Preparare i piccoli oggetti per la valutazione. Dividi stoviglie, libri e oggetti domestici in gruppi etichettati."
 excerpt: "I piccoli oggetti possono restare utili se completi, puliti e identificabili."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-07", "guide-09"]
 sources: [{"label": "UFAM: Economia circolare", "url": "https://www.bafu.admin.ch/it/economia-circolare"}, {"label": "UFAM: Preparazione per il riutilizzo (fonte in inglese)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 I piccoli oggetti possono restare utili se completi, puliti e identificabili. Utensili, libri, stoviglie e contenitori possono essere valutati singolarmente. Un sacco misto indicato solo come «oggetti di casa» rende difficile valutare utilità e gestione.
+
+## Preparare i piccoli oggetti per la valutazione
+
+Dividi stoviglie, libri e oggetti domestici in gruppi etichettati. Evita scatole chiuse con contenuti misti non controllati. Proteggi bordi e parti fragili. Togli documenti personali da libri e cassetti. Chiedi come imballare gli oggetti prima di riempire i contenitori.
+
+- Separare pezzi rotti dai servizi utilizzabili.
+- Stimare quantità per categoria.
+- Conservare documenti e dispositivi con dati.
 
 ## Pianificare i dettagli
 

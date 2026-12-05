@@ -3,15 +3,28 @@ translationKey: "guide-04"
 lang: "de"
 slug: "wohnungsraeumung-organisieren"
 title: "Eine komplette Wohnungsräumung organisieren"
-description: "Eine vollständige Räumung braucht einen konkreten Umfang."
+description: "Praktische Hinweise: Den Räumungsumfang pro Raum dokumentieren. Erfassen Sie pro Gegenstand Raum, Anzahl, Zustand, Behalten oder Abholen sowie Demontagebedarf."
 excerpt: "Eine vollständige Räumung braucht einen konkreten Umfang."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-05", "guide-07"]
 sources: [{"label": "BAFU: Kreislaufwirtschaft", "url": "https://www.bafu.admin.ch/de/kreislaufwirtschaft"}, {"label": "BAFU: Vorbereitung zur Wiederverwendung (englische Quelle)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Eine vollständige Räumung braucht einen konkreten Umfang. «Die Wohnung leeren» kann für Eigentümer, Mieter und Abholteam Verschiedenes bedeuten. Halten Sie Räume, Lagerflächen und Gegenstände fest, bevor Sie nach einem Preis fragen.
+
+## Den Räumungsumfang pro Raum dokumentieren
+
+Erfassen Sie pro Gegenstand Raum, Anzahl, Zustand, Behalten oder Abholen sowie Demontagebedarf. Nummerieren Sie ähnliche Möbel, damit der bleibende Schreibtisch nicht mit dem abzuholenden verwechselt wird. Prüfen Sie die Liste nach dem Packen nochmals, wenn verdeckte Inhalte sichtbar werden.
+
+- Lagerräume ausdrücklich benennen.
+- Einbauten der Vermieterschaft kennzeichnen.
+- Änderungen vor der Ankunft melden.
+
+## Vor der verbindlichen Möbelabholung
+
+Nennen Sie Postleitzahl, Stockwerk, Lift, Anzahl und Zustand der Möbel. Klären Sie die Demontage von Schränken oder Betten sowie Parkmöglichkeiten und Hauszugang. Lassen Sie Arbeitsaufwand, Transport, Demontage und den Umgang mit nicht wiederverwendbaren Sachen schriftlich festhalten. Vergleichen Sie den Leistungsumfang und nicht nur den Gesamtpreis.
 
 ## Die Details planen
 
@@ -47,3 +60,5 @@ Kundinnen und Kunden bezahlen Räumung und Abholung, sofern nichts anderes ausdr
 - [Möbel & Haushaltsgegenstände abholen](/de/moebelabholung/)
 
 [Offerte anfragen](/de/offerte-anfragen/) — Erzählen Sie uns von Ihrer Wohnung.
+
+[Auszug in der Schweiz: Wohnung räumen & Möbel abholen](/de/auszug/)

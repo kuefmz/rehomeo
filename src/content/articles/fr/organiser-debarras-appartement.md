@@ -3,15 +3,28 @@ translationKey: "guide-04"
 lang: "fr"
 slug: "organiser-debarras-appartement"
 title: "Organiser un débarras complet d’appartement"
-description: "Un débarras complet exige un périmètre précis."
+description: "Conseils pratiques : Documenter le périmètre pièce par pièce. Prévoyez une ligne par objet : pièce, quantité, état, à garder ou enlever, démontage."
 excerpt: "Un débarras complet exige un périmètre précis."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-05", "guide-07"]
 sources: [{"label": "OFEV : Économie circulaire", "url": "https://www.bafu.admin.ch/fr/economie-circulaire"}, {"label": "OFEV : Préparation au réemploi (source en anglais)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Un débarras complet exige un périmètre précis. « Vider l’appartement » peut signifier différentes choses pour propriétaire, locataire et équipe. Écrivez les pièces, espaces de stockage et objets concernés avant de demander un prix.
+
+## Documenter le périmètre pièce par pièce
+
+Prévoyez une ligne par objet : pièce, quantité, état, à garder ou enlever, démontage. Numérotez les meubles semblables pour distinguer le bureau qui reste de celui qui part. Revoyez l’inventaire après les cartons, lorsque les contenus cachés deviennent visibles.
+
+- Nommer les espaces de stockage.
+- Identifier les équipements du bailleur.
+- Signaler les changements avant l’arrivée.
+
+## Avant de confirmer l’enlèvement des meubles
+
+Indiquez code postal, étage, ascenseur, quantités et état des objets. Précisez le démontage des armoires ou lits et les contraintes de stationnement et d’accès. Demandez un périmètre écrit couvrant travail, transport, démontage et traitement des objets inadaptés au réemploi. Comparez les prestations incluses, pas seulement le prix total.
 
 ## Planifier les détails
 
@@ -47,3 +60,5 @@ Les clients paient la collecte et le débarras, sauf accord contraire explicite.
 - [Collecte de meubles et objets ménagers](/fr/collecte-meubles/)
 
 [Demander un devis](/fr/demander-un-devis/) — Parlez-nous de votre logement.
+
+[Départ du logement en Suisse : débarras et enlèvement](/fr/demenagement/)

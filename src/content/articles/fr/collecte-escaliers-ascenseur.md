@@ -3,15 +3,28 @@ translationKey: "guide-08"
 lang: "fr"
 slug: "collecte-escaliers-ascenseur"
 title: "Collecte de meubles : escaliers et ascenseur limité"
-description: "L’accès influence le travail et le devis."
+description: "Conseils pratiques : Mesurer tout le parcours des meubles. Mesurez la porte la plus étroite, les virages d’escalier et l’ouverture de l’ascenseur."
 excerpt: "L’accès influence le travail et le devis."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-09", "guide-11"]
 sources: [{"label": "OFEV : Économie circulaire", "url": "https://www.bafu.admin.ch/fr/economie-circulaire"}, {"label": "OFEV : Préparation au réemploi (source en anglais)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 L’accès influence le travail et le devis. « Il y a un ascenseur » ne suffit pas si le meuble ne passe pas par sa porte. Décrivez étage, ouverture, cabine, tournants d’escalier et trajet jusqu’au point de chargement.
+
+## Mesurer tout le parcours des meubles
+
+Mesurez la porte la plus étroite, les virages d’escalier et l’ouverture de l’ascenseur. Un ascenseur pour personnes n’accueille pas forcément un canapé. Décrivez marches d’entrée et distance au véhicule. Faites évaluer les passages difficiles plutôt que de soulever dangereusement ou modifier le bâtiment.
+
+- Indiquer étage et dimensions de l’ascenseur.
+- Décrire virages et plafonds bas.
+- Convenir du démontage et du portage.
+
+## Quatre à six semaines avant le départ
+
+Inspectez logement, cave et balcon. Classez les objets : à garder, vendre, donner ou enlever. Mesurez les grands meubles, portes, escaliers et ascenseur. Contactez les destinataires possibles assez tôt et fixez une date limite de collecte pour qu’un canapé non récupéré ne bloque pas la suite.
 
 ## Planifier les détails
 
@@ -47,3 +60,5 @@ Les clients paient la collecte et le débarras, sauf accord contraire explicite.
 - [Collecte de meubles et objets ménagers](/fr/collecte-meubles/)
 
 [Demander un devis](/fr/demander-un-devis/) — Parlez-nous de votre logement.
+
+[Départ du logement en Suisse : débarras et enlèvement](/fr/demenagement/)

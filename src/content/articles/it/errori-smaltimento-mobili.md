@@ -3,15 +3,24 @@ translationKey: "guide-10"
 lang: "it"
 slug: "errori-smaltimento-mobili"
 title: "Errori comuni nello smaltimento dei mobili"
-description: "Un errore evitabile è organizzare la rimozione prima di decidere il risultato desiderato."
+description: "Indicazioni pratiche: Evitare problemi di smaltimento all’ultimo giorno. Lasciare mobili accanto ai cassonetti comuni non costituisce un percorso di smaltimento approvato."
 excerpt: "Un errore evitabile è organizzare la rimozione prima di decidere il risultato desiderato."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-11", "guide-13"]
 sources: [{"label": "UFAM: Economia circolare", "url": "https://www.bafu.admin.ch/it/economia-circolare"}, {"label": "UFAM: Preparazione per il riutilizzo (fonte in inglese)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Un errore evitabile è organizzare la rimozione prima di decidere il risultato desiderato. Ritiro, donazione e smaltimento hanno scopi diversi. Lasciare mobili all’aperto senza permesso o istruzioni può inoltre danneggiare con il maltempo oggetti ancora utili.
+
+## Evitare problemi di smaltimento all’ultimo giorno
+
+Lasciare mobili accanto ai cassonetti comuni non costituisce un percorso di smaltimento approvato. Verifica le istruzioni attuali del Comune o dell’amministrazione prima di mettere oggetti fuori. Per un ritiro concordato, libera l’accesso e conferma i pezzi. Una cancellazione richiede un nuovo piano.
+
+- Verificare direttamente le regole locali.
+- Non bloccare porte o corridoi.
+- Concordare la gestione dei mobili inutilizzabili.
 
 ## Pianificare i dettagli
 

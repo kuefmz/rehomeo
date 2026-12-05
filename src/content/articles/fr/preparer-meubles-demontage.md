@@ -3,15 +3,24 @@ translationKey: "guide-09"
 lang: "fr"
 slug: "preparer-meubles-demontage"
 title: "Préparer les meubles pour la collecte et le démontage"
-description: "La préparation doit préserver l’utilité tout en facilitant la collecte."
+description: "Conseils pratiques : Identifier les pièces après démontage. Demandez si les meubles doivent rester montés pour inspection ou être démontés pour le transport."
 excerpt: "La préparation doit préserver l’utilité tout en facilitant la collecte."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-10", "guide-12"]
 sources: [{"label": "OFEV : Économie circulaire", "url": "https://www.bafu.admin.ch/fr/economie-circulaire"}, {"label": "OFEV : Préparation au réemploi (source en anglais)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 La préparation doit préserver l’utilité tout en facilitant la collecte. Videz les armoires, retirez les affaires personnelles et rassemblez tablettes et fixations. Demandez si le démontage est inclus et qui s’en charge avant de commencer.
+
+## Identifier les pièces après démontage
+
+Demandez si les meubles doivent rester montés pour inspection ou être démontés pour le transport. Étiquetez les panneaux et gardez les fixations dans un sachet identifié avec le meuble. Déconnexion électrique et unités lourdes fixées demandent une aide adaptée. Des pièces manquantes peuvent empêcher le remontage.
+
+- Photographier le meuble monté.
+- Signaler les dommages découverts.
+- Convenir des outils et du portage.
 
 ## Planifier les détails
 

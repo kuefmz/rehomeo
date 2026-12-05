@@ -3,15 +3,24 @@ translationKey: "guide-10"
 lang: "de"
 slug: "fehler-moebelentsorgung-vermeiden"
 title: "Häufige Fehler bei der Möbelentsorgung vermeiden"
-description: "Ein vermeidbarer Fehler ist, den Abtransport zu organisieren, bevor das gewünschte Ergebnis feststeht."
+description: "Praktische Hinweise: Entsorgungsprobleme am letzten Tag vermeiden. Möbel neben Gemeinschaftscontainern sind kein bestätigter Entsorgungsweg."
 excerpt: "Ein vermeidbarer Fehler ist, den Abtransport zu organisieren, bevor das gewünschte Ergebnis feststeht."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-11", "guide-13"]
 sources: [{"label": "BAFU: Kreislaufwirtschaft", "url": "https://www.bafu.admin.ch/de/kreislaufwirtschaft"}, {"label": "BAFU: Vorbereitung zur Wiederverwendung (englische Quelle)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Ein vermeidbarer Fehler ist, den Abtransport zu organisieren, bevor das gewünschte Ergebnis feststeht. Abholung, Spende und Entsorgung haben unterschiedliche Zwecke. Möbel ohne Erlaubnis oder Anweisung draussen abzustellen kann ausserdem noch brauchbare Stücke durch Witterung beschädigen.
+
+## Entsorgungsprobleme am letzten Tag vermeiden
+
+Möbel neben Gemeinschaftscontainern sind kein bestätigter Entsorgungsweg. Prüfen Sie die aktuellen Vorgaben von Gemeinde oder Verwaltung, bevor Sie etwas draussen abstellen. Halten Sie bei vereinbarter Abholung den Weg frei und bestätigen Sie die Gegenstände. Bei Absagen brauchen Sie eine neue Lösung.
+
+- Örtliche Vorgaben direkt prüfen.
+- Türen und Gemeinschaftsflächen freihalten.
+- Behandlung unbrauchbarer Möbel vereinbaren.
 
 ## Die Details planen
 

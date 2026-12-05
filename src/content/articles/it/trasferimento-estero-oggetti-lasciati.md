@@ -3,15 +3,24 @@ translationKey: "guide-11"
 lang: "it"
 slug: "trasferimento-estero-oggetti-lasciati"
 title: "Trasferirsi all’estero: gestire ciò che lasci in Svizzera"
-description: "Un trasloco internazionale richiede due inventari: ciò che viaggia e ciò che resta."
+description: "Indicazioni pratiche: Coordinare lo sgombero prima della partenza. Pianifica dalle date di viaggio e riconsegna."
 excerpt: "Un trasloco internazionale richiede due inventari: ciò che viaggia e ciò che resta."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-12", "guide-14"]
 sources: [{"label": "UFAM: Economia circolare", "url": "https://www.bafu.admin.ch/it/economia-circolare"}, {"label": "UFAM: Preparazione per il riutilizzo (fonte in inglese)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Un trasloco internazionale richiede due inventari: ciò che viaggia e ciò che resta. La richiesta Rehomeo riguarda il secondo. Dogana, spedizione e consegna nella prossima casa sono argomenti separati dal ritiro degli oggetti lasciati.
+
+## Coordinare lo sgombero prima della partenza
+
+Pianifica dalle date di viaggio e riconsegna. Se parti prima del ritiro, individua chi può aprire e autorizzare modifiche. Conserva inventario e foto accessibili a distanza. La spedizione internazionale è distinta dal ritiro degli oggetti lasciati in Svizzera.
+
+- Nominare un referente locale e un sostituto.
+- Separare presto bagagli e documenti di viaggio.
+- Concordare l’approvazione delle ultime modifiche.
 
 ## Pianificare i dettagli
 

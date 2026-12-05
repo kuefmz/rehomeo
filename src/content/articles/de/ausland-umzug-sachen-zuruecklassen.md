@@ -3,15 +3,24 @@ translationKey: "guide-11"
 lang: "de"
 slug: "ausland-umzug-sachen-zuruecklassen"
 title: "Ins Ausland ziehen: zurückgelassene Sachen planen"
-description: "Ein internationaler Umzug braucht zwei Listen: was mitreist und was zurückbleibt."
+description: "Praktische Hinweise: Die Räumung vor der Ausreise koordinieren. Planen Sie von Abreise und Wohnungsübergabe rückwärts."
 excerpt: "Ein internationaler Umzug braucht zwei Listen: was mitreist und was zurückbleibt."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-12", "guide-14"]
 sources: [{"label": "BAFU: Kreislaufwirtschaft", "url": "https://www.bafu.admin.ch/de/kreislaufwirtschaft"}, {"label": "BAFU: Vorbereitung zur Wiederverwendung (englische Quelle)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Ein internationaler Umzug braucht zwei Listen: was mitreist und was zurückbleibt. Rehomeos Räumungsanfrage betrifft die zweite Liste. Zoll, Fracht und Lieferung in die nächste Wohnung sind separate Themen und nicht Teil einer angenommenen Möbelabholung.
+
+## Die Räumung vor der Ausreise koordinieren
+
+Planen Sie von Abreise und Wohnungsübergabe rückwärts. Falls Sie vor der Abholung reisen, bestimmen Sie eine Person mit Zugang und klären Sie deren Befugnis für Änderungen. Halten Sie Liste und Fotos auch unterwegs verfügbar. Auslandtransport und Abholung zurückgelassener Sachen sind unterschiedliche Aufgaben.
+
+- Kontaktperson und Vertretung benennen.
+- Reiseunterlagen und Gepäck früh trennen.
+- Freigabe letzter Änderungen vereinbaren.
 
 ## Die Details planen
 

@@ -3,15 +3,24 @@ translationKey: "guide-09"
 lang: "en"
 slug: "prepare-furniture-dismantling"
 title: "Preparing furniture for collection and dismantling"
-description: "Preparation should preserve usefulness while making collection practical."
+description: "Practical steps: Keep dismantled furniture identifiable. Ask whether furniture should stay assembled for inspection or be dismantled for transport."
 excerpt: "Preparation should preserve usefulness while making collection practical."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-10", "guide-12"]
 sources: [{"label": "FOEN: Circular economy", "url": "https://www.bafu.admin.ch/en/circular-economy"}, {"label": "FOEN: Preparation for reuse", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Preparation should preserve usefulness while making collection practical. Empty cupboards, remove private belongings and set aside loose shelves or fixings. Ask whether dismantling is included and who is responsible before taking anything apart.
+
+## Keep dismantled furniture identifiable
+
+Ask whether furniture should stay assembled for inspection or be dismantled for transport. If dismantling is agreed, label matching panels and put fittings in a labelled bag kept with the item. Do not disconnect wired appliances or tackle heavy fixed units without suitable professional help. Missing parts can prevent otherwise usable furniture from being reassembled.
+
+- Photograph the assembled item first.
+- Record damage found during dismantling.
+- Agree who supplies tools and carries the parts.
 
 ## Plan the details
 

@@ -3,15 +3,24 @@ translationKey: "guide-05"
 lang: "en"
 slug: "furniture-suitable-for-reuse"
 title: "What makes used furniture suitable for reuse?"
-description: "Useful furniture should be safe, reasonably clean and practical for another home."
+description: "Practical steps: Describe condition honestly. Describe loose joints, stains, missing shelves and smells before anyone schedules a trip."
 excerpt: "Useful furniture should be safe, reasonably clean and practical for another home."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-06", "guide-08"]
 sources: [{"label": "FOEN: Circular economy", "url": "https://www.bafu.admin.ch/en/circular-economy"}, {"label": "FOEN: Preparation for reuse", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Useful furniture should be safe, reasonably clean and practical for another home. A familiar mark or minor cosmetic defect may be acceptable to someone; unstable joints, damp or missing essential parts need a different assessment. Suitability is decided case by case, not by brand or age alone.
+
+## Describe condition honestly
+
+Describe loose joints, stains, missing shelves and smells before anyone schedules a trip. A photograph of the whole item alone can hide damage. Include a close view of each defect and say whether the item has been stored in a damp cellar. Uncertain condition requires assessment rather than an assumption of acceptance.
+
+- Check underneath upholstered furniture.
+- Count shelves, legs and fittings.
+- Report pests or mould before handling.
 
 ## Plan the details
 

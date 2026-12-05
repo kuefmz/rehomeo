@@ -3,15 +3,24 @@ translationKey: "guide-14"
 lang: "fr"
 slug: "reemploi-recyclage-elimination"
 title: "Réemploi, recyclage et élimination : les différences"
-description: "Le réemploi conserve l’objet pour servir encore."
+description: "Conseils pratiques : Distinguer réemploi et récupération des matières. Un objet entier utilisable et ses matériaux recyclables suivent des parcours différents."
 excerpt: "Le réemploi conserve l’objet pour servir encore."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-15", "guide-02"]
 sources: [{"label": "OFEV : Économie circulaire", "url": "https://www.bafu.admin.ch/fr/economie-circulaire"}, {"label": "OFEV : Préparation au réemploi (source en anglais)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Le réemploi conserve l’objet pour servir encore. Le recyclage transforme des matières pour les utiliser à nouveau. L’élimination est une voie de traitement des déchets qui ne prolonge pas l’usage du même meuble. Appeler les trois « recyclage » masque des décisions utiles.
+
+## Distinguer réemploi et récupération des matières
+
+Un objet entier utilisable et ses matériaux recyclables suivent des parcours différents. Gardez les meubles propres identifiables, séparés des déchets. Demandez comment les objets refusés seront traités et si cela modifie le prix. Équipements électriques et matériaux particuliers peuvent nécessiter une évaluation distincte.
+
+- Lister matériaux mélangés et appareils électriques.
+- Demander le parcours prévu avant la collecte.
+- Ne pas présumer un recyclage inclus.
 
 ## Planifier les détails
 

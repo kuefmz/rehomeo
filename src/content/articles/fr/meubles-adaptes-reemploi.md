@@ -3,15 +3,24 @@ translationKey: "guide-05"
 lang: "fr"
 slug: "meubles-adaptes-reemploi"
 title: "Quels meubles d’occasion conviennent au réemploi ?"
-description: "Un meuble utile doit être sûr, suffisamment propre et pratique pour un autre foyer."
+description: "Conseils pratiques : Décrire honnêtement l’état. Signalez assemblages instables, taches, étagères manquantes et odeurs avant de fixer un déplacement."
 excerpt: "Un meuble utile doit être sûr, suffisamment propre et pratique pour un autre foyer."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-06", "guide-08"]
 sources: [{"label": "OFEV : Économie circulaire", "url": "https://www.bafu.admin.ch/fr/economie-circulaire"}, {"label": "OFEV : Préparation au réemploi (source en anglais)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Un meuble utile doit être sûr, suffisamment propre et pratique pour un autre foyer. Une petite marque peut convenir ; des assemblages instables, de l’humidité ou des pièces essentielles absentes nécessitent une autre évaluation. L’âge et la marque ne déterminent pas seuls l’acceptation.
+
+## Décrire honnêtement l’état
+
+Signalez assemblages instables, taches, étagères manquantes et odeurs avant de fixer un déplacement. Une vue générale peut cacher les défauts. Ajoutez des gros plans et précisez un éventuel stockage humide. Un état incertain demande une évaluation, sans présumer l’acceptation.
+
+- Inspecter le dessous des meubles rembourrés.
+- Compter étagères, pieds et fixations.
+- Signaler nuisibles ou moisissures en amont.
 
 ## Planifier les détails
 

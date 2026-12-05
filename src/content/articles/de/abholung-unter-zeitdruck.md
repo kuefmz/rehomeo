@@ -3,15 +3,28 @@ translationKey: "guide-07"
 lang: "de"
 slug: "abholung-unter-zeitdruck"
 title: "Ausziehen unter Zeitdruck: Abholung planen"
-description: "Eine Anfrage ist kein reservierter Termin."
+description: "Praktische Hinweise: Vor der Frist eine Ausweichlösung planen. Ein Wunschtermin ist keine bestätigte Abholung."
 excerpt: "Eine Anfrage ist kein reservierter Termin."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-08", "guide-10"]
 sources: [{"label": "BAFU: Kreislaufwirtschaft", "url": "https://www.bafu.admin.ch/de/kreislaufwirtschaft"}, {"label": "BAFU: Vorbereitung zur Wiederverwendung (englische Quelle)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Eine Anfrage ist kein reservierter Termin. Nennen Sie bei naher Übergabe die endgültige Frist und mögliche Zugangszeiten und verlangen Sie eine ausdrückliche Bestätigung. Lassen Sie wenn möglich einen Puffer zwischen Abholung und Wohnungsübergabe.
+
+## Vor der Frist eine Ausweichlösung planen
+
+Ein Wunschtermin ist keine bestätigte Abholung. Fragen Sie nach der verbindlichen Bestätigung und dem Vorgehen bei geändertem Zugang. Sagt ein Käufer ab, melden Sie die zusätzlichen Möbel, statt sie stillschweigend zur bestehenden Offerte hinzuzufügen. Eine Kontaktperson sollte bis zum Abschluss erreichbar bleiben.
+
+- Zugang und Zeitfenster schriftlich bestätigen.
+- Reinigung und Schlüsselübergabe getrennt planen.
+- Zeit für nicht abgeholte Sachen lassen.
+
+## Räumung, Endreinigung und Wohnungsübergabe
+
+Bewahren Sie Ausweise, Schlüssel, Medikamente und mitgenommene Sachen getrennt auf. Klären Sie den Zugang am Abholtag. Planen Sie die Räumung vor der Endreinigung und lassen Sie Zeit für Änderungen. Prüfen Sie danach Schränke, Keller und die vereinbarte Gegenstandsliste. Massgeblich für die Übergabe sind Ihr Mietvertrag und die Absprachen mit der Verwaltung.
 
 ## Die Details planen
 
@@ -47,3 +60,5 @@ Kundinnen und Kunden bezahlen Räumung und Abholung, sofern nichts anderes ausdr
 - [Möbel & Haushaltsgegenstände abholen](/de/moebelabholung/)
 
 [Offerte anfragen](/de/offerte-anfragen/) — Erzählen Sie uns von Ihrer Wohnung.
+
+[Auszug in der Schweiz: Wohnung räumen & Möbel abholen](/de/auszug/)

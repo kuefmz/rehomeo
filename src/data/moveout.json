@@ -1,0 +1,142 @@
+{
+  "en": {
+    "title": "Moving out in Switzerland: clearance & furniture removal",
+    "description": "Plan your move-out in Switzerland: clear unwanted furniture, prepare apartment handover and request an individual clearance quote.",
+    "heading": "Plan your move-out from sorting to handover",
+    "intro": "Moving out of an apartment involves several separate jobs. Rehomeo can assess the removal of furniture and household items you are leaving behind. Start with your handover deadline and list what needs to leave each room. Moving your belongings to another address, end-of-tenancy cleaning and repairs need separate arrangements.",
+    "sections": [
+      {
+        "heading": "Four to six weeks before moving out",
+        "text": "Walk through the flat, cellar and balcony. Divide your belongings into keep, sell, give away and removal. Measure large furniture and check doors, stairs and lift dimensions. Contact possible recipients early and set a final collection deadline so an uncollected sofa does not block the rest of the move."
+      },
+      {
+        "heading": "Before confirming furniture removal",
+        "text": "Send the postcode, floor, lift details, item quantities and condition. Explain whether wardrobes or beds need dismantling and whether parking or building access needs coordination. Ask for a written scope covering labour, transport, dismantling and the agreed route for items that cannot be reused. Compare what each quote includes, rather than the total alone."
+      },
+      {
+        "heading": "Collection, cleaning and apartment handover",
+        "text": "Keep passports, keys, medicines and belongings for the new home away from removal items. Confirm who will provide access on collection day. Schedule clearance before final cleaning and leave a buffer for changes. Afterwards, check cupboards, cellar spaces and the agreed item list. Consult your own rental agreement and the property manager for the handover requirements."
+      }
+    ],
+    "faqHeading": "Move-out questions",
+    "faq": [
+      [
+        "Is move-out cleaning included?",
+        "Cleaning is a separate task unless expressly included in your agreement. Ask who is responsible and schedule it after furniture removal."
+      ],
+      [
+        "Can I donate furniture when moving out?",
+        "Suitable items can be assessed for reuse, but acceptance and donation depend on condition, recipient needs and logistics. Collection is not automatically free."
+      ],
+      [
+        "How much does move-out clearance cost?",
+        "The quote depends on volume, access, dismantling, travel and handling. Send a detailed inventory and deadline for an individual assessment."
+      ]
+    ]
+  },
+  "de": {
+    "title": "Auszug in der Schweiz: Wohnung räumen & Möbel abholen",
+    "description": "Auszug in der Schweiz planen: Möbel aussortieren, Wohnungsräumung organisieren und die Wohnungsübergabe mit einer individuellen Offerte vorbereiten.",
+    "heading": "Den Auszug bis zur Wohnungsübergabe planen",
+    "intro": "Beim Auszug stehen Aussortieren, Transport, Räumung und Reinigung an. Rehomeo prüft die Abholung von Möbeln und Haushaltsgegenständen, die Sie zurücklassen. Beginnen Sie mit dem Übergabetermin und einer Liste pro Raum. Umzugstransport, Endreinigung und Reparaturen müssen separat organisiert werden.",
+    "sections": [
+      {
+        "heading": "Vier bis sechs Wochen vor dem Auszug",
+        "text": "Gehen Sie durch Wohnung, Keller und Balkon. Teilen Sie Gegenstände in Behalten, Verkaufen, Verschenken und Abholen ein. Messen Sie grosse Möbel sowie Türen, Treppen und Lift. Fragen Sie mögliche Empfänger frühzeitig an und legen Sie einen letzten Abholtermin fest, damit ein nicht abgeholtes Sofa die weitere Planung nicht blockiert."
+      },
+      {
+        "heading": "Vor der verbindlichen Möbelabholung",
+        "text": "Nennen Sie Postleitzahl, Stockwerk, Lift, Anzahl und Zustand der Möbel. Klären Sie die Demontage von Schränken oder Betten sowie Parkmöglichkeiten und Hauszugang. Lassen Sie Arbeitsaufwand, Transport, Demontage und den Umgang mit nicht wiederverwendbaren Sachen schriftlich festhalten. Vergleichen Sie den Leistungsumfang und nicht nur den Gesamtpreis."
+      },
+      {
+        "heading": "Räumung, Endreinigung und Wohnungsübergabe",
+        "text": "Bewahren Sie Ausweise, Schlüssel, Medikamente und mitgenommene Sachen getrennt auf. Klären Sie den Zugang am Abholtag. Planen Sie die Räumung vor der Endreinigung und lassen Sie Zeit für Änderungen. Prüfen Sie danach Schränke, Keller und die vereinbarte Gegenstandsliste. Massgeblich für die Übergabe sind Ihr Mietvertrag und die Absprachen mit der Verwaltung."
+      }
+    ],
+    "faqHeading": "Fragen zum Auszug",
+    "faq": [
+      [
+        "Ist die Endreinigung enthalten?",
+        "Reinigung ist nur bei ausdrücklicher Vereinbarung enthalten. Klären Sie die Zuständigkeit und planen Sie diese nach der Möbelabholung."
+      ],
+      [
+        "Kann ich beim Auszug Möbel spenden?",
+        "Geeignete Möbel können auf Wiederverwendung geprüft werden. Zustand, Bedarf und Logistik bestimmen die Annahme. Eine Abholung ist dadurch nicht automatisch kostenlos."
+      ],
+      [
+        "Was kostet eine Räumung beim Auszug?",
+        "Menge, Zugang, Demontage, Anfahrt und Behandlung beeinflussen die Offerte. Senden Sie eine genaue Liste und Ihren Termin zur individuellen Prüfung."
+      ]
+    ]
+  },
+  "fr": {
+    "title": "Départ du logement en Suisse : débarras et enlèvement",
+    "description": "Préparez votre départ en Suisse : tri des meubles, débarras, enlèvement et état des lieux. Demandez un devis personnalisé selon vos objets et vos délais.",
+    "heading": "Préparer le départ jusqu’à la remise des clés",
+    "intro": "Quitter un logement demande de coordonner tri, transport, débarras et nettoyage. Rehomeo évalue l’enlèvement des meubles et objets que vous laissez. Partez de la date de remise des clés et faites un inventaire par pièce. Le transport vers le nouveau logement, le nettoyage de fin de bail et les réparations nécessitent des arrangements distincts.",
+    "sections": [
+      {
+        "heading": "Quatre à six semaines avant le départ",
+        "text": "Inspectez logement, cave et balcon. Classez les objets : à garder, vendre, donner ou enlever. Mesurez les grands meubles, portes, escaliers et ascenseur. Contactez les destinataires possibles assez tôt et fixez une date limite de collecte pour qu’un canapé non récupéré ne bloque pas la suite."
+      },
+      {
+        "heading": "Avant de confirmer l’enlèvement des meubles",
+        "text": "Indiquez code postal, étage, ascenseur, quantités et état des objets. Précisez le démontage des armoires ou lits et les contraintes de stationnement et d’accès. Demandez un périmètre écrit couvrant travail, transport, démontage et traitement des objets inadaptés au réemploi. Comparez les prestations incluses, pas seulement le prix total."
+      },
+      {
+        "heading": "Débarras, nettoyage et état des lieux",
+        "text": "Gardez documents, clés, médicaments et affaires à emporter à l’écart des objets à enlever. Confirmez la personne présente pour l’accès. Prévoyez le débarras avant le nettoyage final avec une marge pour les changements. Vérifiez ensuite placards, cave et inventaire convenu. Consultez votre bail et la gérance pour les exigences de remise du logement."
+      }
+    ],
+    "faqHeading": "Questions sur le départ",
+    "faq": [
+      [
+        "Le nettoyage de fin de bail est-il compris ?",
+        "Le nettoyage est une prestation distincte sauf accord explicite. Confirmez les responsabilités et prévoyez-le après l’enlèvement."
+      ],
+      [
+        "Puis-je donner mes meubles avant le départ ?",
+        "Les objets adaptés sont évalués pour le réemploi. Leur acceptation dépend de leur état, des besoins et de la logistique. La collecte n’est pas automatiquement gratuite."
+      ],
+      [
+        "Combien coûte un débarras avant déménagement ?",
+        "Volume, accès, démontage, déplacement et traitement déterminent le devis. Envoyez un inventaire et votre échéance pour une évaluation individuelle."
+      ]
+    ]
+  },
+  "it": {
+    "title": "Lasciare casa in Svizzera: sgombero e ritiro mobili",
+    "description": "Organizza l’uscita di casa in Svizzera: selezione dei mobili, sgombero, ritiro e riconsegna dell’appartamento. Richiedi un preventivo personalizzato.",
+    "heading": "Preparare l’uscita fino alla riconsegna",
+    "intro": "Lasciare un appartamento richiede di coordinare selezione, trasporto, sgombero e pulizia. Rehomeo valuta il ritiro dei mobili e degli oggetti che lasci. Parti dalla data di riconsegna e prepara un inventario per stanza. Trasporto nella nuova casa, pulizia finale e riparazioni richiedono accordi separati.",
+    "sections": [
+      {
+        "heading": "Da quattro a sei settimane prima",
+        "text": "Controlla casa, cantina e balcone. Dividi gli oggetti tra conservare, vendere, donare e ritirare. Misura mobili grandi, porte, scale e ascensore. Contatta per tempo i possibili destinatari e stabilisci una scadenza per il ritiro, affinché un divano non ritirato non blocchi il resto."
+      },
+      {
+        "heading": "Prima di confermare il ritiro mobili",
+        "text": "Indica codice postale, piano, ascensore, quantità e condizioni. Specifica lo smontaggio di armadi o letti e le esigenze di parcheggio e accesso. Richiedi un accordo scritto su lavoro, trasporto, smontaggio e gestione degli oggetti non riutilizzabili. Confronta le prestazioni comprese, oltre al prezzo complessivo."
+      },
+      {
+        "heading": "Sgombero, pulizia e riconsegna",
+        "text": "Conserva documenti, chiavi, medicinali e oggetti da portare con te lontano da quelli da ritirare. Conferma chi garantirà l’accesso. Pianifica lo sgombero prima della pulizia finale, lasciando margine per modifiche. Controlla poi armadi, cantina e inventario concordato. Consulta il contratto di locazione e l’amministrazione per i requisiti della riconsegna."
+      }
+    ],
+    "faqHeading": "Domande sull’uscita di casa",
+    "faq": [
+      [
+        "La pulizia finale è inclusa?",
+        "La pulizia è separata salvo accordo esplicito. Chiarisci le responsabilità e pianificala dopo il ritiro dei mobili."
+      ],
+      [
+        "Posso donare i mobili prima di lasciare casa?",
+        "Gli oggetti adatti vengono valutati per il riutilizzo. Accettazione e donazione dipendono da condizioni, esigenze e logistica. Il ritiro non è automaticamente gratuito."
+      ],
+      [
+        "Quanto costa lo sgombero prima del trasloco?",
+        "Volume, accesso, smontaggio, viaggio e gestione influenzano il preventivo. Invia un inventario dettagliato e la scadenza per una valutazione individuale."
+      ]
+    ]
+  }
+}

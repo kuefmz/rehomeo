@@ -3,15 +3,24 @@ translationKey: "guide-06"
 lang: "fr"
 slug: "petits-objets-menagers-reemploi"
 title: "Petits objets ménagers pour un nouveau foyer"
-description: "Les petits objets peuvent rester utiles s’ils sont complets, propres et identifiables."
+description: "Conseils pratiques : Préparer les petits objets pour l’évaluation. Triez vaisselle, livres et objets ménagers en groupes étiquetés."
 excerpt: "Les petits objets peuvent rester utiles s’ils sont complets, propres et identifiables."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-07", "guide-09"]
 sources: [{"label": "OFEV : Économie circulaire", "url": "https://www.bafu.admin.ch/fr/economie-circulaire"}, {"label": "OFEV : Préparation au réemploi (source en anglais)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Les petits objets peuvent rester utiles s’ils sont complets, propres et identifiables. Ustensiles, livres, vaisselle et rangements se prêtent à une évaluation individuelle. Un sac mélangé appelé simplement « affaires ménagères » rend l’évaluation et la manutention difficiles.
+
+## Préparer les petits objets pour l’évaluation
+
+Triez vaisselle, livres et objets ménagers en groupes étiquetés. Évitez les cartons fermés au contenu mélangé et non vérifié. Protégez arêtes et pièces fragiles. Retirez les documents personnels des livres et tiroirs. Demandez les préférences d’emballage avant de remplir les contenants.
+
+- Séparer les pièces cassées des ensembles utilisables.
+- Estimer les quantités par catégorie.
+- Garder documents et supports de données.
 
 ## Planifier les détails
 

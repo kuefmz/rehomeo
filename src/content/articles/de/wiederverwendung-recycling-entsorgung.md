@@ -3,15 +3,24 @@ translationKey: "guide-14"
 lang: "de"
 slug: "wiederverwendung-recycling-entsorgung"
 title: "Wiederverwendung, Recycling und Entsorgung unterscheiden"
-description: "Wiederverwendung erhält den Gegenstand für weitere Nutzung."
+description: "Praktische Hinweise: Wiederverwendung und Materialverwertung trennen. Ein ganzes brauchbares Möbel und seine verwertbaren Materialien haben unterschiedliche Wege."
 excerpt: "Wiederverwendung erhält den Gegenstand für weitere Nutzung."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-15", "guide-02"]
 sources: [{"label": "BAFU: Kreislaufwirtschaft", "url": "https://www.bafu.admin.ch/de/kreislaufwirtschaft"}, {"label": "BAFU: Vorbereitung zur Wiederverwendung (englische Quelle)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Wiederverwendung erhält den Gegenstand für weitere Nutzung. Recycling verarbeitet Materialien zur erneuten Verwendung. Entsorgung ist ein Abfallweg, bei dem nicht dasselbe Möbel weiter benutzt wird. Alles «Recycling» zu nennen verdeckt Entscheidungen, die Kundinnen und Kunden verstehen sollten.
+
+## Wiederverwendung und Materialverwertung trennen
+
+Ein ganzes brauchbares Möbel und seine verwertbaren Materialien haben unterschiedliche Wege. Halten Sie saubere wiederverwendbare Gegenstände getrennt von Abfällen. Fragen Sie nach dem Umgang mit abgelehnten Sachen und möglichen Preisänderungen. Besondere Materialien und Elektrogeräte benötigen gegebenenfalls eine separate Prüfung.
+
+- Materialmischungen und Elektrogeräte aufführen.
+- Vorgesehenen Weg vorab erfragen.
+- Recycling nicht stillschweigend voraussetzen.
 
 ## Die Details planen
 

@@ -3,15 +3,24 @@ translationKey: "guide-03"
 lang: "it"
 slug: "ritiro-donazione-smaltimento"
 title: "Ritiro, donazione o smaltimento: come scegliere"
-description: "Il ritiro descrive la logistica di rimozione."
+description: "Indicazioni pratiche: Scegliere un percorso per ogni oggetto. Una casa può richiedere percorsi diversi."
 excerpt: "Il ritiro descrive la logistica di rimozione."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-04", "guide-06"]
 sources: [{"label": "UFAM: Economia circolare", "url": "https://www.bafu.admin.ch/it/economia-circolare"}, {"label": "UFAM: Preparazione per il riutilizzo (fonte in inglese)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Il ritiro descrive la logistica di rimozione. La donazione descrive un trasferimento senza vendita. Lo smaltimento riguarda il fine utilizzo. Non sono termini intercambiabili: pagare il trasporto non stabilisce il destinatario e offrire un mobile gratis non garantisce una nuova casa.
+
+## Scegliere un percorso per ogni oggetto
+
+Una casa può richiedere percorsi diversi. Un tavolo stabile può servire a un destinatario, mentre una sedia danneggiata necessita di una gestione concordata separatamente. Non mescolare rifiuti sconosciuti con le donazioni. Annota le decisioni affinché tutti sappiano cosa accettano.
+
+- Chiedere le esigenze attuali.
+- Elencare separatamente gli oggetti da valutare.
+- Concordare la gestione degli oggetti rifiutati.
 
 ## Pianificare i dettagli
 

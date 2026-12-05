@@ -3,15 +3,24 @@ translationKey: "guide-13"
 lang: "fr"
 slug: "don-meubles-installation"
 title: "Comment un don de meubles peut aider à s’installer"
-description: "Une table adaptée, un cadre de lit ou des ustensiles peuvent aider à équiper un logement quand ils répondent à un besoin."
+description: "Conseils pratiques : Préparer une offre de don évaluable. Proposez des pièces précises avec dimensions, état et créneau réaliste."
 excerpt: "Une table adaptée, un cadre de lit ou des ustensiles peuvent aider à équiper un logement quand ils répondent à un besoin."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-14", "guide-01"]
 sources: [{"label": "OFEV : Économie circulaire", "url": "https://www.bafu.admin.ch/fr/economie-circulaire"}, {"label": "OFEV : Préparation au réemploi (source en anglais)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Une table adaptée, un cadre de lit ou des ustensiles peuvent aider à équiper un logement quand ils répondent à un besoin. Dimensions, état complet et livraison comptent. Le don devrait correspondre à une utilité réelle, pas simplement déplacer des biens indésirables ailleurs.
+
+## Préparer une offre de don évaluable
+
+Proposez des pièces précises avec dimensions, état et créneau réaliste. Vérifiez le besoin du destinataire avant de réserver un transport. Même de beaux meubles peuvent être refusés faute de place ou d’adéquation. Gardez une solution payante si la remise ne peut être organisée à temps.
+
+- Confirmer destinataire et date.
+- Déclarer tous les défauts.
+- Clarifier les frais de transport.
 
 ## Planifier les détails
 

@@ -3,15 +3,24 @@ translationKey: "guide-13"
 lang: "it"
 slug: "donazione-mobili-nuova-casa"
 title: "Come la donazione di mobili può aiutare a creare una casa"
-description: "Un tavolo adatto, una struttura letto o utensili possono aiutare a arredare una casa quando rispondono a un bisogno."
+description: "Indicazioni pratiche: Preparare un’offerta di donazione valutabile. Proponi pezzi specifici con misure, condizioni e un intervallo realistico per il ritiro."
 excerpt: "Un tavolo adatto, una struttura letto o utensili possono aiutare a arredare una casa quando rispondono a un bisogno."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-14", "guide-01"]
 sources: [{"label": "UFAM: Economia circolare", "url": "https://www.bafu.admin.ch/it/economia-circolare"}, {"label": "UFAM: Preparazione per il riutilizzo (fonte in inglese)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Un tavolo adatto, una struttura letto o utensili possono aiutare a arredare una casa quando rispondono a un bisogno. Dimensioni, completezza e consegna contano. Una donazione dovrebbe soddisfare un’utilità reale, non soltanto spostare altrove beni indesiderati.
+
+## Preparare un’offerta di donazione valutabile
+
+Proponi pezzi specifici con misure, condizioni e un intervallo realistico per il ritiro. Verifica le necessità del destinatario prima di prenotare il trasporto. Anche mobili belli possono essere rifiutati per mancanza di spazio. Prevedi un’alternativa a pagamento se la consegna non si organizza in tempo.
+
+- Confermare destinatario e data.
+- Dichiarare tutti i difetti.
+- Chiarire le spese di trasporto.
 
 ## Pianificare i dettagli
 

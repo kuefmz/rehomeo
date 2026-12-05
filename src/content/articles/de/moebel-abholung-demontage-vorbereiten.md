@@ -3,15 +3,24 @@ translationKey: "guide-09"
 lang: "de"
 slug: "moebel-abholung-demontage-vorbereiten"
 title: "Möbel für Abholung und Demontage vorbereiten"
-description: "Vorbereitung soll die Nutzbarkeit erhalten und die Abholung vereinfachen."
+description: "Praktische Hinweise: Zerlegte Möbel zuordnen können. Fragen Sie, ob Möbel zur Prüfung aufgebaut bleiben oder für den Transport zerlegt werden sollen."
 excerpt: "Vorbereitung soll die Nutzbarkeit erhalten und die Abholung vereinfachen."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-10", "guide-12"]
 sources: [{"label": "BAFU: Kreislaufwirtschaft", "url": "https://www.bafu.admin.ch/de/kreislaufwirtschaft"}, {"label": "BAFU: Vorbereitung zur Wiederverwendung (englische Quelle)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Vorbereitung soll die Nutzbarkeit erhalten und die Abholung vereinfachen. Leeren Sie Schränke, entfernen Sie persönliche Dinge und sammeln Sie lose Tablare und Beschläge. Klären Sie vor dem Zerlegen, ob die Demontage enthalten ist und wer sie übernimmt.
+
+## Zerlegte Möbel zuordnen können
+
+Fragen Sie, ob Möbel zur Prüfung aufgebaut bleiben oder für den Transport zerlegt werden sollen. Beschriften Sie zusammengehörige Teile und bewahren Sie Schrauben in einem zugeordneten Beutel auf. Elektroanschlüsse und schwere befestigte Einheiten erfordern geeignete Fachhilfe. Fehlende Teile können die erneute Nutzung verhindern.
+
+- Das aufgebaute Möbel fotografieren.
+- Beim Zerlegen entdeckte Schäden melden.
+- Werkzeug und Tragearbeiten zuordnen.
 
 ## Die Details planen
 

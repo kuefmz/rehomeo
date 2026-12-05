@@ -3,15 +3,28 @@ translationKey: "guide-07"
 lang: "fr"
 slug: "delais-planifier-collecte"
 title: "Quitter un logement dans les délais : planifier la collecte"
-description: "Une demande ne réserve pas un créneau."
+description: "Conseils pratiques : Prévoir une solution de repli avant l’échéance. Une date souhaitée ne confirme pas un rendez-vous."
 excerpt: "Une demande ne réserve pas un créneau."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-08", "guide-10"]
 sources: [{"label": "OFEV : Économie circulaire", "url": "https://www.bafu.admin.ch/fr/economie-circulaire"}, {"label": "OFEV : Préparation au réemploi (source en anglais)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Une demande ne réserve pas un créneau. Si la remise approche, indiquez l’échéance finale et les périodes d’accès puis obtenez une confirmation explicite. Gardez si possible une marge entre collecte et remise du logement.
+
+## Prévoir une solution de repli avant l’échéance
+
+Une date souhaitée ne confirme pas un rendez-vous. Demandez quand la disponibilité sera confirmée et comment gérer un accès modifié. Si un acheteur annule, signalez les meubles supplémentaires au prestataire au lieu de les ajouter tacitement au devis. Gardez une personne joignable jusqu’à la fin.
+
+- Confirmer accès et créneau par écrit.
+- Séparer nettoyage et remise des clés.
+- Garder du temps pour les objets non collectés.
+
+## Débarras, nettoyage et état des lieux
+
+Gardez documents, clés, médicaments et affaires à emporter à l’écart des objets à enlever. Confirmez la personne présente pour l’accès. Prévoyez le débarras avant le nettoyage final avec une marge pour les changements. Vérifiez ensuite placards, cave et inventaire convenu. Consultez votre bail et la gérance pour les exigences de remise du logement.
 
 ## Planifier les détails
 
@@ -47,3 +60,5 @@ Les clients paient la collecte et le débarras, sauf accord contraire explicite.
 - [Collecte de meubles et objets ménagers](/fr/collecte-meubles/)
 
 [Demander un devis](/fr/demander-un-devis/) — Parlez-nous de votre logement.
+
+[Départ du logement en Suisse : débarras et enlèvement](/fr/demenagement/)

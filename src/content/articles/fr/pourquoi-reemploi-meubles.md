@@ -3,15 +3,24 @@ translationKey: "guide-02"
 lang: "fr"
 slug: "pourquoi-reemploi-meubles"
 title: "Donner une seconde vie aux meubles : pourquoi le réemploi compte"
-description: "Le réemploi maintient un produit dans sa fonction d’origine au lieu de le traiter immédiatement comme déchet."
+description: "Conseils pratiques : Vérifier la faisabilité du réemploi. Une seconde vie suppose que quelqu’un puisse réellement utiliser l’objet."
 excerpt: "Le réemploi maintient un produit dans sa fonction d’origine au lieu de le traiter immédiatement comme déchet."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-03", "guide-05"]
 sources: [{"label": "OFEV : Économie circulaire", "url": "https://www.bafu.admin.ch/fr/economie-circulaire"}, {"label": "OFEV : Préparation au réemploi (source en anglais)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Le réemploi maintient un produit dans sa fonction d’origine au lieu de le traiter immédiatement comme déchet. Une table utilisable reste une table. La question concrète est de savoir si une autre personne peut réellement l’utiliser, pas seulement si elle peut quitter votre appartement.
+
+## Vérifier la faisabilité du réemploi
+
+Une seconde vie suppose que quelqu’un puisse réellement utiliser l’objet. Vérifiez stabilité, pièces et propreté. Des fixations complètes et des dimensions précises peuvent permettre de remonter une armoire, alors que des panneaux sans vis restent difficiles à transmettre.
+
+- Photographier assemblages et dommages.
+- Joindre vis et notice.
+- Confirmer l’acceptation avant le transport.
 
 ## Planifier les détails
 

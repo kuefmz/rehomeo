@@ -3,15 +3,28 @@ translationKey: "guide-08"
 lang: "en"
 slug: "stairs-lift-furniture-collection"
 title: "Furniture collection with stairs or limited lift access"
-description: "Access influences the work and the quote."
+description: "Practical steps: Measure the entire furniture route. Measure the narrowest doorway, stair turn and lift opening, not just the furniture width."
 excerpt: "Access influences the work and the quote."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-09", "guide-11"]
 sources: [{"label": "FOEN: Circular economy", "url": "https://www.bafu.admin.ch/en/circular-economy"}, {"label": "FOEN: Preparation for reuse", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Access influences the work and the quote. “There is a lift” is not enough information if the piece cannot fit through its door. Describe the floor, lift opening, cabin dimensions, stair turns and route between the apartment and the loading point.
+
+## Measure the entire furniture route
+
+Measure the narrowest doorway, stair turn and lift opening, not just the furniture width. A lift that carries people may not fit a sofa. Explain any entrance steps and distance from the vehicle to the building. Let the provider assess awkward access instead of attempting unsafe lifting or removing building fixtures yourself.
+
+- Include the floor and lift dimensions.
+- Describe tight turns and low ceilings.
+- Confirm dismantling and carrying responsibilities.
+
+## Four to six weeks before moving out
+
+Walk through the flat, cellar and balcony. Divide your belongings into keep, sell, give away and removal. Measure large furniture and check doors, stairs and lift dimensions. Contact possible recipients early and set a final collection deadline so an uncollected sofa does not block the rest of the move.
 
 ## Plan the details
 
@@ -47,3 +60,5 @@ Customers pay for collection and clearance unless another arrangement is explici
 - [Furniture & household-item pickup](/en/furniture-pickup/)
 
 [Request a quote](/en/request-a-quote/) — Tell us about your space.
+
+[Moving out in Switzerland: clearance & furniture removal](/en/move-out/)

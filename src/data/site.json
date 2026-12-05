@@ -26,7 +26,7 @@
     "related": "Related reading",
     "sources": "Sources and limitations",
     "author": "Rehomeo editorial",
-    "draft": "Editorial draft · prepared 12 October 2026 · not yet published",
+    "draft": "Prepared",
     "illustration": "Illustration of furniture ready for a new home",
     "footer": "Clearance and pickup with reuse in mind.",
     "legal": "Owner information is awaiting verification. This page is a preparation draft, not a completed legal notice.",
@@ -79,7 +79,8 @@
       "contact": "request-a-quote",
       "blog": "guides",
       "privacy": "privacy",
-      "business": "business-information"
+      "business": "business-information",
+      "moveout": "move-out"
     },
     "names": {
       "home": "Home",
@@ -92,9 +93,11 @@
       "contact": "Request a quote",
       "blog": "Practical guides",
       "privacy": "Privacy",
-      "business": "Business information"
+      "business": "Business information",
+      "moveout": "Moving out in Switzerland: clearance & furniture removal"
     },
-    "lang": "en"
+    "lang": "en",
+    "moveout": "Moving out of an apartment involves several separate jobs. Rehomeo can assess the removal of furniture and household items you are leaving behind. Start with your handover deadline and list what needs to leave each room. Moving your belongings to another address, end-of-tenancy cleaning and repairs need separate arrangements."
   },
   "de": {
     "tag": "PLATZ FÜR DAS, WAS KOMMT",
@@ -123,7 +126,7 @@
     "related": "Weitere Ratgeber",
     "sources": "Quellen und Grenzen",
     "author": "Rehomeo Redaktion",
-    "draft": "Redaktioneller Entwurf · erstellt am 12. Oktober 2026 · noch nicht veröffentlicht",
+    "draft": "Erstellt",
     "illustration": "Illustration von Möbeln für ein neues Zuhause",
     "footer": "Räumung und Abholung mit Wiederverwendung im Blick.",
     "legal": "Die Betreiberangaben müssen noch überprüft werden. Diese Seite ist ein vorbereiteter Entwurf, keine vollständige rechtliche Information.",
@@ -176,7 +179,8 @@
       "contact": "offerte-anfragen",
       "blog": "ratgeber",
       "privacy": "datenschutz",
-      "business": "impressum"
+      "business": "impressum",
+      "moveout": "auszug"
     },
     "names": {
       "home": "Startseite",
@@ -189,9 +193,11 @@
       "contact": "Offerte anfragen",
       "blog": "Ratgeber",
       "privacy": "Datenschutz",
-      "business": "Impressum"
+      "business": "Impressum",
+      "moveout": "Auszug in der Schweiz: Wohnung räumen & Möbel abholen"
     },
-    "lang": "de"
+    "lang": "de",
+    "moveout": "Beim Auszug stehen Aussortieren, Transport, Räumung und Reinigung an. Rehomeo prüft die Abholung von Möbeln und Haushaltsgegenständen, die Sie zurücklassen. Beginnen Sie mit dem Übergabetermin und einer Liste pro Raum. Umzugstransport, Endreinigung und Reparaturen müssen separat organisiert werden."
   },
   "fr": {
     "tag": "DE LA PLACE POUR LA SUITE",
@@ -220,7 +226,7 @@
     "related": "Guides associés",
     "sources": "Sources et limites",
     "author": "Rédaction Rehomeo",
-    "draft": "Brouillon éditorial · préparé le 12 octobre 2026 · pas encore publié",
+    "draft": "Préparé",
     "illustration": "Illustration de meubles destinés à un nouveau foyer",
     "footer": "Débarras et collecte avec le réemploi à l’esprit.",
     "legal": "Les informations sur l’exploitant restent à vérifier. Cette page est un brouillon préparatoire, pas une notice juridique complète.",
@@ -273,7 +279,8 @@
       "contact": "demander-un-devis",
       "blog": "conseils",
       "privacy": "confidentialite",
-      "business": "informations-legales"
+      "business": "informations-legales",
+      "moveout": "demenagement"
     },
     "names": {
       "home": "Accueil",
@@ -286,9 +293,11 @@
       "contact": "Demander un devis",
       "blog": "Conseils pratiques",
       "privacy": "Confidentialité",
-      "business": "Informations légales"
+      "business": "Informations légales",
+      "moveout": "Départ du logement en Suisse : débarras et enlèvement"
     },
-    "lang": "fr"
+    "lang": "fr",
+    "moveout": "Quitter un logement demande de coordonner tri, transport, débarras et nettoyage. Rehomeo évalue l’enlèvement des meubles et objets que vous laissez. Partez de la date de remise des clés et faites un inventaire par pièce. Le transport vers le nouveau logement, le nettoyage de fin de bail et les réparations nécessitent des arrangements distincts."
   },
   "it": {
     "tag": "SPAZIO PER CIÒ CHE VERRÀ",
@@ -317,7 +326,7 @@
     "related": "Guide correlate",
     "sources": "Fonti e limiti",
     "author": "Redazione Rehomeo",
-    "draft": "Bozza editoriale · preparata il 12 ottobre 2026 · non ancora pubblicata",
+    "draft": "Preparato",
     "illustration": "Illustrazione di mobili destinati a una nuova casa",
     "footer": "Sgombero e ritiro pensando al riutilizzo.",
     "legal": "I dati dell’operatore devono ancora essere verificati. Questa pagina è una bozza preparatoria, non un’informativa legale completa.",
@@ -370,7 +379,8 @@
       "contact": "richiedi-preventivo",
       "blog": "guide",
       "privacy": "privacy",
-      "business": "informazioni-aziendali"
+      "business": "informazioni-aziendali",
+      "moveout": "trasloco"
     },
     "names": {
       "home": "Home",
@@ -383,8 +393,10 @@
       "contact": "Richiedi un preventivo",
       "blog": "Guide pratiche",
       "privacy": "Informativa sulla privacy",
-      "business": "Informazioni aziendali"
+      "business": "Informazioni aziendali",
+      "moveout": "Lasciare casa in Svizzera: sgombero e ritiro mobili"
     },
-    "lang": "it"
+    "lang": "it",
+    "moveout": "Lasciare un appartamento richiede di coordinare selezione, trasporto, sgombero e pulizia. Rehomeo valuta il ritiro dei mobili e degli oggetti che lasci. Parti dalla data di riconsegna e prepara un inventario per stanza. Trasporto nella nuova casa, pulizia finale e riparazioni richiedono accordi separati."
   }
 }

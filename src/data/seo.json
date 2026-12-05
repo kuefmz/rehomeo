@@ -1,0 +1,42 @@
+{
+  "en": {
+    "home": [
+      "Apartment Clearance & Furniture Pickup in Switzerland",
+      "Arrange apartment clearance and furniture pickup for your move-out in Switzerland. Request a tailored quote; suitable items are assessed for reuse."
+    ],
+    "blog": [
+      "Moving Out, Furniture Removal & Reuse Guides",
+      "Practical guides for moving out in Switzerland: apartment clearance, furniture pickup, donation, costs, access and preparing for handover."
+    ]
+  },
+  "de": {
+    "home": [
+      "Wohnung räumen beim Auszug in der Schweiz",
+      "Wohnungsräumung und Möbelabholung beim Auszug in der Schweiz organisieren. Individuelle Offerte anfragen; brauchbare Sachen auf Wiederverwendung prüfen."
+    ],
+    "blog": [
+      "Ratgeber zu Auszug, Wohnungsräumung & Möbelabholung",
+      "Praktische Ratgeber zum Auszug in der Schweiz: Wohnung räumen, Möbel abholen, spenden, Kosten planen und die Wohnungsübergabe vorbereiten."
+    ]
+  },
+  "fr": {
+    "home": [
+      "Débarras d’appartement & collecte de meubles en Suisse",
+      "Organisez le débarras et la collecte de meubles avant votre départ en Suisse. Devis personnalisé et évaluation du réemploi des objets adaptés."
+    ],
+    "blog": [
+      "Guides : départ, débarras & collecte de meubles",
+      "Conseils pratiques pour quitter un logement en Suisse : débarras, collecte, don de meubles, coûts, accès et préparation de la remise des clés."
+    ]
+  },
+  "it": {
+    "home": [
+      "Sgombero appartamenti & ritiro mobili in Svizzera",
+      "Organizza sgombero e ritiro mobili prima di lasciare casa in Svizzera. Richiedi un preventivo personalizzato e la valutazione degli oggetti riutilizzabili."
+    ],
+    "blog": [
+      "Guide per lasciare casa, sgombero & ritiro mobili",
+      "Guide pratiche per lasciare casa in Svizzera: sgombero, ritiro e donazione mobili, costi, accesso e preparazione alla riconsegna dell’appartamento."
+    ]
+  }
+}

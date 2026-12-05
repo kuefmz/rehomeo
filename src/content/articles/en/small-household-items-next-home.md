@@ -3,15 +3,24 @@ translationKey: "guide-06"
 lang: "en"
 slug: "small-household-items-next-home"
 title: "Smaller household items that can find a new home"
-description: "Small objects can be useful when they are complete, clean and easy to identify."
+description: "Practical steps: Pack small household items for assessment. Sort kitchenware, books and household objects into clearly labelled groups."
 excerpt: "Small objects can be useful when they are complete, clean and easy to identify."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-07", "guide-09"]
 sources: [{"label": "FOEN: Circular economy", "url": "https://www.bafu.admin.ch/en/circular-economy"}, {"label": "FOEN: Preparation for reuse", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Small objects can be useful when they are complete, clean and easy to identify. Kitchen utensils, books, tableware and storage items may be considered individually. A mixed bag described only as “household goods” makes it difficult to assess usefulness or plan handling.
+
+## Pack small household items for assessment
+
+Sort kitchenware, books and household objects into clearly labelled groups. Avoid a mixed sealed box whose contents nobody has checked. Protect sharp edges and fragile pieces, and keep personal papers out of book and drawer contents. Ask how the recipient or collector wants items packed before filling containers.
+
+- Separate broken pieces from usable sets.
+- List approximate quantities by category.
+- Retain documents and data-bearing devices.
 
 ## Plan the details
 

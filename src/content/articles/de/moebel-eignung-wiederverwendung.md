@@ -3,15 +3,24 @@ translationKey: "guide-05"
 lang: "de"
 slug: "moebel-eignung-wiederverwendung"
 title: "Welche gebrauchten Möbel eignen sich zur Wiederverwendung?"
-description: "Brauchbare Möbel sollten sicher, ausreichend sauber und für ein anderes Zuhause praktisch sein."
+description: "Praktische Hinweise: Den Zustand ehrlich beschreiben. Nennen Sie lose Verbindungen, Flecken, fehlende Tablare und Gerüche vor der Terminplanung."
 excerpt: "Brauchbare Möbel sollten sicher, ausreichend sauber und für ein anderes Zuhause praktisch sein."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-06", "guide-08"]
 sources: [{"label": "BAFU: Kreislaufwirtschaft", "url": "https://www.bafu.admin.ch/de/kreislaufwirtschaft"}, {"label": "BAFU: Vorbereitung zur Wiederverwendung (englische Quelle)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Brauchbare Möbel sollten sicher, ausreichend sauber und für ein anderes Zuhause praktisch sein. Kleine Gebrauchsspuren können akzeptabel sein; instabile Verbindungen, Feuchtigkeit oder fehlende wesentliche Teile erfordern eine andere Prüfung. Nicht allein Marke und Alter entscheiden über die Eignung.
+
+## Den Zustand ehrlich beschreiben
+
+Nennen Sie lose Verbindungen, Flecken, fehlende Tablare und Gerüche vor der Terminplanung. Eine Gesamtaufnahme kann Schäden verdecken. Fotografieren Sie Mängel zusätzlich aus der Nähe und erwähnen Sie feuchte Lagerung. Bei unklarem Zustand ist eine Prüfung nötig; eine Annahme lässt sich nicht voraussetzen.
+
+- Polstermöbel auch unten prüfen.
+- Tablare, Beine und Beschläge zählen.
+- Schädlinge oder Schimmel vorab melden.
 
 ## Die Details planen
 

@@ -3,15 +3,24 @@ translationKey: "guide-12"
 lang: "en"
 slug: "downsizing-keep-pass-on"
 title: "Downsizing: choosing what to keep and pass on"
-description: "Choose what fits the next home before deciding how to clear the old one."
+description: "Practical steps: Downsize by available space. Measure the next home before deciding what to keep."
 excerpt: "Choose what fits the next home before deciding how to clear the old one."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-13", "guide-15"]
 sources: [{"label": "FOEN: Circular economy", "url": "https://www.bafu.admin.ch/en/circular-economy"}, {"label": "FOEN: Preparation for reuse", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Choose what fits the next home before deciding how to clear the old one. Measure rooms, doorways and furniture, then prioritise pieces you use and can place comfortably. Keeping everything “just in case” may postpone the decision and make storage part of the problem.
+
+## Downsize by available space
+
+Measure the next home before deciding what to keep. A useful item may still be too large for its new room or access route. Start with daily needs and sentimental priorities, then allocate space to optional pieces. Avoid replacing a rushed clear-out with paid storage whose contents you have never reviewed.
+
+- Measure the destination rooms.
+- Agree decisions with other owners.
+- Give uncertain items a decision deadline.
 
 ## Plan the details
 

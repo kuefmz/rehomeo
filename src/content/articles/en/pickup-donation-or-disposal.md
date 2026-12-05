@@ -3,15 +3,24 @@ translationKey: "guide-03"
 lang: "en"
 slug: "pickup-donation-or-disposal"
 title: "Furniture pickup, donation or disposal: how to choose"
-description: "Pickup describes the logistics of removing an item."
+description: "Practical steps: Choose a route for each item. One apartment can need several different routes."
 excerpt: "Pickup describes the logistics of removing an item."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-04", "guide-06"]
 sources: [{"label": "FOEN: Circular economy", "url": "https://www.bafu.admin.ch/en/circular-economy"}, {"label": "FOEN: Preparation for reuse", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Pickup describes the logistics of removing an item. Donation describes a transfer without a sale. Disposal describes an end-of-use route. These terms are not interchangeable: paying for collection does not determine where the furniture goes, and offering an item free does not guarantee a recipient.
+
+## Choose a route for each item
+
+One apartment can need several different routes. A sound table may suit a recipient, while a damaged chair needs a separately agreed handling route. Do not mix unknown waste into a donation pile. Record each decision so the collection team and recipients know what they are accepting.
+
+- Ask recipients about current needs.
+- Record any items requiring separate assessment.
+- Confirm who handles rejected items.
 
 ## Plan the details
 

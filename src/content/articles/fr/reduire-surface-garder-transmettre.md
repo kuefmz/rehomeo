@@ -3,15 +3,24 @@ translationKey: "guide-12"
 lang: "fr"
 slug: "reduire-surface-garder-transmettre"
 title: "Réduire sa surface : que garder et transmettre ?"
-description: "Choisissez d’abord ce qui convient au prochain logement."
+description: "Conseils pratiques : Choisir selon l’espace disponible. Mesurez le prochain logement avant de décider."
 excerpt: "Choisissez d’abord ce qui convient au prochain logement."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-13", "guide-15"]
 sources: [{"label": "OFEV : Économie circulaire", "url": "https://www.bafu.admin.ch/fr/economie-circulaire"}, {"label": "OFEV : Préparation au réemploi (source en anglais)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Choisissez d’abord ce qui convient au prochain logement. Mesurez pièces, portes et meubles puis privilégiez les objets utilisés qui peuvent y trouver place. Tout garder « au cas où » repousse les décisions et peut faire du stockage un problème.
+
+## Choisir selon l’espace disponible
+
+Mesurez le prochain logement avant de décider. Un objet utile peut être trop grand pour sa nouvelle pièce ou son accès. Commencez par les besoins quotidiens et les priorités personnelles. Évaluez ce que vous stockez au lieu de payer un garde-meubles pour des cartons jamais examinés.
+
+- Mesurer les pièces à destination.
+- Consulter les autres propriétaires.
+- Fixer une échéance pour les décisions.
 
 ## Planifier les détails
 

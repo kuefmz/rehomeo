@@ -3,15 +3,28 @@ translationKey: "guide-04"
 lang: "it"
 slug: "organizzare-sgombero-appartamento"
 title: "Organizzare uno sgombero completo dell’appartamento"
-description: "Uno sgombero completo richiede un ambito preciso."
+description: "Indicazioni pratiche: Documentare lo sgombero stanza per stanza. Prevedi una riga per oggetto: stanza, quantità, condizioni, conservare o ritirare e smontaggio."
 excerpt: "Uno sgombero completo richiede un ambito preciso."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-05", "guide-07"]
 sources: [{"label": "UFAM: Economia circolare", "url": "https://www.bafu.admin.ch/it/economia-circolare"}, {"label": "UFAM: Preparazione per il riutilizzo (fonte in inglese)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Uno sgombero completo richiede un ambito preciso. «Svuotare l’appartamento» può significare cose diverse per proprietario, inquilino e squadra. Scrivi stanze, depositi e oggetti interessati prima di chiedere un prezzo.
+
+## Documentare lo sgombero stanza per stanza
+
+Prevedi una riga per oggetto: stanza, quantità, condizioni, conservare o ritirare e smontaggio. Numera mobili simili per distinguere la scrivania che rimane da quella che parte. Ricontrolla l’inventario dopo gli scatoloni, quando emergono contenuti prima nascosti.
+
+- Nominare esplicitamente i depositi.
+- Identificare gli arredi del locatore.
+- Segnalare modifiche prima dell’arrivo.
+
+## Prima di confermare il ritiro mobili
+
+Indica codice postale, piano, ascensore, quantità e condizioni. Specifica lo smontaggio di armadi o letti e le esigenze di parcheggio e accesso. Richiedi un accordo scritto su lavoro, trasporto, smontaggio e gestione degli oggetti non riutilizzabili. Confronta le prestazioni comprese, oltre al prezzo complessivo.
 
 ## Pianificare i dettagli
 
@@ -47,3 +60,5 @@ I clienti pagano ritiro e sgombero salvo diverso accordo esplicito. Una possibil
 - [Ritiro di mobili e oggetti domestici](/it/ritiro-mobili/)
 
 [Richiedi un preventivo](/it/richiedi-preventivo/) — Parlaci del tuo appartamento.
+
+[Lasciare casa in Svizzera: sgombero e ritiro mobili](/it/trasloco/)

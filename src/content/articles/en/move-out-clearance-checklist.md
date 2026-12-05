@@ -3,15 +3,42 @@ translationKey: "guide-01"
 lang: "en"
 slug: "move-out-clearance-checklist"
 title: "Moving out in Switzerland: a practical clearance checklist"
-description: "Start your clearance plan with the handover date, not the collection date."
+description: "Practical steps: A move-out schedule you can actually use. Book separate calendar slots for sorting, collection, final cleaning and handover."
 excerpt: "Start your clearance plan with the handover date, not the collection date."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-02", "guide-04"]
 sources: [{"label": "FOEN: Circular economy", "url": "https://www.bafu.admin.ch/en/circular-economy"}, {"label": "FOEN: Preparation for reuse", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Start your clearance plan with the handover date, not the collection date. Work backwards to leave time for choosing what stays, obtaining a quote and checking access. Clearance removes belongings; it does not automatically include end-of-tenancy cleaning or repairs. Keep those tasks on separate lines in your schedule.
+
+## A move-out schedule you can actually use
+
+Book separate calendar slots for sorting, collection, final cleaning and handover. Work back from the fixed deadline and leave a buffer between each supplier. If you have only a few days, reduce the scope to confirmed items rather than waiting for every possible buyer.
+
+- Check every cellar compartment and balcony cupboard.
+- Choose one person to approve inventory changes.
+- Keep the collection agreement available on the day.
+
+## Four to six weeks before moving out
+
+Walk through the flat, cellar and balcony. Divide your belongings into keep, sell, give away and removal. Measure large furniture and check doors, stairs and lift dimensions. Contact possible recipients early and set a final collection deadline so an uncollected sofa does not block the rest of the move.
+
+## Move-out questions
+
+### Is move-out cleaning included?
+
+Cleaning is a separate task unless expressly included in your agreement. Ask who is responsible and schedule it after furniture removal.
+
+### Can I donate furniture when moving out?
+
+Suitable items can be assessed for reuse, but acceptance and donation depend on condition, recipient needs and logistics. Collection is not automatically free.
+
+### How much does move-out clearance cost?
+
+The quote depends on volume, access, dismantling, travel and handling. Send a detailed inventory and deadline for an individual assessment.
 
 ## Plan the details
 
@@ -47,3 +74,5 @@ Customers pay for collection and clearance unless another arrangement is explici
 - [Furniture & household-item pickup](/en/furniture-pickup/)
 
 [Request a quote](/en/request-a-quote/) — Tell us about your space.
+
+[Moving out in Switzerland: clearance & furniture removal](/en/move-out/)

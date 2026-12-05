@@ -3,15 +3,24 @@ translationKey: "guide-10"
 lang: "fr"
 slug: "erreurs-elimination-meubles"
 title: "Erreurs fréquentes lors de l’élimination des meubles"
-description: "Une erreur évitable consiste à organiser l’enlèvement avant de décider du résultat souhaité."
+description: "Conseils pratiques : Éviter un problème d’élimination au dernier moment. Poser un meuble près des poubelles communes ne constitue pas un parcours d’élimination approuvé."
 excerpt: "Une erreur évitable consiste à organiser l’enlèvement avant de décider du résultat souhaité."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-11", "guide-13"]
 sources: [{"label": "OFEV : Économie circulaire", "url": "https://www.bafu.admin.ch/fr/economie-circulaire"}, {"label": "OFEV : Préparation au réemploi (source en anglais)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Une erreur évitable consiste à organiser l’enlèvement avant de décider du résultat souhaité. Collecte, don et élimination ont des objectifs différents. Déposer des meubles dehors sans autorisation ni instructions peut aussi abîmer par la météo un objet encore utilisable.
+
+## Éviter un problème d’élimination au dernier moment
+
+Poser un meuble près des poubelles communes ne constitue pas un parcours d’élimination approuvé. Vérifiez les consignes actuelles de la commune ou de la gérance avant de déposer un objet dehors. Pour une collecte convenue, libérez l’accès et confirmez les objets. Une annulation exige une nouvelle solution.
+
+- Vérifier directement les consignes locales.
+- Ne pas bloquer portes et couloirs.
+- Convenir du traitement des meubles inutilisables.
 
 ## Planifier les détails
 

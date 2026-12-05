@@ -3,15 +3,24 @@ translationKey: "guide-11"
 lang: "en"
 slug: "moving-abroad-belongings"
 title: "Moving abroad from Switzerland: belongings you leave behind"
-description: "An international move has two inventories: what travels with you and what stays behind."
+description: "Practical steps: Coordinate clearance before leaving Switzerland. Work backwards from your departure and handover dates."
 excerpt: "An international move has two inventories: what travels with you and what stays behind."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-12", "guide-14"]
 sources: [{"label": "FOEN: Circular economy", "url": "https://www.bafu.admin.ch/en/circular-economy"}, {"label": "FOEN: Preparation for reuse", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 An international move has two inventories: what travels with you and what stays behind. Rehomeo’s clearance enquiry concerns the second list. Customs, freight and delivery to your next home are separate matters and should not be bundled into assumptions about pickup.
+
+## Coordinate clearance before leaving Switzerland
+
+Work backwards from your departure and handover dates. Identify who can grant access if you travel before collection and confirm that they are authorised to approve changes. Keep an inventory and photographs accessible remotely. Shipping to another country is a separate task from collecting the possessions you leave behind.
+
+- Name a local contact and backup.
+- Separate travel documents and luggage early.
+- Confirm how final scope changes will be approved.
 
 ## Plan the details
 

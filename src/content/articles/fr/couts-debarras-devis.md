@@ -3,15 +3,24 @@ translationKey: "guide-15"
 lang: "fr"
 slug: "couts-debarras-devis"
 title: "Coûts de débarras : les facteurs d’un devis personnalisé"
-description: "Un devis personnalisé dépend du travail, pas seulement du nombre de pièces."
+description: "Conseils pratiques : Comparer les devis avec le même inventaire. Envoyez la même liste et les mêmes accès à chaque prestataire."
 excerpt: "Un devis personnalisé dépend du travail, pas seulement du nombre de pièces."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-01", "guide-03"]
 sources: [{"label": "OFEV : Économie circulaire", "url": "https://www.bafu.admin.ch/fr/economie-circulaire"}, {"label": "OFEV : Préparation au réemploi (source en anglais)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Un devis personnalisé dépend du travail, pas seulement du nombre de pièces. Volume, poids, étage, ascenseur, distance de portage, démontage, déplacement et traitement convenu influencent le périmètre. Un petit appartement difficile d’accès peut demander un travail différent d’un grand logement accessible.
+
+## Comparer les devis avec le même inventaire
+
+Envoyez la même liste et les mêmes accès à chaque prestataire. Demandez si travail, véhicule, trajet, démontage et traitement sont compris et comment les ajouts seront facturés. Un prix bas peut correspondre à un autre périmètre. Notez les exclusions et faites actualiser le devis si la liste change.
+
+- Vérifier pièces et quantités incluses.
+- Demander les coûts liés à l’accès.
+- Approuver les suppléments avant les travaux.
 
 ## Planifier les détails
 

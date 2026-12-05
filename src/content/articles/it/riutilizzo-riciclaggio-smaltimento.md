@@ -3,15 +3,24 @@ translationKey: "guide-14"
 lang: "it"
 slug: "riutilizzo-riciclaggio-smaltimento"
 title: "Riutilizzo, riciclaggio e smaltimento: le differenze"
-description: "Il riutilizzo mantiene l’oggetto per un uso successivo."
+description: "Indicazioni pratiche: Distinguere riutilizzo e recupero dei materiali. Un oggetto intero utilizzabile e i suoi materiali riciclabili seguono percorsi diversi."
 excerpt: "Il riutilizzo mantiene l’oggetto per un uso successivo."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-15", "guide-02"]
 sources: [{"label": "UFAM: Economia circolare", "url": "https://www.bafu.admin.ch/it/economia-circolare"}, {"label": "UFAM: Preparazione per il riutilizzo (fonte in inglese)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Il riutilizzo mantiene l’oggetto per un uso successivo. Il riciclaggio trasforma materiali per usarli nuovamente. Lo smaltimento è un percorso dei rifiuti che non prolunga l’uso dello stesso mobile. Chiamare tutto «riciclaggio» nasconde decisioni utili ai clienti.
+
+## Distinguere riutilizzo e recupero dei materiali
+
+Un oggetto intero utilizzabile e i suoi materiali riciclabili seguono percorsi diversi. Mantieni identificabili i mobili puliti e separati dai rifiuti. Chiedi come verranno gestiti i pezzi rifiutati e se il prezzo cambia. Apparecchi elettrici e materiali particolari possono richiedere valutazioni separate.
+
+- Elencare materiali misti e apparecchi elettrici.
+- Chiedere il percorso previsto prima del ritiro.
+- Non presumere il riciclaggio incluso.
 
 ## Pianificare i dettagli
 

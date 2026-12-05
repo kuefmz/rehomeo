@@ -3,15 +3,42 @@ translationKey: "guide-01"
 lang: "fr"
 slug: "depart-suisse-checklist-debarras"
 title: "Quitter un logement en Suisse : checklist de débarras"
-description: "Planifiez à partir de la date de remise du logement, pas seulement de la collecte souhaitée."
+description: "Conseils pratiques : Un calendrier de départ utilisable. Séparez tri, collecte, nettoyage final et remise des clés dans le calendrier."
 excerpt: "Planifiez à partir de la date de remise du logement, pas seulement de la collecte souhaitée."
 author: "Rehomeo"
 preparedAt: "2026-10-12"
+updatedAt: "2026-12-05"
 related: ["guide-02", "guide-04"]
 sources: [{"label": "OFEV : Économie circulaire", "url": "https://www.bafu.admin.ch/fr/economie-circulaire"}, {"label": "OFEV : Préparation au réemploi (source en anglais)", "url": "https://www.bafu.admin.ch/en/preparation-for-reuse"}]
 ---
 
 Planifiez à partir de la date de remise du logement, pas seulement de la collecte souhaitée. Remontez le calendrier pour garder du temps pour trier, demander un devis et vérifier l’accès. Le débarras enlève les affaires ; il n’inclut pas automatiquement le nettoyage de fin de bail ni les réparations.
+
+## Un calendrier de départ utilisable
+
+Séparez tri, collecte, nettoyage final et remise des clés dans le calendrier. Remontez depuis la date fixe en gardant une marge entre les prestataires. Si quelques jours restent, privilégiez les objets confirmés plutôt que les promesses de vente incertaines.
+
+- Vérifier cave et placards du balcon.
+- Désigner une personne pour approuver les changements.
+- Garder l’accord disponible le jour prévu.
+
+## Quatre à six semaines avant le départ
+
+Inspectez logement, cave et balcon. Classez les objets : à garder, vendre, donner ou enlever. Mesurez les grands meubles, portes, escaliers et ascenseur. Contactez les destinataires possibles assez tôt et fixez une date limite de collecte pour qu’un canapé non récupéré ne bloque pas la suite.
+
+## Questions sur le départ
+
+### Le nettoyage de fin de bail est-il compris ?
+
+Le nettoyage est une prestation distincte sauf accord explicite. Confirmez les responsabilités et prévoyez-le après l’enlèvement.
+
+### Puis-je donner mes meubles avant le départ ?
+
+Les objets adaptés sont évalués pour le réemploi. Leur acceptation dépend de leur état, des besoins et de la logistique. La collecte n’est pas automatiquement gratuite.
+
+### Combien coûte un débarras avant déménagement ?
+
+Volume, accès, démontage, déplacement et traitement déterminent le devis. Envoyez un inventaire et votre échéance pour une évaluation individuelle.
 
 ## Planifier les détails
 
@@ -47,3 +74,5 @@ Les clients paient la collecte et le débarras, sauf accord contraire explicite.
 - [Collecte de meubles et objets ménagers](/fr/collecte-meubles/)
 
 [Demander un devis](/fr/demander-un-devis/) — Parlez-nous de votre logement.
+
+[Départ du logement en Suisse : débarras et enlèvement](/fr/demenagement/)
