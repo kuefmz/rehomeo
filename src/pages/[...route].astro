@@ -6,6 +6,7 @@ import moveout from "../data/moveout.json";
 import CTA from "../components/CTA.astro";
 import Layout from "../layouts/Layout.astro";
 import Home from "../components/Home.astro";
+import Stories from "../components/Stories.astro";
 import Page from "../components/Page.astro";
 export async function getStaticPaths() {
   const articles = await getCollection("articles");
@@ -46,7 +47,9 @@ const title =
   article?.data.title ||
   (pageKey === "home" || pageKey === "blog"
     ? seo[lang][pageKey][0]
-    : c.names[pageKey]);
+    : pageKey === "stories"
+      ? c.stories.title
+      : c.names[pageKey]);
 const description =
   article?.data.description ||
   (pageKey === "home"
@@ -54,6 +57,7 @@ const description =
     : (
         {
           moveout: moveout[lang].description,
+          stories: c.stories.intro,
           how: c.how,
           clearance: c.clearance,
           pickup: c.pickup,
@@ -87,6 +91,8 @@ const Content = rendered?.Content;
 >
   {pageKey === "home" ? (
     <Home lang={lang} />
+  ) : pageKey === "stories" ? (
+    <Stories lang={lang} />
   ) : article && Content ? (
     <>
       <article class="article shell">

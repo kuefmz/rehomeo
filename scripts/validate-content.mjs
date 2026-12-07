@@ -18,8 +18,8 @@ for (const l of langs) {
     Object.keys(form.en),
     `form keys ${l}`,
   );
-  assert.equal(Object.keys(site[l].routes).length, 12);
-  assert.equal(new Set(Object.values(site[l].routes)).size, 12);
+  assert.equal(Object.keys(site[l].routes).length, 13);
+  assert.equal(new Set(Object.values(site[l].routes)).size, 13);
   const files = await readdir(`src/content/articles/${l}`);
   assert.equal(files.length, 15, `${l} article count`);
   for (const f of files) {

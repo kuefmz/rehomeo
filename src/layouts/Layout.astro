@@ -197,6 +197,7 @@ const graph = [
                 "clearance",
                 "pickup",
                 "reuse",
+                "stories",
                 "coverage",
                 "faq",
                 "blog",
@@ -207,7 +208,7 @@ const graph = [
           </div>
         </details>
         <div class="desktop-nav">
-          {(["how", "clearance", "pickup", "reuse", "blog"] as PageKey[]).map(
+          {(["how", "clearance", "pickup", "stories", "blog"] as PageKey[]).map(
             (k) => (
               <a
                 href={path(lang, k)}
@@ -303,6 +304,7 @@ const graph = [
               "clearance",
               "pickup",
               "reuse",
+              "stories",
               "coverage",
               "faq",
               "contact",

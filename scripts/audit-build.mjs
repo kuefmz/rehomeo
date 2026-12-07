@@ -54,7 +54,7 @@ for (const f of html) {
     "placeholder or claim " + route,
   );
 }
-assert.equal(html.length, 109, "Expected root + 48 core + 60 articles");
+assert.equal(html.length, 113, "Expected root + 52 core + 60 articles");
 for (const [route, text] of pages) {
   for (const a of text.matchAll(/<a\b[^>]*>/g)) {
     const href = attr(a[0], "href");
@@ -85,8 +85,8 @@ for (const [route, text] of pages) {
 }
 const xml = await readFile("dist/sitemap.xml", "utf8");
 const locations = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map((x) => x[1]);
-assert.equal(locations.length, 101);
-assert.equal(new Set(locations).size, 101);
+assert.equal(locations.length, 105);
+assert.equal(new Set(locations).size, 105);
 for (const [route, text] of pages) {
   const indexed = !text.includes("noindex");
   assert.equal(locations.includes(origin + route), indexed, route + " sitemap");
@@ -95,5 +95,5 @@ assert(
   (await readFile("dist/robots.txt", "utf8")).includes(origin + "/sitemap.xml"),
 );
 console.log(
-  `Build audit passed: ${html.length} HTML pages; 101 sitemap entries; links, unique metadata, canonical and reciprocal hreflang checked.`,
+  `Build audit passed: ${html.length} HTML pages; 105 sitemap entries; links, unique metadata, canonical and reciprocal hreflang checked.`,
 );

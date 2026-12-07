@@ -34,7 +34,7 @@ Normal builds target `https://rehomeo.ch` for future custom-domain use. `node sc
 - `scripts/`: translation/content validation, exhaustive output audit and Pages packaging.
 - `.github/workflows`: CI and automatic Pages deployment.
 
-The build contains 109 HTML pages and 101 indexable sitemap URLs. Eight privacy/business drafts are excluded. Every page has translated metadata, canonical/hreflang, strong internal links and truthful structured data where appropriate. No invented prices, charity partnerships, testimonials, savings statistics or nationwide pickup-network claims are included.
+The build contains 113 HTML pages and 105 indexable sitemap URLs. Eight privacy/business drafts are excluded. Every page has translated metadata, canonical/hreflang, strong internal links and truthful structured data where appropriate. No invented prices, charity partnerships, testimonials, savings statistics or nationwide pickup-network claims are included.
 
 ## Domain and search setup later
 

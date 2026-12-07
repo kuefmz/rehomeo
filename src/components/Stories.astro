@@ -1,0 +1,48 @@
+---
+import { path, site, type Locale } from "../data/routes";
+import { stories } from "../data/stories";
+const { lang } = Astro.props as { lang: Locale };
+const c = site[lang];
+const entries = stories[lang];
+---
+
+<section class="shell section page stories">
+  <h1>{c.stories.title}</h1>
+  <p class="lead">{c.stories.intro}</p>
+  {entries.length ? (
+    entries.map(({ title, paragraphs }) => (
+      <article>
+        <h2>{title}</h2>
+        {paragraphs.map((paragraph) => (
+          <p>{paragraph}</p>
+        ))}
+      </article>
+    ))
+  ) : (
+    <p class="stories-note">{c.stories.empty}</p>
+  )}
+  <a class="text-link" href={path(lang, "reuse")}>
+    {c.names.reuse}
+  </a>
+</section>
+
+<style>
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    max-width: 19ch;
+  }
+  .stories {
+    padding-bottom: clamp(72px, 10vw, 140px);
+  }
+  article,
+  .stories-note {
+    max-width: 65ch;
+    margin-block: 28px;
+    padding: clamp(20px, 4vw, 40px);
+    border-radius: 18px;
+    background: #e8efdf;
+  }
+  article p:last-child {
+    margin-bottom: 0;
+  }
+</style>
