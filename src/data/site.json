@@ -1,10 +1,10 @@
 {
   "en": {
-    "tag": "ROOM FOR WHAT COMES NEXT",
-    "hero": "Apartment clearance and furniture pickup, made simpler.",
-    "intro": "Rehomeo helps you arrange the clearance of an apartment or the collection of furniture and household items you no longer need. Get an individual quote, with suitable items considered for reuse where possible.",
+    "tag": "Enquiries across Switzerland",
+    "hero": "Apartment clearance & furniture pickup",
+    "intro": "Moving out or just clearing a few things? Rehomeo helps arrange a full apartment clearance or pickup of selected furniture and household items. Get a quote for your job.",
     "note": "Enquiries across Switzerland. Availability, scope, prices and dates confirmed individually.",
-    "services": "Apartment clearance, furniture pickup or reuse: what do you need?",
+    "services": "What do you need collected?",
     "values": "Clear your space. Keep useful things in use.",
     "valueText": "Convenience, thoughtful reuse and finding suitable next homes belong together. We seek recipients or donation channels where arrangements allow, including people setting up a home with limited resources. A donation is never guaranteed.",
     "steps": [
@@ -97,14 +97,19 @@
       "moveout": "Moving out in Switzerland: clearance & furniture removal"
     },
     "lang": "en",
-    "moveout": "Moving out of an apartment involves several separate jobs. Rehomeo can assess the removal of furniture and household items you are leaving behind. Start with your handover deadline and list what needs to leave each room. Moving your belongings to another address, end-of-tenancy cleaning and repairs need separate arrangements."
+    "moveout": "Moving out of an apartment involves several separate jobs. Rehomeo can assess the removal of furniture and household items you are leaving behind. Start with your handover deadline and list what needs to leave each room. Moving your belongings to another address, end-of-tenancy cleaning and repairs need separate arrangements.",
+    "homeServices": {
+      "clearance": "For a move-out or handover. Tell us which rooms and belongings need clearing and whether any furniture needs dismantling.",
+      "pickup": "For selected items such as a sofa, table, books or kitchenware. We assess what can be collected.",
+      "availability": "Availability depends on your location and preferred date."
+    }
   },
   "de": {
-    "tag": "PLATZ FÜR DAS, WAS KOMMT",
-    "hero": "Wohnung räumen oder Möbel abholen lassen.",
-    "intro": "Rehomeo hilft Ihnen, eine ganze Wohnung oder einzelne Möbel und Haushaltsgegenstände räumen und abholen zu lassen. Sie erhalten eine individuelle Offerte. Brauchbare Gegenstände werden nach Möglichkeit zur Wiederverwendung geprüft.",
+    "tag": "Anfragen aus der ganzen Schweiz",
+    "hero": "Wohnungsräumung & Möbelabholung",
+    "intro": "Steht ein Auszug an oder sollen nur einzelne Möbel weg? Rehomeo hilft Ihnen, die Räumung oder Abholung zu organisieren. Sie erhalten eine individuelle Offerte für Ihren Auftrag.",
     "note": "Anfragen aus der ganzen Schweiz. Verfügbarkeit, Umfang, Preis und Termin werden individuell bestätigt.",
-    "services": "Wohnungsräumung, Möbelabholung oder Weitergabe: Was brauchen Sie?",
+    "services": "Was möchten Sie abholen lassen?",
     "values": "Platz schaffen. Brauchbares weitergeben.",
     "valueText": "Eine einfache Räumung, sinnvolle Wiederverwendung und passende neue Zuhause gehören zusammen. Wo es organisatorisch möglich ist, suchen wir Empfänger oder Spendenwege, auch für Menschen mit begrenzten Mitteln. Eine Spende ist nie garantiert.",
     "steps": [
@@ -197,14 +202,19 @@
       "moveout": "Auszug in der Schweiz: Wohnung räumen & Möbel abholen"
     },
     "lang": "de",
-    "moveout": "Beim Auszug stehen Aussortieren, Transport, Räumung und Reinigung an. Rehomeo prüft die Abholung von Möbeln und Haushaltsgegenständen, die Sie zurücklassen. Beginnen Sie mit dem Übergabetermin und einer Liste pro Raum. Umzugstransport, Endreinigung und Reparaturen müssen separat organisiert werden."
+    "moveout": "Beim Auszug stehen Aussortieren, Transport, Räumung und Reinigung an. Rehomeo prüft die Abholung von Möbeln und Haushaltsgegenständen, die Sie zurücklassen. Beginnen Sie mit dem Übergabetermin und einer Liste pro Raum. Umzugstransport, Endreinigung und Reparaturen müssen separat organisiert werden.",
+    "homeServices": {
+      "clearance": "Für den Auszug oder die Wohnungsübergabe. Legen Sie fest, welche Räume und Gegenstände zur Räumung gehören und ob eine Demontage nötig ist.",
+      "pickup": "Für einzelne Möbel oder Haushaltsgegenstände, etwa ein Sofa, einen Tisch, Bücher oder Küchenutensilien. Wir prüfen, was abgeholt werden kann.",
+      "availability": "Die Verfügbarkeit hängt von Ihrem Ort und Wunschtermin ab."
+    }
   },
   "fr": {
-    "tag": "DE LA PLACE POUR LA SUITE",
-    "hero": "Débarras d’appartement et collecte de meubles, simplement.",
-    "intro": "Rehomeo vous aide à organiser le débarras d’un logement ou la collecte des meubles et objets dont vous n’avez plus besoin. Demandez un devis personnalisé. Les objets adaptés peuvent être orientés vers le réemploi lorsque cela est possible.",
+    "tag": "Demandes dans toute la Suisse",
+    "hero": "Débarras d’appartement et collecte de meubles",
+    "intro": "Vous quittez votre logement ou souhaitez faire enlever quelques meubles ? Rehomeo vous aide à organiser le débarras complet ou la collecte d’objets précis. Demandez un devis personnalisé.",
     "note": "Demandes dans toute la Suisse. Disponibilité, périmètre, prix et dates confirmés individuellement.",
-    "services": "Débarras, collecte ou réemploi : de quoi avez-vous besoin ?",
+    "services": "Que souhaitez-vous faire enlever ?",
     "values": "Libérez l’espace. Prolongez l’usage.",
     "valueText": "Un débarras pratique, un réemploi réfléchi et de nouveaux foyers adaptés vont ensemble. Lorsque les arrangements le permettent, nous recherchons des destinataires ou des circuits de don, notamment pour des personnes disposant de peu de moyens. Aucun don n’est garanti.",
     "steps": [
@@ -297,14 +307,19 @@
       "moveout": "Départ du logement en Suisse : débarras et enlèvement"
     },
     "lang": "fr",
-    "moveout": "Quitter un logement demande de coordonner tri, transport, débarras et nettoyage. Rehomeo évalue l’enlèvement des meubles et objets que vous laissez. Partez de la date de remise des clés et faites un inventaire par pièce. Le transport vers le nouveau logement, le nettoyage de fin de bail et les réparations nécessitent des arrangements distincts."
+    "moveout": "Quitter un logement demande de coordonner tri, transport, débarras et nettoyage. Rehomeo évalue l’enlèvement des meubles et objets que vous laissez. Partez de la date de remise des clés et faites un inventaire par pièce. Le transport vers le nouveau logement, le nettoyage de fin de bail et les réparations nécessitent des arrangements distincts.",
+    "homeServices": {
+      "clearance": "Pour un déménagement ou une remise des clés. Indiquez les pièces et les objets à vider, ainsi que les meubles à démonter.",
+      "pickup": "Pour quelques objets, comme un canapé, une table, des livres ou des ustensiles de cuisine. Nous évaluons ce qui peut être collecté.",
+      "availability": "La disponibilité dépend du lieu et de la date souhaitée."
+    }
   },
   "it": {
-    "tag": "SPAZIO PER CIÒ CHE VERRÀ",
-    "hero": "Sgombero appartamenti e ritiro mobili, senza complicazioni.",
-    "intro": "Rehomeo ti aiuta a organizzare lo sgombero di un appartamento o il ritiro di mobili e oggetti domestici che non ti servono più. Richiedi un preventivo personalizzato; quando possibile, gli oggetti idonei vengono valutati per il riutilizzo.",
+    "tag": "Richieste da tutta la Svizzera",
+    "hero": "Sgombero appartamenti e ritiro mobili",
+    "intro": "Stai lasciando casa o vuoi far ritirare solo alcuni mobili? Rehomeo ti aiuta a organizzare lo sgombero completo o il ritiro di singoli oggetti domestici. Richiedi un preventivo personalizzato.",
     "note": "Richieste da tutta la Svizzera. Disponibilità, ambito, prezzi e date confermati individualmente.",
-    "services": "Sgombero, ritiro o riutilizzo: di cosa hai bisogno?",
+    "services": "Cosa vuoi far ritirare?",
     "values": "Libera spazio. Mantieni in uso ciò che serve.",
     "valueText": "Uno sgombero pratico, un riutilizzo attento e nuove case adatte vanno insieme. Quando possibile, cerchiamo destinatari o canali di donazione, anche per persone con risorse limitate. La donazione non è mai garantita.",
     "steps": [
@@ -397,6 +412,11 @@
       "moveout": "Lasciare casa in Svizzera: sgombero e ritiro mobili"
     },
     "lang": "it",
-    "moveout": "Lasciare un appartamento richiede di coordinare selezione, trasporto, sgombero e pulizia. Rehomeo valuta il ritiro dei mobili e degli oggetti che lasci. Parti dalla data di riconsegna e prepara un inventario per stanza. Trasporto nella nuova casa, pulizia finale e riparazioni richiedono accordi separati."
+    "moveout": "Lasciare un appartamento richiede di coordinare selezione, trasporto, sgombero e pulizia. Rehomeo valuta il ritiro dei mobili e degli oggetti che lasci. Parti dalla data di riconsegna e prepara un inventario per stanza. Trasporto nella nuova casa, pulizia finale e riparazioni richiedono accordi separati.",
+    "homeServices": {
+      "clearance": "Per un trasloco o la riconsegna delle chiavi. Indica quali stanze e oggetti sono da sgomberare e quali mobili richiedono lo smontaggio.",
+      "pickup": "Per singoli oggetti come un divano, un tavolo, libri o utensili da cucina. Valutiamo cosa si può ritirare.",
+      "availability": "La disponibilità dipende dalla località e dalla data preferita."
+    }
   }
 }
