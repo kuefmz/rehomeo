@@ -1,5 +1,7 @@
 # Rehomeo
 
+[Visit Rehomeo](https://rehomeo.ch/de/).
+
 Astro + TypeScript, statically rendered, with German, English, French and Italian routes and 15 guides per language (60 article pages). Mobile-first warm neutrals, green accents and custom furniture illustrations. No photos are presented as evidence of collections or beneficiaries.
 
 ## Publish with GitHub Pages
