@@ -1,7 +1,6 @@
-// Public endpoint and form contract observed in kuefmz/websiteli.
-// Two labelled synthetic tests on 12 October 2026 returned HTTP 200 {ok:true}.
+// Dedicated Rehomeo quote endpoint. The response acknowledges a saved quote.
 export const endpoint =
-  "https://script.google.com/macros/s/AKfycbyAMZy4vPe56lUmFA8-Q_MDJ-AS4aJJb0vOeiViGPneWtkYn9LKXla2BmSWflsvuE-lyw/exec";
+  "https://script.google.com/macros/s/AKfycbwj_Z8xyMb80sv1VJCthS5O7OIlg69rxc4N87tSWMcP2QsJSSBhqILqAkfMOvdWVUu4Qg/exec";
 export function payloadFor(
   d: Record<string, string>,
   context: { pageUrl: string; privacyUrl: string; campaignCode?: string },

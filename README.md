@@ -12,7 +12,7 @@ Pushes to `main` build and deploy automatically. If the initial deployment ran b
 
 ## Contact integration
 
-The form directly reuses Websiteli's existing public Google Apps Script endpoint and observed payload. Two clearly labelled synthetic tests returned HTTP 200 `{"ok":true}`; response headers allow browser CORS. The client checks this acknowledgement and never reports success from an opaque/no-cors response, generic HTML 200 or failure. No manual API setup is required.
+The form posts to Rehomeo’s dedicated Google Apps Script web app. The script stores each quote in the Rehomeo spreadsheet and sends the configured inbox a notification. The site confirms a submission only after receiving a readable JSON response with `ok: true`.
 
 [Integration evidence and limitations](docs/FORM-INTEGRATION.md) document the endpoint, known fields, acknowledgement, testing and remaining backend uncertainty. An acknowledgement confirms acceptance by that endpoint; inbox receipt/routing and internal retention were not independently inspected. Photos are optional; unsupported uploads are not sent. The shared page head includes Google Analytics tag `G-GV20G3X9ST`.
 

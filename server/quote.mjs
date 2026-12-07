@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 export const verifiedEndpoint =
-  "https://script.google.com/macros/s/AKfycbyAMZy4vPe56lUmFA8-Q_MDJ-AS4aJJb0vOeiViGPneWtkYn9LKXla2BmSWflsvuE-lyw/exec";
+  "https://script.google.com/macros/s/AKfycbwj_Z8xyMb80sv1VJCthS5O7OIlg69rxc4N87tSWMcP2QsJSSBhqILqAkfMOvdWVUu4Qg/exec";
 export function validate(input, now = Date.now()) {
   const errors = {};
   const data = {};
