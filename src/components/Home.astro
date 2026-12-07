@@ -21,30 +21,19 @@ const c = site[lang];
       </div>
       <p class="fine">{c.homeServices.availability}</p>
     </div>
-    <img
-      src="/move-out.webp"
-      width="1120"
-      height="1400"
-      alt=""
-      fetchpriority="high"
-    />
-  </section>
-
-  <section
-    class="shell section home-services"
-    aria-labelledby="services-heading"
-  >
-    <h2 id="services-heading">{c.services}</h2>
-    <div class="cards">
-      {(["clearance", "pickup"] as const).map((service) => (
-        <a class="card home-service" href={path(lang, service)}>
-          <h3>{c.names[service]}</h3>
-          <p>{c.homeServices[service]}</p>
-          <span class="service-arrow" aria-hidden="true">
-            ↗
-          </span>
-        </a>
-      ))}
+    <div class="home-services" aria-labelledby="services-heading">
+      <h2 id="services-heading">{c.services}</h2>
+      <div class="cards">
+        {(["clearance", "pickup"] as const).map((service) => (
+          <a class="card home-service" href={path(lang, service)}>
+            <h3>{c.names[service]}</h3>
+            <p>{c.homeServices[service]}</p>
+            <span class="service-arrow" aria-hidden="true">
+              →
+            </span>
+          </a>
+        ))}
+      </div>
     </div>
   </section>
 
@@ -65,27 +54,11 @@ const c = site[lang];
 
   <section class="band">
     <div class="shell values">
+      <h2>{c.homeServices.reuseHeading}</h2>
       <div>
-        <h2>{c.values}</h2>
-      </div>
-      <div>
-        <p class="lead">{c.valueText}</p>
-        <p>
-          {c.env}{" "}
-          <a
-            href={`https://www.bafu.admin.ch/${lang}/${{ de: "kreislaufwirtschaft", en: "circular-economy", fr: "economie-circulaire", it: "economia-circolare" }[lang]}`}
-          >
-            {lang === "de"
-              ? "BAFU"
-              : lang === "fr"
-                ? "OFEV"
-                : lang === "it"
-                  ? "UFAM"
-                  : "FOEN"}
-          </a>
-        </p>
-        <a class="text-link" href={path(lang, "reuse")}>
-          {c.names.reuse} ↗
+        <p class="lead">{c.homeServices.reuseText}</p>
+        <a class="text-link" href={path(lang, "stories")}>
+          {c.names.stories} <span aria-hidden="true">→</span>
         </a>
       </div>
     </div>
@@ -128,15 +101,6 @@ const c = site[lang];
     background: #e6eddd;
     letter-spacing: 0.08em;
   }
-  .hero img {
-    display: block;
-    width: 100%;
-    height: auto;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
-    background: #e8e3d6;
-    border-radius: 26px;
-  }
   .hero-actions {
     display: flex;
     flex-wrap: wrap;
@@ -151,16 +115,16 @@ const c = site[lang];
   .hero .fine {
     margin-bottom: 0;
   }
-  .home-services {
-    padding-top: 24px;
+  .home-services h2 {
+    font-size: clamp(1.65rem, 2.6vw, 2.5rem);
   }
   .home-services .cards {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    margin-bottom: 0;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-block: 20px 0;
   }
   .home-service {
     position: relative;
-    min-height: 190px;
     padding: clamp(24px, 3vw, 40px);
     padding-right: max(72px, 6vw);
     background: #e8efdf;
@@ -217,16 +181,8 @@ const c = site[lang];
   }
   @media (max-width: 760px) {
     .hero,
-    .home-services .cards,
     .home-process .cards {
       grid-template-columns: 1fr;
-    }
-    .hero img {
-      aspect-ratio: 4 / 3;
-      max-height: 440px;
-    }
-    .home-service {
-      min-height: auto;
     }
   }
 </style>
