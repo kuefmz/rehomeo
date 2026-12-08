@@ -6,6 +6,7 @@ const d = {
   email: "test@example.invalid",
   phone: "",
   country: "CH",
+  streetAddress: "Test Street 12a",
   postcode: "8000",
   town: "Test",
   date: "",
@@ -25,6 +26,8 @@ const p = payloadFor(d, {
 });
 test("browser adapter preserves observed Websiteli contract without unsupported fields", () => {
   assert.equal(p.type, "form");
+  assert.match(p.message, /Collection street address: Test Street 12a\nPostcode \/ town: 8000 Test/);
+  assert(!("streetAddress" in p));
   assert.equal(p.metadata.source, "rehomeo.ch");
   assert.equal(p.metadata.language, "en");
   assert(!("photos" in p));

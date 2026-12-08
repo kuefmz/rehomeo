@@ -51,6 +51,12 @@ for (const lang of langs) {
     await page.locator("button[type=submit]").click();
     await expect(page.locator("#date-error")).not.toBeEmpty();
     await page.locator("#flexible").check();
+    await page.locator("button[type=submit]").click();
+    await expect(page.locator("#streetAddress")).toBeFocused();
+    await expect(page.locator("#streetAddress-error")).toHaveText(
+      formCopy[lang].required,
+    );
+    await page.locator("#streetAddress").fill("Test Street 12a");
     await page.waitForTimeout(2100);
     await page.locator("button[type=submit]").click();
     await expect(page.locator("#form-status")).toContainText(
@@ -93,6 +99,7 @@ test("quote loading, duplicate prevention, confirmed success and actionable erro
   for (const [id, v] of Object.entries({
     name: "[TEST ONLY] Mock test",
     email: "test@example.invalid",
+    streetAddress: "Test Street 12a",
     postcode: "8000",
     town: "Test town",
     floor: "1",
@@ -130,6 +137,7 @@ test("quote loading, duplicate prevention, confirmed success and actionable erro
   for (const [id, v] of Object.entries({
     name: "[TEST ONLY] Mock test",
     email: "test@example.invalid",
+    streetAddress: "Test Street 12a",
     postcode: "8000",
     town: "Test town",
     floor: "1",

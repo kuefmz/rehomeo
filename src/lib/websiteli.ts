@@ -7,6 +7,7 @@ export function payloadFor(
 ) {
   const message = [
     `Country: ${d.country}`,
+    `Collection street address: ${d.streetAddress}`,
     `Postcode / town: ${d.postcode} ${d.town}`,
     `Preferred date: ${d.date || "not specified"}; flexible: ${d.flexible === "yes"}`,
     `Floor / access: ${d.floor}`,

@@ -9,6 +9,7 @@ const fields = [
   ["name", "text", "name"],
   ["email", "email", "email"],
   ["phone", "tel", "tel"],
+  ["streetAddress", "text", "address-line1"],
   ["postcode", "text", "postal-code"],
   ["town", "text", "address-level2"],
   ["date", "date", "off"],
@@ -228,6 +229,7 @@ const fields = [
         string,
         string
       >;
+      body.streetAddress = body.streetAddress.trim();
       body.language = form.dataset.lang!;
       body.sourcePage = location.pathname;
       body.requestId = requestId;
@@ -251,6 +253,7 @@ const fields = [
           body.email,
           body.phone,
           body.country,
+          body.streetAddress,
           body.postcode,
           body.town,
           body.date,
