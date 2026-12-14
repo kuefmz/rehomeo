@@ -37,7 +37,7 @@ for (const lang of langs) {
     await page.locator("button[type=submit]").click();
     await expect(page.locator("#name")).toBeFocused();
     await expect(page.locator("#name-error")).not.toBeEmpty();
-    await expect(page.locator("input[type=file]")).toHaveCount(0);
+    await expect(page.locator("input[type=file]")).toHaveCount(2);
     await page.locator("#name").fill("[TEST ONLY] Browser fixture");
     await page.locator("#email").fill("test@example.invalid");
     await page.locator("#postcode").fill("8000");

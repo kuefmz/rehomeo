@@ -1,4 +1,5 @@
 ---
+import {photos} from "../data/photos";
 import { getCollection } from "astro:content";
 import { site, path, type Locale, type PageKey } from "../data/routes";
 import moveout from "../data/moveout.json";
@@ -325,6 +326,7 @@ const legalDetails = {
   {["privacy", "business"].includes(pageKey) && (
     <div class="notice">
       <ul>
+        {pageKey==="privacy" && <li>{photos[lang].policy}</li>}
         {legalDetails[lang].map((t) => (
           <li>{t}</li>
         ))}
