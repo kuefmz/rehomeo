@@ -6,7 +6,7 @@
 2. If the initial run preceded activation, retry Deploy GitHub Pages (the assistant can do this), or use its Run workflow button. Future pushes to main deploy automatically.
 3. Open the deployed site and confirm the enquiry form shows acceptance only on the observed Websiteli acknowledgement. All automated form tests are mocked; the two labelled live tests are documented in FORM-INTEGRATION.md.
 
-The existing public Websiteli endpoint is configured directly. GitHub Pages is static hosting; the optional Node server is not deployed or needed. Photos remain optional and are arranged separately because upload support is undocumented. Inbox receipt/routing and backend retention were not independently verified from the available repository.
+The public Rehomeo Apps Script receives quotes directly from GitHub Pages. The optional Node server is unchanged. Before merging the photo form follow [the deployment and rollback instructions](FORM-INTEGRATION.md). Verify the private Drive folder, spreadsheet row, email and cleanup trigger in staging.
 
 ## Content/legal facts still needed
 

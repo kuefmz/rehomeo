@@ -37,7 +37,7 @@ export function payloadFor(
       pageUrl: context.pageUrl,
       inquiryIntent: "quote-request",
       privacyPolicyAccepted: d.privacy === "yes",
-      privacyPolicyVersion: "2026-10-12-draft-operator-details-pending",
+      privacyPolicyVersion: "2026-12-14-private-photos",
       privacyPolicyUrl: context.privacyUrl,
       timestamp: new Date().toISOString(),
       ...(context.campaignCode ? { utm_campaign: context.campaignCode } : {}),

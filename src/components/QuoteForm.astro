@@ -1,4 +1,5 @@
 ---
+import Photos from "./Photos.astro";
 import copy from "../data/form.json";
 import { site, path, type Locale } from "../data/routes";
 const { lang } = Astro.props as { lang: Locale };
@@ -116,7 +117,7 @@ const fields = [
     <input type="checkbox" id="flexible" name="flexible" value="yes" />
     {f.labels.flexible}
   </label>
-  <p class="fine">{c.photos}</p>
+  <Photos lang={lang} />
   <label class="checkbox">
     <input
       id="privacy"
@@ -148,12 +149,17 @@ const fields = [
   </noscript>
 </form>
 <script>
+  import { photoPicker } from "../lib/photos";
   import { payloadFor, sendEnquiry } from "../lib/websiteli";
   const form = document.querySelector<HTMLFormElement>("#quote-form");
   if (form) {
     const c = JSON.parse(form.dataset.copy!);
     const status = document.querySelector<HTMLElement>("#form-status")!;
-    const button = form.querySelector<HTMLButtonElement>("button")!;
+    const button = form.querySelector<HTMLButtonElement>(
+      "button[type=submit]",
+    )!;
+    const picker = photoPicker(form);
+    const retries = new Map<string, string>();
     let pending = false;
     let completed = false;
     let requestId = crypto.randomUUID();
@@ -222,6 +228,16 @@ const fields = [
         status.focus();
         return;
       }
+      if (!picker.ready) {
+        status.textContent = picker.error;
+        form.querySelector("fieldset")!.scrollIntoView();
+        return;
+      }
+      picker.lock(true);
+      for (const field of form.querySelectorAll<HTMLElement>(
+        ".form-grid,.checkbox",
+      ))
+        field.inert = true;
       pending = true;
       button.disabled = true;
       status.textContent = c.sending;
@@ -263,6 +279,7 @@ const fields = [
           body.floor,
           body.lift,
           body.dismantling,
+          ...picker.data,
         ];
         const digest = Array.from(
           new Uint8Array(
@@ -279,12 +296,17 @@ const fields = [
         try {
           prior = sessionStorage.getItem(key);
         } catch {}
-        if (prior) {
+        if (prior && !prior.startsWith("photos-")) {
           status.textContent = c.uncertain;
           return;
         }
+        const id = prior?.slice(7) || retries.get(key) || crypto.randomUUID();
+        if (picker.data.length) retries.set(key, id);
         try {
-          sessionStorage.setItem(key, "unconfirmed");
+          sessionStorage.setItem(
+            key,
+            picker.data.length ? "photos-" + id : "unconfirmed",
+          );
         } catch {}
         const privacyUrl =
           form.querySelector<HTMLAnchorElement>(".checkbox a")!.href;
@@ -293,7 +315,9 @@ const fields = [
           privacyUrl,
           campaignCode: body.campaignCode,
         });
-        await sendEnquiry(payload);
+        if (picker.data.length) await picker.send(payload, id);
+        else await sendEnquiry(payload);
+        picker.clear();
         try {
           sessionStorage.setItem(key, "accepted");
         } catch {}
@@ -302,8 +326,13 @@ const fields = [
         form.reset();
         requestId = crypto.randomUUID();
       } catch {
-        status.textContent = c.error;
+        status.textContent = picker.data.length ? picker.failed : c.error;
       } finally {
+        for (const field of form.querySelectorAll<HTMLElement>(
+          ".form-grid,.checkbox",
+        ))
+          field.inert = false;
+        picker.lock(false);
         pending = false;
         button.disabled = completed;
         status.focus();

@@ -1,0 +1,105 @@
+---
+import { photos } from "../data/photos";
+import type { Locale } from "../data/routes";
+const p = photos[Astro.props.lang as Locale];
+---
+
+<fieldset id="photos" data-labels={JSON.stringify(p)}>
+  <legend>{p.label}</legend>
+  <p>{p.description}</p>
+  <small>JPG · JPEG · PNG · WEBP · HEIC &nbsp; | &nbsp; Max. 20 × 20&nbsp;MB</small>
+  <div class="actions">
+    <button type="button" class="button" data-picker="gallery">
+      {p.choose}
+    </button>
+    <input
+      hidden
+      id="gallery"
+      type="file"
+      multiple
+      accept=".jpg,.jpeg,.png,.webp,.heic,.heif,image/jpeg,image/png,image/webp,image/heic,image/heif"
+      aria-label={p.choose}
+    />
+    <button type="button" class="button camera" data-picker="camera">
+      {p.camera}
+    </button>
+    <input
+      hidden
+      id="camera"
+      type="file"
+      accept="image/*"
+      capture="environment"
+      aria-label={p.camera}
+    />
+    <span class="drop">{p.drop}</span>
+  </div>
+  <div id="previews"></div>
+  <div role="alert" id="photo-warning" hidden>
+    {p.limit} <button type="button">{p.dismiss}</button>
+  </div>
+  <div role="status" id="photo-state"></div>
+  <progress hidden aria-label={p.sending}></progress>
+</fieldset>
+<style>
+  fieldset {
+    min-width: 0;
+    margin: 1.5rem 0;
+    padding: 1rem;
+    border: 2px dashed var(--green);
+    border-radius: 1rem;
+    background: var(--paper);
+  }
+  legend {
+    font-weight: 700;
+  }
+  .actions,
+  #previews {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 0.8rem 0;
+  }
+  #previews :global(div) {
+    width: 8rem;
+    overflow-wrap: anywhere;
+    font-size: 0.85rem;
+  }
+  #previews :global(img) {
+    width: 100%;
+    height: 6rem;
+    object-fit: contain;
+    border-radius: 0.5rem;
+    background: var(--sand);
+  }
+  #previews :global(button),
+  #photo-warning button {
+    color: var(--green);
+    background: transparent;
+    border: none;
+    text-decoration: underline;
+    cursor: pointer;
+    min-height: 44px;
+  }
+  #photo-warning,
+  #previews :global([role="alert"]) {
+    color: #922828;
+  }
+  progress {
+    accent-color: var(--green);
+    width: 100%;
+  }
+  [hidden] {
+    display: none;
+  }
+  @media (pointer: fine) {
+    .camera {
+      display: none;
+    }
+  }
+  @media (pointer: coarse) {
+    .drop {
+      display: none;
+    }
+  }
+</style>
