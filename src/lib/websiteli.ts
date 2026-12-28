@@ -13,6 +13,7 @@ export function payloadFor(
     `Floor / access: ${d.floor}`,
     `Lift: ${d.lift}`,
     `Dismantling: ${d.dismantling}`,
+    `May be passed to a clearance company: ${d.partnerConsent === "yes" ? "YES" : "NO - ask the customer first"}`,
     "",
     "Items:",
     d.description,
@@ -25,7 +26,7 @@ export function payloadFor(
     company: "",
     need:
       d.service === "clearance"
-        ? "Complete apartment clearance"
+        ? "Clearance (apartment, house, cellar or attic)"
         : "Selected furniture / household items",
     message,
     metadata: {
@@ -37,7 +38,7 @@ export function payloadFor(
       pageUrl: context.pageUrl,
       inquiryIntent: "quote-request",
       privacyPolicyAccepted: d.privacy === "yes",
-      privacyPolicyVersion: "2026-12-14-private-photos",
+      privacyPolicyVersion: "2026-12-28-partner-consent",
       privacyPolicyUrl: context.privacyUrl,
       timestamp: new Date().toISOString(),
       ...(context.campaignCode ? { utm_campaign: context.campaignCode } : {}),

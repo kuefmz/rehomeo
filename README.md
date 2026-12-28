@@ -2,7 +2,7 @@
 
 [Visit Rehomeo](https://rehomeo.ch/de/).
 
-Astro + TypeScript, statically rendered, with German, English, French and Italian routes and 15 guides per language (60 article pages). Mobile-first warm neutrals, green accents and custom furniture illustrations. No photos are presented as evidence of collections or beneficiaries.
+Astro + TypeScript, statically rendered, with German, English, French and Italian routes and 15 guides per language (60 article pages). The design decisions are in [DESIGN.md](DESIGN.md). The home page's room list opens the quote form with those rooms filled in. No photos are presented as evidence of collections or beneficiaries.
 
 ## Publish with GitHub Pages
 

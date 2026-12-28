@@ -1,0 +1,27 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { path, type Locale } from "../data/routes";
+import { postDate } from "../lib/posts";
+const { lang, posts } = Astro.props as {
+  lang: Locale;
+  posts: CollectionEntry<"articles">[];
+};
+const format = new Intl.DateTimeFormat(lang + "-CH", {
+  dateStyle: "long",
+  timeZone: "UTC",
+});
+---
+
+<div class="cards">
+  {posts.map((post) => (
+    <a class="card" href={`${path(lang, "blog")}${post.data.slug}/`}>
+      <h3>{post.data.title}</h3>
+      <div>
+        <p>{post.data.excerpt}</p>
+        <time class="fine" datetime={postDate(post)}>
+          {format.format(new Date(postDate(post)))}
+        </time>
+      </div>
+    </a>
+  ))}
+</div>

@@ -31,6 +31,7 @@ const fields = [
   data-enabled={String(enabled)}
   data-lang={lang}
   data-copy={JSON.stringify({ ...f, unavailable: c.unavailable })}
+  data-rooms={JSON.stringify(c.rooms)}
 >
   <div class="form-grid">
     {fields.map(([name, type, autocomplete]) => (
@@ -133,6 +134,15 @@ const fields = [
   </label>
   <span id="privacy-error" class="field-error"></span>
   <label class="checkbox">
+    <input
+      id="partnerConsent"
+      name="partnerConsent"
+      type="checkbox"
+      value="yes"
+    />
+    {f.partnerConsent}
+  </label>
+  <label class="checkbox">
     <input name="campaignConsent" type="checkbox" value="yes" />
     {f.campaignHelp}
   </label>
@@ -159,6 +169,18 @@ const fields = [
       "button[type=submit]",
     )!;
     const picker = photoPicker(form);
+    // Rooms ticked on the home page start the description.
+    const rooms = JSON.parse(form.dataset.rooms!);
+    const chosen = [
+      ...new Set(new URLSearchParams(location.search).getAll("r")),
+    ].filter((key) => Object.hasOwn(rooms.options, key));
+    const description =
+      form.querySelector<HTMLTextAreaElement>("#description")!;
+    if (chosen.length && !description.value) {
+      description.value = `${rooms.prefill}: ${chosen.map((key) => rooms.options[key]).join(", ")}\n`;
+      form.querySelector<HTMLSelectElement>("#service")!.value =
+        chosen.every((key) => key === "single") ? "selected" : "clearance";
+    }
     const retries = new Map<string, string>();
     let pending = false;
     let completed = false;
