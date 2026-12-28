@@ -1,8 +1,15 @@
 ---
 import { site, path, type Locale } from "../data/routes";
+import { getCollection } from "astro:content";
 import CTA from "./CTA.astro";
+import PostList from "./PostList.astro";
+import { newestFirst } from "../lib/posts";
 const { lang } = Astro.props as { lang: Locale };
 const c = site[lang];
+const latest = (await getCollection("articles"))
+  .filter((a) => a.data.lang === lang)
+  .sort(newestFirst)
+  .slice(0, 3);
 ---
 
 <div class="home">
@@ -86,6 +93,14 @@ const c = site[lang];
       <h2>{c.shortNames.moveout}</h2>
       <p>{c.moveout}</p>
       <a class="text-link" href={path(lang, "moveout")}>{c.read}</a>
+    </div>
+  </section>
+
+  <section class="how">
+    <div class="shell section">
+      <h2>{c.blog.latest}</h2>
+      <PostList lang={lang} posts={latest} />
+      <a class="text-link" href={path(lang, "blog")}>{c.blog.all}</a>
     </div>
   </section>
   <CTA lang={lang} />

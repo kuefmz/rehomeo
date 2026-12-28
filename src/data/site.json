@@ -95,7 +95,7 @@
       "coverage": "Service coverage",
       "faq": "Frequently asked questions",
       "contact": "Request a quote",
-      "blog": "Practical guides",
+      "blog": "Blog",
       "privacy": "Privacy",
       "business": "Business information",
       "moveout": "Moving out in Switzerland: clearance & furniture removal",
@@ -159,6 +159,11 @@
       "pickup": "Single items",
       "moveout": "Moving out",
       "navPickup": "Furniture pickup"
+    },
+    "blog": {
+      "intro": "Everything we’ve written about clearances, moving out and furniture someone else can still use.",
+      "latest": "New on the blog",
+      "all": "See all posts"
     }
   },
   "de": {
@@ -257,7 +262,7 @@
       "coverage": "Einsatzgebiet",
       "faq": "Häufige Fragen",
       "contact": "Offerte anfragen",
-      "blog": "Ratgeber",
+      "blog": "Blog",
       "privacy": "Datenschutz",
       "business": "Impressum",
       "moveout": "Auszug in der Schweiz: Wohnung räumen & Möbel abholen",
@@ -321,6 +326,11 @@
       "pickup": "Einzelne Möbel",
       "moveout": "Beim Auszug",
       "navPickup": "Möbelabholung"
+    },
+    "blog": {
+      "intro": "Alle Beiträge rund um Räumungen, den Auszug und Möbel, die noch jemand brauchen kann.",
+      "latest": "Neu im Blog",
+      "all": "Alle Beiträge ansehen"
     }
   },
   "fr": {
@@ -419,7 +429,7 @@
       "coverage": "Zones desservies",
       "faq": "Questions fréquentes",
       "contact": "Demander un devis",
-      "blog": "Conseils pratiques",
+      "blog": "Blog",
       "privacy": "Confidentialité",
       "business": "Informations légales",
       "moveout": "Départ du logement en Suisse : débarras et enlèvement",
@@ -483,6 +493,11 @@
       "pickup": "Quelques meubles",
       "moveout": "Départ du logement",
       "navPickup": "Enlèvement de meubles"
+    },
+    "blog": {
+      "intro": "Tous nos articles sur le débarras, le départ d’un logement et les meubles qui peuvent encore servir.",
+      "latest": "Nouveau sur le blog",
+      "all": "Voir tous les articles"
     }
   },
   "it": {
@@ -581,7 +596,7 @@
       "coverage": "Copertura del servizio",
       "faq": "Domande frequenti",
       "contact": "Richiedi un preventivo",
-      "blog": "Guide pratiche",
+      "blog": "Blog",
       "privacy": "Informativa sulla privacy",
       "business": "Informazioni aziendali",
       "moveout": "Lasciare casa in Svizzera: sgombero e ritiro mobili",
@@ -645,6 +660,11 @@
       "pickup": "Singoli mobili",
       "moveout": "Lasciare casa",
       "navPickup": "Ritiro mobili"
+    },
+    "blog": {
+      "intro": "Tutti gli articoli su sgomberi, traslochi e mobili che possono ancora servire a qualcuno.",
+      "latest": "Novità dal blog",
+      "all": "Vedi tutti gli articoli"
     }
   }
 }

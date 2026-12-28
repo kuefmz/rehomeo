@@ -4,6 +4,8 @@ import { getCollection } from "astro:content";
 import { site, path, type Locale, type PageKey } from "../data/routes";
 import moveout from "../data/moveout.json";
 import CTA from "./CTA.astro";
+import PostList from "./PostList.astro";
+import { newestFirst, topicOf } from "../lib/posts";
 import QuoteForm from "./QuoteForm.astro";
 const { lang, pageKey } = Astro.props as { lang: Locale; pageKey: PageKey };
 const c = site[lang];
@@ -20,11 +22,16 @@ const text = (
     coverage: c.coverage,
     faq: c.ctaSub,
     contact: c.ctaSub,
-    blog: c.footer,
+    blog: c.blog.intro,
     privacy: c.legal,
     business: c.legal,
   } as Record<string, string>
 )[pageKey];
+const topics = [
+  { key: "moveout", name: c.shortNames.moveout },
+  { key: "pickup", name: c.shortNames.navPickup },
+  { key: "reuse", name: c.names.reuse },
+];
 const legalDetails = {
   en: [
     "Operator name, legal form and postal address: not yet verified.",
@@ -291,51 +298,24 @@ const legalDetails = {
   )}
   {pageKey === "contact" && <QuoteForm lang={lang} />}
   {pageKey === "blog" && (
-    <p>
-      <a href={path(lang, "moveout")}>{c.names.moveout}</a>
-    </p>
-  )}
-  {pageKey === "blog" && (
-    <div>
-      {[
-        {
-          key: "moveout",
-          ids: ["guide-01", "guide-04", "guide-07", "guide-11", "guide-15", "guide-18", "guide-22", "guide-24"],
-        },
-        {
-          key: "pickup",
-          ids: [
-            "guide-03",
-            "guide-05",
-            "guide-06",
-            "guide-08",
-            "guide-09",
-            "guide-10",
-            "guide-16",
-            "guide-17",
-            "guide-19",
-            "guide-20",
-            "guide-21",
-            "guide-25",
-          ],
-        },
-        { key: "reuse", ids: ["guide-02", "guide-12", "guide-13", "guide-14", "guide-23"] },
-      ].map((group) => (
-        <section>
-          <h2>{c.names[group.key as PageKey]}</h2>
-          <div class="cards blog-cards">
-            {articles
-              .filter((a) => group.ids.includes(a.data.translationKey))
-              .map((a) => (
-                <a class="card" href={`${path(lang, "blog")}${a.data.slug}/`}>
-                  <h3>{a.data.title}</h3>
-                  <p>{a.data.excerpt}</p>
-                </a>
-              ))}
-          </div>
+    <>
+      <nav class="topics" aria-label={c.names.blog}>
+        {topics.map(({ key, name }) => (
+          <a href={`#${key}`}>{name}</a>
+        ))}
+      </nav>
+      {topics.map(({ key, name }) => (
+        <section id={key}>
+          <h2>{name}</h2>
+          <PostList
+            lang={lang}
+            posts={articles
+              .filter((a) => topicOf(a) === key)
+              .sort(newestFirst)}
+          />
         </section>
       ))}
-    </div>
+    </>
   )}
   {["privacy", "business"].includes(pageKey) && (
     <div class="notice">

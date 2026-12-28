@@ -105,6 +105,20 @@ test("rooms ticked on the home page start the quote request", async ({
     "Weg soll: Einzelne Möbel\n",
   );
 });
+test("blog lists every post once in each language", async ({ page }) => {
+  const { readdirSync } = await import("node:fs");
+  for (const lang of langs) {
+    await page.goto(`/${lang}/`);
+    await page.locator(".desktop-nav a", { hasText: "Blog" }).click();
+    const links = await page
+      .locator("a.card")
+      .evaluateAll((cards) => cards.map((a) => a.getAttribute("href")));
+    expect(links.length).toBe(
+      readdirSync(`src/content/articles/${lang}`).length,
+    );
+    expect(new Set(links).size).toBe(links.length);
+  }
+});
 test("quote loading, duplicate prevention, confirmed success and actionable errors", async ({
   page,
 }) => {
