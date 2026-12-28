@@ -1,24 +1,24 @@
 {
   "en": {
     "tag": "Enquiries across Switzerland",
-    "hero": "Apartment clearance & furniture pickup",
-    "intro": "Moving out, or finally getting rid of that sofa? Tell us what needs to go and when. We’ll check what we can collect and send you a quote.",
+    "hero": "Get your flat, house or cellar cleared",
+    "intro": "Tell us what needs clearing and by when. You get a quote, then you decide. You can also have a single sofa picked up.",
     "note": "Enquiries across Switzerland. Availability, scope, prices and dates confirmed individually.",
-    "services": "What do you need collected?",
+    "services": "What needs to go?",
     "values": "Clear your space. Keep useful things in use.",
     "valueText": "Convenience, thoughtful reuse and finding suitable next homes belong together. We seek recipients or donation channels where arrangements allow, including people setting up a home with limited resources. A donation is never guaranteed.",
     "steps": [
-      "Tell us what is leaving",
-      "Agree the scope and quote",
-      "Prepare for the agreed collection"
+      "Describe what needs clearing",
+      "Get a quote and decide",
+      "Clearance on the agreed day"
     ],
     "stepText": [
-      "Share your location, items, access and preferred timing. Photos are optional.",
-      "We assess availability, access and possible reuse. You approve the price, scope and date separately.",
-      "Keep belongings you are taking clearly apart. Collection follows the confirmed agreement."
+      "Give us the location, rooms, floor and preferred date. Photos help, but they’re optional.",
+      "The quote sets out the work and the price. Larger clearances may need a visit first. No date is fixed until you accept.",
+      "Set aside everything you’re keeping beforehand. What’s in the quote is what gets cleared."
     ],
-    "ctaText": "Tell us about your space.",
-    "ctaSub": "An enquiry starts a conversation. It does not reserve a collection.",
+    "ctaText": "What needs clearing?",
+    "ctaSub": "Asking doesn’t commit you to anything. You only pay if you accept a quote.",
     "skip": "Skip to content",
     "languages": "Language",
     "menu": "Navigation",
@@ -28,10 +28,10 @@
     "author": "Rehomeo editorial",
     "draft": "Prepared",
     "illustration": "Illustration of furniture ready for a new home",
-    "footer": "Clearance and pickup with reuse in mind.",
+    "footer": "Clearances and furniture pickup. We pass on usable things when we find someone who wants them.",
     "legal": "Owner information is awaiting verification. This page is a preparation draft, not a completed legal notice.",
     "unavailable": "Online enquiries are not yet enabled. Delivery and operator information must be verified before launch. Your information has not been sent.",
-    "formIntro": "Choose complete clearance or selected items. This service removes items you are leaving behind; it does not transport your belongings to your next home.",
+    "formIntro": "Choose a clearance or selected items. We take what you’re leaving behind. Moving your belongings to your next home isn’t part of the service.",
     "germany": "Germany enquiries are subject to availability; expansion is planned, not an established service network.",
     "env": "Longer use can reduce waste and demand for replacement products. The outcome depends on condition, transport, storage and actual reuse. We do not calculate or promise carbon savings.",
     "policy": "Suitable items are assessed for reuse. Recipients and donation channels depend on practical arrangements. Any resale route must be disclosed in your agreement. Handling of unsuitable items, recycling and disposal must be agreed before collection.",
@@ -45,6 +45,10 @@
       [
         "Is a request a booking?",
         "No. Availability, scope, price and collection date require a separate agreement."
+      ],
+      [
+        "Who carries out the clearance?",
+        "Rehomeo takes your enquiry. A clearance company may prepare the quote and do the work. We only pass on your details if you agree, and you’ll know who is doing the job before you accept."
       ],
       [
         "Will everything be donated?",
@@ -85,7 +89,7 @@
     "names": {
       "home": "Home",
       "how": "How it works",
-      "clearance": "Complete apartment clearance",
+      "clearance": "Apartment & house clearance",
       "pickup": "Furniture & household-item pickup",
       "reuse": "A second life for useful things",
       "coverage": "Service coverage",
@@ -100,9 +104,9 @@
     "lang": "en",
     "moveout": "Moving out of an apartment involves several separate jobs. Rehomeo can assess the removal of furniture and household items you are leaving behind. Start with your handover deadline and list what needs to leave each room. Moving your belongings to another address, end-of-tenancy cleaning and repairs need separate arrangements.",
     "homeServices": {
-      "clearance": "For a move-out or handover. Tell us which rooms and belongings need clearing and whether any furniture needs dismantling.",
-      "pickup": "For selected items such as a sofa, table, books or kitchenware. We assess what can be collected.",
-      "availability": "Availability depends on your location and preferred date.",
+      "clearance": "Whole flats and houses, or just the cellar, attic or garage. When you move out, sell, or after a death in the family.",
+      "pickup": "For a sofa, a wardrobe or a few household items, when everything else is staying.",
+      "availability": "Clearance and pickup are paid services. You’ll know the price before you accept.",
       "reuseHeading": "A new home for your furniture",
       "reuseText": "A table or a sofa can still be useful in someone else’s home. When we can find a good match, we pass suitable furniture on."
     },
@@ -110,28 +114,54 @@
       "title": "Where the furniture went",
       "intro": "What happened to the furniture after pickup? This is where we’ll share stories from the people who took it home.",
       "empty": "We don’t have a story to share yet. When someone wants to tell theirs, we’ll share it here with their permission."
+    },
+    "clearanceInfo": {
+      "typesHeading": "What you can have cleared",
+      "types": [
+        [
+          "A flat you’re moving out of",
+          "Furniture and household goods you’re not taking are gone before the handover."
+        ],
+        [
+          "A whole house",
+          "From cellar to attic, for example before a sale or renovation."
+        ],
+        [
+          "A cellar, attic or garage",
+          "Single rooms too, if the rest of your home is staying as it is."
+        ],
+        [
+          "A relative’s home",
+          "After a death or a move into care. Take time to look for documents and keepsakes first."
+        ]
+      ],
+      "priceHeading": "What affects the price",
+      "price": "The amount to be removed matters most. The floor and lift, the distance to the vehicle, dismantling, travel and disposal also count. Ask for these to be listed separately in the quote so you can compare offers.",
+      "privacy": "We only pass enquiries, contact details and photos to a clearance company if you have agreed, in the form or later.",
+      "lead": "Whole flats and houses, a cellar, an attic or a garage: tell us what should go and you get a quote. Clearance is a paid service. You’ll know the price before you accept.",
+      "prepareHeading": "How to prepare"
     }
   },
   "de": {
     "tag": "Anfragen aus der ganzen Schweiz",
-    "hero": "Wohnungsräumung & Möbelabholung",
-    "intro": "Ziehen Sie aus oder soll einfach das alte Sofa weg? Sagen Sie uns, was weg soll und bis wann. Wir prüfen die Abholung und machen Ihnen eine Offerte.",
+    "hero": "Wohnung, Haus oder Keller räumen lassen",
+    "intro": "Sagen Sie uns, was geräumt werden soll und bis wann. Sie erhalten eine Offerte und entscheiden danach. Auch ein einzelnes Sofa können Sie abholen lassen.",
     "note": "Anfragen aus der ganzen Schweiz. Verfügbarkeit, Umfang, Preis und Termin werden individuell bestätigt.",
-    "services": "Was möchten Sie abholen lassen?",
+    "services": "Was soll weg?",
     "values": "Platz schaffen. Brauchbares weitergeben.",
     "valueText": "Eine einfache Räumung, sinnvolle Wiederverwendung und passende neue Zuhause gehören zusammen. Wo es organisatorisch möglich ist, suchen wir Empfänger oder Spendenwege, auch für Menschen mit begrenzten Mitteln. Eine Spende ist nie garantiert.",
     "steps": [
-      "Beschreiben, was gehen soll",
-      "Umfang und Offerte vereinbaren",
-      "Die vereinbarte Abholung vorbereiten"
+      "Beschreiben, was geräumt werden soll",
+      "Offerte erhalten und entscheiden",
+      "Räumung am vereinbarten Tag"
     ],
     "stepText": [
-      "Nennen Sie Ort, Gegenstände, Zugang und Wunschtermin. Fotos sind optional.",
-      "Wir prüfen Verfügbarkeit, Zugang und mögliche Wiederverwendung. Preis, Umfang und Termin bestätigen Sie separat.",
-      "Trennen Sie mitgenommene Sachen deutlich. Die Abholung erfolgt gemäss bestätigter Vereinbarung."
+      "Nennen Sie Ort, Räume, Stockwerk und Wunschtermin. Fotos helfen, sind aber freiwillig.",
+      "In der Offerte stehen Umfang und Preis. Für grössere Räumungen kann vorher eine Besichtigung nötig sein. Erst mit Ihrer Zusage wird ein Termin fix.",
+      "Stellen Sie vorher zur Seite, was Sie behalten. Geräumt wird, was in der Offerte steht."
     ],
-    "ctaText": "Erzählen Sie uns von Ihrer Wohnung.",
-    "ctaSub": "Eine Anfrage beginnt ein Gespräch. Sie reserviert keine Abholung.",
+    "ctaText": "Was soll geräumt werden?",
+    "ctaSub": "Die Anfrage ist unverbindlich. Kosten entstehen erst, wenn Sie eine Offerte annehmen.",
     "skip": "Zum Inhalt",
     "languages": "Sprache",
     "menu": "Navigation",
@@ -141,10 +171,10 @@
     "author": "Rehomeo Redaktion",
     "draft": "Erstellt",
     "illustration": "Illustration von Möbeln für ein neues Zuhause",
-    "footer": "Räumung und Abholung mit Wiederverwendung im Blick.",
+    "footer": "Räumungen und Möbelabholungen. Was noch brauchbar ist, geben wir weiter, wenn sich jemand dafür findet.",
     "legal": "Die Betreiberangaben müssen noch überprüft werden. Diese Seite ist ein vorbereiteter Entwurf, keine vollständige rechtliche Information.",
     "unavailable": "Online-Anfragen sind noch nicht freigeschaltet. Zustellung und Betreiberangaben müssen vor dem Start geprüft werden. Ihre Angaben wurden nicht gesendet.",
-    "formIntro": "Wählen Sie komplette Räumung oder einzelne Gegenstände. Wir holen ab, was Sie zurücklassen; wir transportieren Ihre Sachen nicht in Ihre nächste Wohnung.",
+    "formIntro": "Wählen Sie eine Räumung oder einzelne Gegenstände. Mitgenommen wird, was Sie zurücklassen. Ein Umzugstransport in Ihre neue Wohnung gehört nicht dazu.",
     "germany": "Anfragen aus Deutschland sind von der Verfügbarkeit abhängig. Die Expansion ist geplant, ein bestehendes Netzwerk wird nicht zugesichert.",
     "env": "Eine längere Nutzung kann Abfall und den Bedarf an Ersatzprodukten verringern. Zustand, Transport, Lagerung und tatsächliche Wiederverwendung beeinflussen das Ergebnis. Wir berechnen oder versprechen keine CO₂-Einsparungen.",
     "policy": "Geeignete Gegenstände werden auf Wiederverwendung geprüft. Empfänger und Spendenwege hängen von praktischen Möglichkeiten ab. Ein allfälliger Weiterverkauf muss in Ihrer Vereinbarung offengelegt werden. Der Umgang mit ungeeigneten Gegenständen, Recycling und Entsorgung wird vor der Abholung vereinbart.",
@@ -158,6 +188,10 @@
       [
         "Ist eine Anfrage eine Buchung?",
         "Nein. Verfügbarkeit, Umfang, Preis und Abholtermin werden separat vereinbart."
+      ],
+      [
+        "Wer führt die Räumung aus?",
+        "Rehomeo nimmt Ihre Anfrage entgegen. Offerte und Räumung kann eine Räumungsfirma übernehmen. Ihre Angaben geben wir nur weiter, wenn Sie einverstanden sind. Wer den Auftrag ausführt, erfahren Sie vor Ihrer Zusage."
       ],
       [
         "Wird alles gespendet?",
@@ -198,7 +232,7 @@
     "names": {
       "home": "Startseite",
       "how": "So funktioniert es",
-      "clearance": "Komplette Wohnungsräumung",
+      "clearance": "Wohnungs- und Hausräumung",
       "pickup": "Möbel & Haushaltsgegenstände abholen",
       "reuse": "Wiederverwenden statt wegwerfen",
       "coverage": "Einsatzgebiet",
@@ -213,9 +247,9 @@
     "lang": "de",
     "moveout": "Beim Auszug stehen Aussortieren, Transport, Räumung und Reinigung an. Rehomeo prüft die Abholung von Möbeln und Haushaltsgegenständen, die Sie zurücklassen. Beginnen Sie mit dem Übergabetermin und einer Liste pro Raum. Umzugstransport, Endreinigung und Reparaturen müssen separat organisiert werden.",
     "homeServices": {
-      "clearance": "Für den Auszug oder die Wohnungsübergabe. Legen Sie fest, welche Räume und Gegenstände zur Räumung gehören und ob eine Demontage nötig ist.",
-      "pickup": "Für einzelne Möbel oder Haushaltsgegenstände, etwa ein Sofa, einen Tisch, Bücher oder Küchenutensilien. Wir prüfen, was abgeholt werden kann.",
-      "availability": "Die Verfügbarkeit hängt von Ihrem Ort und Wunschtermin ab.",
+      "clearance": "Ganze Wohnungen und Häuser oder nur Keller, Estrich und Garage. Zum Auszug, beim Verkauf oder nach einem Todesfall.",
+      "pickup": "Für ein Sofa, einen Schrank oder ein paar Haushaltsgegenstände, wenn der Rest bleibt.",
+      "availability": "Räumung und Abholung sind kostenpflichtig. Den Preis kennen Sie, bevor Sie zusagen.",
       "reuseHeading": "Ein neues Zuhause für Ihre Möbel",
       "reuseText": "Ein Tisch oder ein Sofa kann in einem anderen Zuhause noch lange gebraucht werden. Wenn wir jemanden finden, der die Möbel gebrauchen kann, geben wir sie weiter."
     },
@@ -223,28 +257,54 @@
       "title": "Wo die Möbel gelandet sind",
       "intro": "Was ist nach der Abholung aus den Möbeln geworden? Hier erzählen die Menschen, bei denen sie eingezogen sind.",
       "empty": "Hier gibt es noch keine Geschichte zu lesen. Sobald jemand seine Geschichte erzählen möchte, teilen wir sie mit seinem Einverständnis."
+    },
+    "clearanceInfo": {
+      "typesHeading": "Was Sie räumen lassen können",
+      "types": [
+        [
+          "Wohnung beim Auszug",
+          "Möbel und Hausrat, die nicht mitkommen, sind vor der Wohnungsübergabe draussen."
+        ],
+        [
+          "Ganzes Haus",
+          "Vom Keller bis zum Estrich, zum Beispiel vor einem Verkauf oder Umbau."
+        ],
+        [
+          "Keller, Estrich oder Garage",
+          "Auch einzelne Räume, wenn der Rest der Wohnung bleibt, wie er ist."
+        ],
+        [
+          "Haushalt von Angehörigen",
+          "Nach einem Todesfall oder einem Umzug ins Heim. Nehmen Sie sich zuerst Zeit für Dokumente und Erinnerungsstücke."
+        ]
+      ],
+      "priceHeading": "Was den Preis bestimmt",
+      "price": "Am meisten zählt, wie viel wegmuss. Dazu kommen Stockwerk und Lift, der Weg zum Fahrzeug, Demontagen, die Anfahrt und die Entsorgung. Lassen Sie diese Punkte in der Offerte einzeln aufführen, dann können Sie Angebote besser vergleichen.",
+      "privacy": "Anfragen, Kontaktdaten und Fotos geben wir nur an eine Räumungsfirma weiter, wenn Sie dem im Formular oder später zugestimmt haben.",
+      "lead": "Ganze Wohnungen und Häuser, Keller, Estrich oder Garage: Sie sagen, was weg soll, und erhalten eine Offerte. Räumungen sind kostenpflichtig. Den Preis kennen Sie, bevor Sie zusagen.",
+      "prepareHeading": "So bereiten Sie die Räumung vor"
     }
   },
   "fr": {
     "tag": "Demandes dans toute la Suisse",
-    "hero": "Débarras d’appartement et collecte de meubles",
-    "intro": "Vous déménagez ou vous voulez simplement faire enlever votre canapé ? Dites-nous ce qui doit partir et pour quand. Nous vérifions ce que nous pouvons emporter et vous envoyons un devis.",
+    "hero": "Faire vider un appartement, une maison ou une cave",
+    "intro": "Dites-nous ce qu’il faut débarrasser et pour quand. Vous recevez un devis, puis vous décidez. Vous pouvez aussi faire enlever un simple canapé.",
     "note": "Demandes dans toute la Suisse. Disponibilité, périmètre, prix et dates confirmés individuellement.",
-    "services": "Que souhaitez-vous faire enlever ?",
+    "services": "Que faut-il enlever ?",
     "values": "Libérez l’espace. Prolongez l’usage.",
     "valueText": "Un débarras pratique, un réemploi réfléchi et de nouveaux foyers adaptés vont ensemble. Lorsque les arrangements le permettent, nous recherchons des destinataires ou des circuits de don, notamment pour des personnes disposant de peu de moyens. Aucun don n’est garanti.",
     "steps": [
-      "Décrivez ce qui doit partir",
-      "Convenez du périmètre et du devis",
-      "Préparez la collecte convenue"
+      "Décrivez ce qu’il faut débarrasser",
+      "Recevez un devis et décidez",
+      "Débarras le jour convenu"
     ],
     "stepText": [
-      "Indiquez le lieu, les objets, l’accès et la période souhaitée. Les photos sont facultatives.",
-      "Nous évaluons la disponibilité, l’accès et le réemploi possible. Vous confirmez séparément le prix, le périmètre et la date.",
-      "Séparez clairement les affaires que vous emportez. La collecte suit l’accord confirmé."
+      "Indiquez le lieu, les pièces, l’étage et la date souhaitée. Les photos aident, mais restent facultatives.",
+      "Le devis précise les travaux et le prix. Un grand débarras peut demander une visite préalable. Aucune date n’est fixée avant votre accord.",
+      "Mettez de côté avant ce jour tout ce que vous gardez. Seul ce qui figure dans le devis est débarrassé."
     ],
-    "ctaText": "Parlez-nous de votre logement.",
-    "ctaSub": "Une demande ouvre la discussion. Elle ne réserve pas une collecte.",
+    "ctaText": "Que faut-il débarrasser ?",
+    "ctaSub": "La demande ne vous engage à rien. Vous ne payez que si vous acceptez un devis.",
     "skip": "Aller au contenu",
     "languages": "Langue",
     "menu": "Navigation",
@@ -254,10 +314,10 @@
     "author": "Rédaction Rehomeo",
     "draft": "Préparé",
     "illustration": "Illustration de meubles destinés à un nouveau foyer",
-    "footer": "Débarras et collecte avec le réemploi à l’esprit.",
+    "footer": "Débarras et enlèvement de meubles. Ce qui peut encore servir est transmis lorsque nous trouvons preneur.",
     "legal": "Les informations sur l’exploitant restent à vérifier. Cette page est un brouillon préparatoire, pas une notice juridique complète.",
     "unavailable": "Les demandes en ligne ne sont pas encore activées. La livraison et les informations sur l’exploitant doivent être vérifiées avant le lancement. Vos données n’ont pas été envoyées.",
-    "formIntro": "Choisissez un débarras complet ou certains objets. Ce service enlève ce que vous laissez ; il ne transporte pas vos affaires vers votre prochain logement.",
+    "formIntro": "Choisissez un débarras ou certains objets. Nous enlevons ce que vous laissez. Le transport de vos affaires vers votre nouveau logement n’est pas compris.",
     "germany": "Les demandes en Allemagne dépendent de la disponibilité. L’expansion est prévue, sans réseau de collecte établi.",
     "env": "Une utilisation prolongée peut réduire les déchets et le besoin de produits de remplacement. L’état, le transport, le stockage et le réemploi effectif influencent le résultat. Nous ne calculons ni ne promettons d’économies de CO₂.",
     "policy": "Les objets adaptés sont évalués pour le réemploi. Destinataires et circuits de don dépendent des possibilités pratiques. Toute revente éventuelle doit être indiquée dans votre accord. Le traitement des objets inadaptés, le recyclage et l’élimination sont à convenir avant la collecte.",
@@ -271,6 +331,10 @@
       [
         "Une demande est-elle une réservation ?",
         "Non. Disponibilité, périmètre, prix et date font l’objet d’un accord séparé."
+      ],
+      [
+        "Qui effectue le débarras ?",
+        "Rehomeo reçoit votre demande. Une entreprise de débarras peut établir le devis et faire le travail. Nous ne transmettons vos coordonnées qu’avec votre accord, et vous saurez qui intervient avant d’accepter."
       ],
       [
         "Tout sera-t-il donné ?",
@@ -311,7 +375,7 @@
     "names": {
       "home": "Accueil",
       "how": "Comment ça marche",
-      "clearance": "Débarras complet d’appartement",
+      "clearance": "Débarras d’appartement et de maison",
       "pickup": "Collecte de meubles et objets ménagers",
       "reuse": "Une seconde vie pour les objets utiles",
       "coverage": "Zones desservies",
@@ -326,9 +390,9 @@
     "lang": "fr",
     "moveout": "Quitter un logement demande de coordonner tri, transport, débarras et nettoyage. Rehomeo évalue l’enlèvement des meubles et objets que vous laissez. Partez de la date de remise des clés et faites un inventaire par pièce. Le transport vers le nouveau logement, le nettoyage de fin de bail et les réparations nécessitent des arrangements distincts.",
     "homeServices": {
-      "clearance": "Pour un déménagement ou une remise des clés. Indiquez les pièces et les objets à vider, ainsi que les meubles à démonter.",
-      "pickup": "Pour quelques objets, comme un canapé, une table, des livres ou des ustensiles de cuisine. Nous évaluons ce qui peut être collecté.",
-      "availability": "La disponibilité dépend du lieu et de la date souhaitée.",
+      "clearance": "Appartements et maisons entiers, ou seulement la cave, le grenier ou le garage. Lors d’un départ, d’une vente ou après un décès.",
+      "pickup": "Pour un canapé, une armoire ou quelques objets, quand le reste ne bouge pas.",
+      "availability": "Le débarras et l’enlèvement sont payants. Vous connaissez le prix avant d’accepter.",
       "reuseHeading": "Une nouvelle maison pour vos meubles",
       "reuseText": "Une table ou un canapé peut encore servir ailleurs. Quand nous trouvons quelqu’un qui en a besoin, nous lui transmettons les meubles en bon état."
     },
@@ -336,28 +400,54 @@
       "title": "Où sont allés les meubles ?",
       "intro": "Que sont devenus les meubles après la collecte ? Ici, les personnes qui leur ont fait une place chez elles racontent leur histoire.",
       "empty": "Il n’y a pas encore de récit à lire ici. Dès qu’une personne souhaitera raconter son histoire, nous la partagerons avec son accord."
+    },
+    "clearanceInfo": {
+      "typesHeading": "Ce que vous pouvez faire débarrasser",
+      "types": [
+        [
+          "Un appartement que vous quittez",
+          "Les meubles et objets que vous n’emportez pas sont partis avant l’état des lieux."
+        ],
+        [
+          "Une maison entière",
+          "De la cave au grenier, par exemple avant une vente ou des travaux."
+        ],
+        [
+          "Une cave, un grenier ou un garage",
+          "Une seule pièce aussi, si le reste du logement ne change pas."
+        ],
+        [
+          "Le logement d’un proche",
+          "Après un décès ou une entrée en EMS. Prenez d’abord le temps de chercher les documents et les souvenirs."
+        ]
+      ],
+      "priceHeading": "Ce qui détermine le prix",
+      "price": "La quantité à enlever compte le plus. S’y ajoutent l’étage et l’ascenseur, la distance jusqu’au véhicule, le démontage, le déplacement et l’élimination. Demandez que ces points soient détaillés dans le devis pour mieux comparer les offres.",
+      "privacy": "Nous ne transmettons les demandes, coordonnées et photos à une entreprise de débarras que si vous l’avez accepté, dans le formulaire ou par la suite.",
+      "lead": "Appartement ou maison entière, cave, grenier ou garage : dites-nous ce qui doit partir et vous recevez un devis. Le débarras est payant. Vous connaissez le prix avant d’accepter.",
+      "prepareHeading": "Comment préparer le débarras"
     }
   },
   "it": {
     "tag": "Richieste da tutta la Svizzera",
-    "hero": "Sgombero appartamenti e ritiro mobili",
-    "intro": "Stai traslocando o vuoi solo liberarti del vecchio divano? Dicci cosa deve andare via ed entro quando. Verifichiamo cosa possiamo ritirare e ti mandiamo un preventivo.",
+    "hero": "Sgombero di appartamenti, case e cantine",
+    "intro": "Dicci cosa va sgomberato ed entro quando. Ricevi un preventivo e poi decidi. Puoi anche far ritirare un solo divano.",
     "note": "Richieste da tutta la Svizzera. Disponibilità, ambito, prezzi e date confermati individualmente.",
-    "services": "Cosa vuoi far ritirare?",
+    "services": "Cosa deve andare via?",
     "values": "Libera spazio. Mantieni in uso ciò che serve.",
     "valueText": "Uno sgombero pratico, un riutilizzo attento e nuove case adatte vanno insieme. Quando possibile, cerchiamo destinatari o canali di donazione, anche per persone con risorse limitate. La donazione non è mai garantita.",
     "steps": [
-      "Descrivi cosa deve partire",
-      "Concorda l’ambito e il preventivo",
-      "Prepara il ritiro concordato"
+      "Descrivi cosa va sgomberato",
+      "Ricevi il preventivo e decidi",
+      "Sgombero nel giorno concordato"
     ],
     "stepText": [
-      "Indica luogo, oggetti, accesso e periodo preferito. Le foto sono facoltative.",
-      "Valutiamo disponibilità, accesso e possibile riutilizzo. Confermi separatamente prezzo, ambito e data.",
-      "Separa chiaramente ciò che porti con te. Il ritiro segue l’accordo confermato."
+      "Indica luogo, stanze, piano e data preferita. Le foto aiutano, ma sono facoltative.",
+      "Il preventivo indica il lavoro e il prezzo. Per gli sgomberi più grandi può servire prima un sopralluogo. La data è fissata solo dopo la tua conferma.",
+      "Metti da parte prima tutto ciò che vuoi tenere. Viene sgomberato quello che è scritto nel preventivo."
     ],
-    "ctaText": "Parlaci del tuo appartamento.",
-    "ctaSub": "Una richiesta avvia una conversazione. Non prenota un ritiro.",
+    "ctaText": "Cosa va sgomberato?",
+    "ctaSub": "La richiesta non ti impegna. Paghi solo se accetti un preventivo.",
     "skip": "Vai al contenuto",
     "languages": "Lingua",
     "menu": "Navigazione",
@@ -367,10 +457,10 @@
     "author": "Redazione Rehomeo",
     "draft": "Preparato",
     "illustration": "Illustrazione di mobili destinati a una nuova casa",
-    "footer": "Sgombero e ritiro pensando al riutilizzo.",
+    "footer": "Sgomberi e ritiro mobili. Ciò che è ancora utile lo diamo ad altri, quando troviamo qualcuno a cui serve.",
     "legal": "I dati dell’operatore devono ancora essere verificati. Questa pagina è una bozza preparatoria, non un’informativa legale completa.",
     "unavailable": "Le richieste online non sono ancora attive. Consegna e dati dell’operatore devono essere verificati prima del lancio. I tuoi dati non sono stati inviati.",
-    "formIntro": "Scegli lo sgombero completo o singoli oggetti. Il servizio ritira ciò che lasci; non trasporta i tuoi beni nella prossima casa.",
+    "formIntro": "Scegli uno sgombero o singoli oggetti. Portiamo via ciò che lasci. Il trasporto delle tue cose nella nuova casa non è compreso.",
     "germany": "Le richieste dalla Germania sono soggette a disponibilità. L’espansione è prevista, senza una rete di ritiro già stabilita.",
     "env": "Un uso più lungo può ridurre rifiuti e necessità di prodotti sostitutivi. Condizioni, trasporto, deposito e riutilizzo effettivo influenzano il risultato. Non calcoliamo né promettiamo risparmi di CO₂.",
     "policy": "Gli oggetti idonei vengono valutati per il riutilizzo. Destinatari e canali di donazione dipendono dalle possibilità pratiche. Un’eventuale rivendita deve essere dichiarata nell’accordo. Gestione degli oggetti non idonei, riciclaggio e smaltimento vanno concordati prima del ritiro.",
@@ -384,6 +474,10 @@
       [
         "Una richiesta è una prenotazione?",
         "No. Disponibilità, ambito, prezzo e data del ritiro richiedono un accordo separato."
+      ],
+      [
+        "Chi esegue lo sgombero?",
+        "Rehomeo riceve la tua richiesta. Una ditta di sgomberi può preparare il preventivo e fare il lavoro. Trasmettiamo i tuoi dati solo se sei d’accordo, e saprai chi esegue il lavoro prima di accettare."
       ],
       [
         "Viene donato tutto?",
@@ -424,7 +518,7 @@
     "names": {
       "home": "Home",
       "how": "Come funziona",
-      "clearance": "Sgombero completo dell’appartamento",
+      "clearance": "Sgombero di appartamenti e case",
       "pickup": "Ritiro di mobili e oggetti domestici",
       "reuse": "Una seconda vita per gli oggetti utili",
       "coverage": "Copertura del servizio",
@@ -439,9 +533,9 @@
     "lang": "it",
     "moveout": "Lasciare un appartamento richiede di coordinare selezione, trasporto, sgombero e pulizia. Rehomeo valuta il ritiro dei mobili e degli oggetti che lasci. Parti dalla data di riconsegna e prepara un inventario per stanza. Trasporto nella nuova casa, pulizia finale e riparazioni richiedono accordi separati.",
     "homeServices": {
-      "clearance": "Per un trasloco o la riconsegna delle chiavi. Indica quali stanze e oggetti sono da sgomberare e quali mobili richiedono lo smontaggio.",
-      "pickup": "Per singoli oggetti come un divano, un tavolo, libri o utensili da cucina. Valutiamo cosa si può ritirare.",
-      "availability": "La disponibilità dipende dalla località e dalla data preferita.",
+      "clearance": "Appartamenti e case intere, oppure solo cantina, solaio o garage. Per un trasloco, una vendita o dopo un lutto.",
+      "pickup": "Per un divano, un armadio o qualche oggetto, quando il resto rimane.",
+      "availability": "Sgombero e ritiro sono a pagamento. Conosci il prezzo prima di accettare.",
       "reuseHeading": "Una nuova casa per i tuoi mobili",
       "reuseText": "Un tavolo o un divano può ancora servire in un’altra casa. Quando troviamo qualcuno a cui può essere utile, gli passiamo il mobile."
     },
@@ -449,6 +543,32 @@
       "title": "Dove sono finiti i mobili",
       "intro": "Che fine hanno fatto i mobili dopo il ritiro? Qui raccontiamo le storie di chi li ha portati a casa.",
       "empty": "Non ci sono ancora storie da leggere. Quando qualcuno vorrà raccontare la sua, la condivideremo qui con il suo consenso."
+    },
+    "clearanceInfo": {
+      "typesHeading": "Cosa puoi far sgomberare",
+      "types": [
+        [
+          "Un appartamento che lasci",
+          "I mobili e gli oggetti che non porti con te sono fuori prima della riconsegna."
+        ],
+        [
+          "Una casa intera",
+          "Dalla cantina al solaio, per esempio prima di una vendita o di una ristrutturazione."
+        ],
+        [
+          "Cantina, solaio o garage",
+          "Anche un solo locale, se il resto della casa rimane com’è."
+        ],
+        [
+          "La casa di un familiare",
+          "Dopo un lutto o un trasferimento in casa anziani. Prenditi prima il tempo di cercare documenti e ricordi."
+        ]
+      ],
+      "priceHeading": "Da cosa dipende il prezzo",
+      "price": "Conta soprattutto la quantità da portare via. Si aggiungono piano e ascensore, distanza dal veicolo, smontaggi, viaggio e smaltimento. Chiedi che queste voci siano separate nel preventivo, così puoi confrontare meglio le offerte.",
+      "privacy": "Trasmettiamo richieste, recapiti e foto a una ditta di sgomberi solo se hai dato il consenso, nel modulo o in seguito.",
+      "lead": "Appartamenti e case intere, cantina, solaio o garage: dicci cosa deve andare via e ricevi un preventivo. Lo sgombero è a pagamento. Conosci il prezzo prima di accettare.",
+      "prepareHeading": "Come preparare lo sgombero"
     }
   }
 }

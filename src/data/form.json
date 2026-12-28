@@ -7,7 +7,7 @@
     "ch": "Switzerland",
     "de": "Germany",
     "selected": "Selected items",
-    "full": "Complete apartment clearance",
+    "full": "Clearance (flat, house, cellar, attic)",
     "required": "Please complete this field.",
     "invalid": "Enter a valid email address.",
     "dateError": "Choose a future date or select flexibility.",
@@ -27,7 +27,7 @@
       "date": "Preferred collection date",
       "flexible": "My date is flexible",
       "service": "Service",
-      "description": "Items and their condition",
+      "description": "What needs to go? Rooms, items and condition",
       "floor": "Floor / access details",
       "lift": "Lift availability",
       "dismantling": "Dismantling needed",
@@ -35,7 +35,8 @@
       "campaign": "Campaign attribution (optional)"
     },
     "postcodeError": "Enter four digits for Switzerland or five for Germany.",
-    "uncertain": "This enquiry may already have been accepted. Do not submit it again until delivery has been checked; no booking is confirmed."
+    "uncertain": "This enquiry may already have been accepted. Do not submit it again until delivery has been checked; no booking is confirmed.",
+    "partnerConsent": "Rehomeo may pass my enquiry and contact details to a clearance company so it can send me a quote. (Optional)"
   },
   "de": {
     "choose": "Bitte auswählen",
@@ -45,7 +46,7 @@
     "ch": "Schweiz",
     "de": "Deutschland",
     "selected": "Einzelne Gegenstände",
-    "full": "Komplette Wohnungsräumung",
+    "full": "Räumung (Wohnung, Haus, Keller, Estrich)",
     "required": "Bitte füllen Sie dieses Feld aus.",
     "invalid": "Geben Sie eine gültige E-Mail-Adresse ein.",
     "dateError": "Wählen Sie ein zukünftiges Datum oder die Flexibilität.",
@@ -65,7 +66,7 @@
       "date": "Gewünschtes Abholdatum",
       "flexible": "Mein Datum ist flexibel",
       "service": "Dienstleistung",
-      "description": "Gegenstände und ihr Zustand",
+      "description": "Was soll weg? Räume, Gegenstände und Zustand",
       "floor": "Stockwerk / Zugangsdetails",
       "lift": "Lift verfügbar",
       "dismantling": "Demontage nötig",
@@ -73,7 +74,8 @@
       "campaign": "Kampagnenzuordnung (optional)"
     },
     "postcodeError": "Geben Sie vier Ziffern für die Schweiz oder fünf für Deutschland ein.",
-    "uncertain": "Diese Anfrage wurde möglicherweise bereits angenommen. Senden Sie sie erst nach einer Zustellprüfung erneut; es ist keine Buchung bestätigt."
+    "uncertain": "Diese Anfrage wurde möglicherweise bereits angenommen. Senden Sie sie erst nach einer Zustellprüfung erneut; es ist keine Buchung bestätigt.",
+    "partnerConsent": "Rehomeo darf meine Anfrage mit meinen Kontaktdaten an eine Räumungsfirma weitergeben, damit sie mir eine Offerte machen kann. (Freiwillig)"
   },
   "fr": {
     "choose": "Veuillez choisir",
@@ -83,7 +85,7 @@
     "ch": "Suisse",
     "de": "Allemagne",
     "selected": "Certains objets",
-    "full": "Débarras complet d’appartement",
+    "full": "Débarras (appartement, maison, cave, grenier)",
     "required": "Veuillez remplir ce champ.",
     "invalid": "Saisissez une adresse e-mail valide.",
     "dateError": "Choisissez une date future ou indiquez votre flexibilité.",
@@ -103,7 +105,7 @@
       "date": "Date de collecte souhaitée",
       "flexible": "Ma date est flexible",
       "service": "Service",
-      "description": "Objets et leur état",
+      "description": "Que faut-il enlever ? Pièces, objets et état",
       "floor": "Étage / détails d’accès",
       "lift": "Ascenseur disponible",
       "dismantling": "Démontage nécessaire",
@@ -111,7 +113,8 @@
       "campaign": "Attribution de campagne (facultative)"
     },
     "postcodeError": "Saisissez quatre chiffres pour la Suisse ou cinq pour l’Allemagne.",
-    "uncertain": "Cette demande a peut-être déjà été acceptée. Ne la renvoyez pas avant vérification de la livraison ; aucune réservation n’est confirmée."
+    "uncertain": "Cette demande a peut-être déjà été acceptée. Ne la renvoyez pas avant vérification de la livraison ; aucune réservation n’est confirmée.",
+    "partnerConsent": "Rehomeo peut transmettre ma demande et mes coordonnées à une entreprise de débarras afin qu’elle m’envoie un devis. (Facultatif)"
   },
   "it": {
     "choose": "Seleziona",
@@ -121,7 +124,7 @@
     "ch": "Svizzera",
     "de": "Germania",
     "selected": "Singoli oggetti",
-    "full": "Sgombero completo",
+    "full": "Sgombero (appartamento, casa, cantina, solaio)",
     "required": "Compila questo campo.",
     "invalid": "Inserisci un indirizzo e-mail valido.",
     "dateError": "Scegli una data futura o indica la flessibilità.",
@@ -141,7 +144,7 @@
       "date": "Data di ritiro preferita",
       "flexible": "La data è flessibile",
       "service": "Servizio",
-      "description": "Oggetti e condizioni",
+      "description": "Cosa deve andare via? Stanze, oggetti e condizioni",
       "floor": "Piano / dettagli d’accesso",
       "lift": "Ascensore disponibile",
       "dismantling": "Smontaggio necessario",
@@ -149,6 +152,7 @@
       "campaign": "Attribuzione della campagna (facoltativa)"
     },
     "postcodeError": "Inserisci quattro cifre per la Svizzera o cinque per la Germania.",
-    "uncertain": "La richiesta potrebbe essere già stata accettata. Non inviarla di nuovo prima di verificare la consegna; nessuna prenotazione è confermata."
+    "uncertain": "La richiesta potrebbe essere già stata accettata. Non inviarla di nuovo prima di verificare la consegna; nessuna prenotazione è confermata.",
+    "partnerConsent": "Rehomeo può trasmettere la mia richiesta e i miei recapiti a una ditta di sgomberi, affinché mi invii un preventivo. (Facoltativo)"
   }
 }

@@ -14,7 +14,7 @@ const text = (
   {
     moveout: c.moveout,
     how: c.how,
-    clearance: c.clearance,
+    clearance: c.clearanceInfo.lead,
     pickup: c.pickup,
     reuse: c.env,
     coverage: c.coverage,
@@ -121,6 +121,24 @@ const legalDetails = {
   )}
   {["clearance", "pickup"].includes(pageKey) && (
     <div class="prose">
+      {pageKey === "clearance" && (
+        <>
+          <h2>{c.clearanceInfo.typesHeading}</h2>
+          <ul>
+            {c.clearanceInfo.types.map(([name, text]) => (
+              <li>
+                <strong>{name}.</strong> {text}
+              </li>
+            ))}
+          </ul>
+          <h2>{c.clearanceInfo.priceHeading}</h2>
+          <p>{c.clearanceInfo.price}</p>
+          <h2>{c.faqPairs[1][0]}</h2>
+          <p>{c.faqPairs[1][1]}</p>
+          <h2>{c.clearanceInfo.prepareHeading}</h2>
+          <p>{c.clearance}</p>
+        </>
+      )}
       <h2>{c.names.moveout}</h2>
       <p>{c.moveout}</p>
       <p>
@@ -327,6 +345,7 @@ const legalDetails = {
     <div class="notice">
       <ul>
         {pageKey==="privacy" && <li>{photos[lang].policy}</li>}
+        {pageKey === "privacy" && <li>{c.clearanceInfo.privacy}</li>}
         {legalDetails[lang].map((t) => (
           <li>{t}</li>
         ))}

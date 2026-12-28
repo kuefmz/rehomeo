@@ -34,6 +34,14 @@ test("browser adapter preserves observed Websiteli contract without unsupported 
   assert(!("userAgent" in p.metadata));
   assert(!("campaignCode" in p));
 });
+test("clearance company consent is recorded and defaults to no", () => {
+  const context = { pageUrl: "", privacyUrl: "" };
+  assert.match(p.message, /passed to a clearance company: NO/);
+  assert.match(
+    payloadFor({ ...d, partnerConsent: "yes" }, context).message,
+    /passed to a clearance company: YES/,
+  );
+});
 test("only explicit observed ok:true acknowledgement succeeds", async () => {
   let called = false;
   assert.equal(

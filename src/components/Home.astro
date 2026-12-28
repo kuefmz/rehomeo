@@ -37,6 +37,21 @@ const c = site[lang];
     </div>
   </section>
 
+  <section class="shell section home-types">
+    <h2>{c.clearanceInfo.typesHeading}</h2>
+    <dl>
+      {c.clearanceInfo.types.map(([name, text]) => (
+        <div>
+          <dt>{name}</dt>
+          <dd>{text}</dd>
+        </div>
+      ))}
+    </dl>
+    <a class="text-link" href={path(lang, "clearance")}>
+      {c.names.clearance} <span aria-hidden="true">→</span>
+    </a>
+  </section>
+
   <section class="shell section home-process" id="how-it-works">
     <h2>{c.names.how}</h2>
     <ol class="cards">
@@ -156,6 +171,25 @@ const c = site[lang];
     background: var(--green);
     color: white;
   }
+  .home-types {
+    border-top: 1px solid var(--line);
+  }
+  .home-types dl {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px clamp(24px, 5vw, 72px);
+    margin-block: 28px;
+  }
+  .home-types dt {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+  .home-types dd {
+    margin: 0;
+    max-width: 46ch;
+    line-height: 1.7;
+  }
   .home-process {
     border-top: 1px solid var(--line);
   }
@@ -181,6 +215,7 @@ const c = site[lang];
   }
   @media (max-width: 760px) {
     .hero,
+    .home-types dl,
     .home-process .cards {
       grid-template-columns: 1fr;
     }
