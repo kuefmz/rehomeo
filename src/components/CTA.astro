@@ -4,14 +4,14 @@ const { lang } = Astro.props as { lang: Locale };
 const c = site[lang];
 ---
 
-<section class="shell">
-  <div class="cta">
+<section class="cta">
+  <div class="shell">
     <div>
       <h2>{c.ctaText}</h2>
       <p>{c.ctaSub}</p>
     </div>
     <a class="button light" href={path(lang, "contact")}>
-      {c.names.contact} <span aria-hidden="true">↗</span>
+      {c.names.contact}
     </a>
   </div>
 </section>

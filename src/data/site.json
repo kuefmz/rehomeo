@@ -140,6 +140,25 @@
       "privacy": "We only pass enquiries, contact details and photos to a clearance company if you have agreed, in the form or later.",
       "lead": "Whole flats and houses, a cellar, an attic or a garage: tell us what should go and you get a quote. Clearance is a paid service. You’ll know the price before you accept.",
       "prepareHeading": "How to prepare"
+    },
+    "rooms": {
+      "prefill": "To be removed",
+      "options": {
+        "whole": "Whole flat or house",
+        "living": "Living room",
+        "bedroom": "Bedroom",
+        "kitchen": "Kitchen",
+        "cellar": "Cellar",
+        "attic": "Attic",
+        "garage": "Garage",
+        "single": "Single items"
+      }
+    },
+    "shortNames": {
+      "clearance": "Clearance",
+      "pickup": "Single items",
+      "moveout": "Moving out",
+      "navPickup": "Furniture pickup"
     }
   },
   "de": {
@@ -283,6 +302,25 @@
       "privacy": "Anfragen, Kontaktdaten und Fotos geben wir nur an eine Räumungsfirma weiter, wenn Sie dem im Formular oder später zugestimmt haben.",
       "lead": "Ganze Wohnungen und Häuser, Keller, Estrich oder Garage: Sie sagen, was weg soll, und erhalten eine Offerte. Räumungen sind kostenpflichtig. Den Preis kennen Sie, bevor Sie zusagen.",
       "prepareHeading": "So bereiten Sie die Räumung vor"
+    },
+    "rooms": {
+      "prefill": "Weg soll",
+      "options": {
+        "whole": "Ganze Wohnung, Haus",
+        "living": "Wohnzimmer",
+        "bedroom": "Schlafzimmer",
+        "kitchen": "Küche",
+        "cellar": "Keller",
+        "attic": "Estrich",
+        "garage": "Garage",
+        "single": "Einzelne Möbel"
+      }
+    },
+    "shortNames": {
+      "clearance": "Räumung",
+      "pickup": "Einzelne Möbel",
+      "moveout": "Beim Auszug",
+      "navPickup": "Möbelabholung"
     }
   },
   "fr": {
@@ -426,6 +464,25 @@
       "privacy": "Nous ne transmettons les demandes, coordonnées et photos à une entreprise de débarras que si vous l’avez accepté, dans le formulaire ou par la suite.",
       "lead": "Appartement ou maison entière, cave, grenier ou garage : dites-nous ce qui doit partir et vous recevez un devis. Le débarras est payant. Vous connaissez le prix avant d’accepter.",
       "prepareHeading": "Comment préparer le débarras"
+    },
+    "rooms": {
+      "prefill": "À enlever",
+      "options": {
+        "whole": "Tout le logement",
+        "living": "Salon",
+        "bedroom": "Chambre",
+        "kitchen": "Cuisine",
+        "cellar": "Cave",
+        "attic": "Grenier",
+        "garage": "Garage",
+        "single": "Quelques meubles"
+      }
+    },
+    "shortNames": {
+      "clearance": "Débarras",
+      "pickup": "Quelques meubles",
+      "moveout": "Départ du logement",
+      "navPickup": "Enlèvement de meubles"
     }
   },
   "it": {
@@ -569,6 +626,25 @@
       "privacy": "Trasmettiamo richieste, recapiti e foto a una ditta di sgomberi solo se hai dato il consenso, nel modulo o in seguito.",
       "lead": "Appartamenti e case intere, cantina, solaio o garage: dicci cosa deve andare via e ricevi un preventivo. Lo sgombero è a pagamento. Conosci il prezzo prima di accettare.",
       "prepareHeading": "Come preparare lo sgombero"
+    },
+    "rooms": {
+      "prefill": "Da portare via",
+      "options": {
+        "whole": "Tutta la casa",
+        "living": "Soggiorno",
+        "bedroom": "Camera",
+        "kitchen": "Cucina",
+        "cellar": "Cantina",
+        "attic": "Solaio",
+        "garage": "Garage",
+        "single": "Singoli mobili"
+      }
+    },
+    "shortNames": {
+      "clearance": "Sgombero",
+      "pickup": "Singoli mobili",
+      "moveout": "Lasciare casa",
+      "navPickup": "Ritiro mobili"
     }
   }
 }

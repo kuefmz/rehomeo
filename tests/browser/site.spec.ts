@@ -88,6 +88,23 @@ for (const lang of langs) {
     });
   });
 }
+test("rooms ticked on the home page start the quote request", async ({
+  page,
+}) => {
+  await page.goto("/de/");
+  await page.getByLabel("Keller").check();
+  await page.getByLabel("Garage").check();
+  await page.locator(".label button").click();
+  await expect(page.locator("#description")).toHaveValue(
+    "Weg soll: Keller, Garage\n",
+  );
+  await expect(page.locator("#service")).toHaveValue("clearance");
+  await page.goto("/de/offerte-anfragen/?r=single&r=unknown");
+  await expect(page.locator("#service")).toHaveValue("selected");
+  await expect(page.locator("#description")).toHaveValue(
+    "Weg soll: Einzelne Möbel\n",
+  );
+});
 test("quote loading, duplicate prevention, confirmed success and actionable errors", async ({
   page,
 }) => {

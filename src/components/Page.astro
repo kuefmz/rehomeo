@@ -58,24 +58,15 @@ const legalDetails = {
 ---
 
 <section class="shell section page">
-  <p class="eyebrow">
-    REHOMEO ·{" "}
-    {lang === "en"
-      ? "SWITZERLAND"
-      : lang === "de"
-        ? "SCHWEIZ"
-        : lang === "fr"
-          ? "SUISSE"
-          : "SVIZZERA"}
-  </p>
   <h1>{c.names[pageKey]}</h1>
   <p class="lead">{text}</p>
   {pageKey === "how" && (
     <div class="cards">
       {c.steps.map((s, i) => (
         <div class="card">
-          <span class="number">0{i + 1}</span>
-          <h2>{s}</h2>
+          <h2>
+            {i + 1}. {s}
+          </h2>
           <p>{c.stepText[i]}</p>
         </div>
       ))}
@@ -309,7 +300,7 @@ const legalDetails = {
       {[
         {
           key: "moveout",
-          ids: ["guide-01", "guide-04", "guide-07", "guide-11", "guide-15"],
+          ids: ["guide-01", "guide-04", "guide-07", "guide-11", "guide-15", "guide-18", "guide-22", "guide-24"],
         },
         {
           key: "pickup",
@@ -320,9 +311,15 @@ const legalDetails = {
             "guide-08",
             "guide-09",
             "guide-10",
+            "guide-16",
+            "guide-17",
+            "guide-19",
+            "guide-20",
+            "guide-21",
+            "guide-25",
           ],
         },
-        { key: "reuse", ids: ["guide-02", "guide-12", "guide-13", "guide-14"] },
+        { key: "reuse", ids: ["guide-02", "guide-12", "guide-13", "guide-14", "guide-23"] },
       ].map((group) => (
         <section>
           <h2>{c.names[group.key as PageKey]}</h2>
@@ -333,7 +330,6 @@ const legalDetails = {
                 <a class="card" href={`${path(lang, "blog")}${a.data.slug}/`}>
                   <h3>{a.data.title}</h3>
                   <p>{a.data.excerpt}</p>
-                  <span class="text-link">{c.read}</span>
                 </a>
               ))}
           </div>

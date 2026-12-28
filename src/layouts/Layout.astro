@@ -155,13 +155,20 @@ const graph = [
     <meta property="og:url" content={absolute(current)} />
     <meta property="og:type" content={article ? "article" : "website"} />
     <meta property="og:image" content={absolute("/social.png")} />
-    <meta property="og:image:alt" content={c.illustration} />
+    <meta property="og:image:alt" content="Rehomeo" />
     <meta property="og:locale" content={lang + "_CH"} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title + " | Rehomeo"} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={absolute("/social.png")} />
-    <meta name="theme-color" content="#244c3e" />
+    <meta name="theme-color" content="#d6ab7c" />
+    <link
+      rel="preload"
+      href="/fonts/archivo.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <script
       type="application/ld+json"
@@ -208,13 +215,17 @@ const graph = [
           </div>
         </details>
         <div class="desktop-nav">
-          {(["how", "clearance", "pickup", "stories", "blog"] as PageKey[]).map(
+          {(["clearance", "pickup", "how", "blog"] as PageKey[]).map(
             (k) => (
               <a
                 href={path(lang, k)}
                 aria-current={pageKey === k ? "page" : undefined}
               >
-                {c.names[k]}
+                {k === "clearance"
+                  ? c.shortNames.clearance
+                  : k === "pickup"
+                    ? c.shortNames.navPickup
+                    : c.names[k]}
               </a>
             ),
           )}
@@ -293,7 +304,7 @@ const graph = [
     <footer class="footer">
       <div class="shell">
         <a class="brand" href={path(lang)}>
-          rehomeo<span aria-hidden="true">↗</span>
+          rehomeo
         </a>
         <p>{c.footer}</p>
         <div class="footer-links">
