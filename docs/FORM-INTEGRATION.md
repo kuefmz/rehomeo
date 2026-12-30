@@ -46,6 +46,14 @@ Open [the local form](http://localhost:4321/en/request-a-quote/). Confirm the st
 2. Deploy → Manage deployments → select the **existing** production web app → Edit → Version → New version → Deploy. The /exec URL stays the same. Check that GET now returns `{"ok":true,"service":"rehomeo-quotes","photos":1}`. Run a labelled synthetic smoke test with the owner’s inbox before merging. Rebuild from clean source for production. The GitHub Pages workflow builds from main.
 3. If needed, revert the frontend first, then edit the same deployment back to its recorded version. Keep column L, script properties, uploaded folders and the cleanup trigger. Never delete a saved quote on a mail error. Check Pending and Email failed rows manually.
 
+### Send notifications from another address
+
+By default notifications come from the Google account that owns the script. To use another address, it must first be a confirmed "Send mail as" address in that Gmail account.
+
+1. In Apps Script, replace the code with the [complete script](../apps-script/Rehomeo.gs) and save. In Project Settings → Script properties add `REHOMEO_SENDER` with the address. Keep it out of Git.
+2. Run `checkRehomeoSetup` and accept the new Gmail permission. It stops with an error if the address is not confirmed in Gmail.
+3. Deploy → Manage deployments → existing web app → Edit → New version → Deploy. Remove the property to go back to the account's own address.
+
 ### Limits and data lifecycle
 
 Only compressed JPEGs reach Apps Script. The browser accepts 20 originals of up to 20 MB each, rescales to at most 2048 px on the longest edge and caps each output at 600,000 bytes. The script checks baseline JPEG structure and dimensions and strips application and comment segments. It does not fully decode JPEG pixels. Photos are uploaded one at a time with a UUID, fixed count and index. The server checks hashes on retries under a script lock. It accepts a photo quote only after verifying all slots. No photo or Drive URL is returned to visitors. Photos remain in page memory until success or navigation. An unchanged retry reuses the same request ID. Editing the request or starting a fresh session can create a separate request.

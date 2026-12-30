@@ -29,6 +29,13 @@ test("legacy delivery needs no Drive and keeps the original 11 cells", () => {
   assert.equal(g.mail.length, 1);
   assert.equal(g.post(upload).ok, false);
 });
+test("notification uses the configured sender and still replies to the customer", () => {
+  const g = google({ REHOMEO_SENDER: "sender@example.invalid" });
+  assert.equal(g.post({ ...quote, type: "form" }).emailSent, true);
+  assert.equal(g.mail.length, 1);
+  assert.equal(g.mail[0].from, "sender@example.invalid");
+  assert.equal(g.mail[0].replyTo, quote.email);
+});
 test("strip EXIF, reject incomplete quotes and replay safely", () => {
   const g = google();
   assert.equal(g.post(quote).ok, false);
