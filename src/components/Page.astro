@@ -32,31 +32,33 @@ const topics = [
   { key: "pickup", name: c.shortNames.navPickup },
   { key: "reuse", name: c.names.reuse },
 ];
+const contactEmail = "jenifer.ciuciu-kiss@websiteli.ch";
+const emailLabel = { en: "Email:", de: "E-Mail:", fr: "E-mail :", it: "E-mail:" };
 const legalDetails = {
   en: [
     "Operator name, legal form and postal address: not yet verified.",
-    "Verified contact email and telephone: required before launch.",
+    "Telephone: not yet confirmed.",
     "Data controller, processors, hosting locations and international transfers: to be confirmed.",
     "Enquiry retention, deletion, access rights and a privacy contact: to be confirmed.",
     "This site uses Google Analytics to measure website usage. The form sends quote requests to Rehomeo’s dedicated Google Apps Script; operator information still requires review.",
   ],
   de: [
     "Betreibername, Rechtsform und Postanschrift: noch nicht verifiziert.",
-    "Verifizierte E-Mail-Adresse und Telefonnummer: vor dem Start erforderlich.",
+    "Telefonnummer: noch nicht bestätigt.",
     "Verantwortlicher, Auftragsverarbeiter, Hostingstandorte und Auslandübermittlungen: zu bestätigen.",
     "Aufbewahrung, Löschung, Auskunftsrechte und Datenschutzkontakt: zu bestätigen.",
     "Diese Website nutzt Google Analytics zur Messung der Websitenutzung. Das Formular sendet Offertanfragen an ein eigenes Google Apps Script für Rehomeo; Betreiberangaben müssen noch geprüft werden.",
   ],
   fr: [
     "Nom de l’exploitant, forme juridique et adresse postale : pas encore vérifiés.",
-    "E-mail et téléphone vérifiés : nécessaires avant le lancement.",
+    "Téléphone : pas encore confirmé.",
     "Responsable des données, sous-traitants, hébergement et transferts internationaux : à confirmer.",
     "Conservation, suppression, droits d’accès et contact de confidentialité : à confirmer.",
     "Ce site utilise Google Analytics pour mesurer l’utilisation du site. Le formulaire envoie les demandes de devis à un script Google Apps Script dédié à Rehomeo ; les informations sur l’exploitant restent à vérifier.",
   ],
   it: [
     "Nome dell’operatore, forma giuridica e indirizzo postale: non ancora verificati.",
-    "E-mail e telefono verificati: necessari prima del lancio.",
+    "Telefono: non ancora confermato.",
     "Titolare, responsabili del trattamento, hosting e trasferimenti internazionali: da confermare.",
     "Conservazione, cancellazione, diritti di accesso e contatto privacy: da confermare.",
     "Questo sito utilizza Google Analytics per misurare l’utilizzo del sito. Il modulo invia le richieste di preventivo a uno script Google Apps Script dedicato a Rehomeo; i dati dell’operatore richiedono ancora verifica.",
@@ -320,6 +322,9 @@ const legalDetails = {
   {["privacy", "business"].includes(pageKey) && (
     <div class="notice">
       <ul>
+        <li>
+          {emailLabel[lang]} <a href={`mailto:${contactEmail}`}>{contactEmail}</a>
+        </li>
         {pageKey==="privacy" && <li>{photos[lang].policy}</li>}
         {pageKey === "privacy" && <li>{c.clearanceInfo.privacy}</li>}
         {legalDetails[lang].map((t) => (

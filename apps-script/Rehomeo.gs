@@ -2,6 +2,8 @@ const config = PropertiesService.getScriptProperties();
 const SPREADSHEET_ID = config.getProperty("SPREADSHEET_ID");
 const QUOTE_TAB = "Quote Requests";
 const REHOMEO_INBOX = config.getProperty("REHOMEO_INBOX") || "";
+// Optional "Send mail as" address of the script owner's Gmail account.
+const REHOMEO_SENDER = (config.getProperty("REHOMEO_SENDER") || "").trim();
 const EMAIL_PATTERN = /^[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]+$/;
 const EMAIL_STATUS_COLUMN = 11;
 
@@ -20,6 +22,10 @@ function checkRehomeoSetup() {
     ScriptApp.newTrigger("cleanupPhotos").timeBased().everyDays(1).create();
   notificationInbox_();
   MailApp.getRemainingDailyQuota();
+  if (REHOMEO_SENDER && !GmailApp.getAliases().includes(REHOMEO_SENDER))
+    throw new Error(
+      "REHOMEO_SENDER is not a confirmed Send mail as address in Gmail.",
+    );
   console.log("Rehomeo spreadsheet and email settings are ready.");
 }
 
@@ -136,13 +142,21 @@ function doPost(e) {
 
       let emailSent = false;
       try {
-        MailApp.sendEmail({
-          to: recipient,
-          replyTo: email,
-          subject: "Rehomeo quote request — " + reference,
-          body: notification,
-          name: "Rehomeo",
-        });
+        const subject = "Rehomeo quote request — " + reference;
+        const options = { replyTo: email, name: "Rehomeo" };
+        // MailApp cannot change the sender, so an alias needs GmailApp.
+        if (REHOMEO_SENDER)
+          GmailApp.sendEmail(recipient, subject, notification, {
+            ...options,
+            from: REHOMEO_SENDER,
+          });
+        else
+          MailApp.sendEmail({
+            to: recipient,
+            subject,
+            body: notification,
+            ...options,
+          });
         emailSent = true;
       } catch (error) {
         console.error("Rehomeo notification failed for " + reference);

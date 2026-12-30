@@ -6,15 +6,16 @@ function iterator<T>(items: T[]) {
   let i = 0;
   return { hasNext: () => i < items.length, next: () => items[i++] };
 }
-export function google() {
+export function google(extra: Record<string, string> = {}) {
   const props: Record<string, string> = {
+    ...extra,
     UPLOAD_FOLDER_ID: "root",
     REHOMEO_INBOX: "admin@example.invalid",
   };
   const rows: unknown[][] = [
     Array(10).fill("").concat("Email status", "Photo folder"),
   ];
-  const mail: { body: string }[] = [];
+  const mail: { body: string; from?: string; replyTo?: string }[] = [];
   const files: { getName: () => string; bytes: number[] }[] = [];
   const sheet = {
     appendRow: (r: unknown[]) => rows.push(r),
@@ -104,6 +105,10 @@ export function google() {
       flush() {},
     },
     MailApp: { sendEmail: (m: { body: string }) => mail.push(m) },
+    GmailApp: {
+      sendEmail: (to: string, subject: string, body: string, o: object) =>
+        mail.push({ body, ...o }),
+    },
     ContentService: {
       MimeType: { JSON: "json" },
       createTextOutput: (s: string) => ({ setMimeType: () => JSON.parse(s) }),
